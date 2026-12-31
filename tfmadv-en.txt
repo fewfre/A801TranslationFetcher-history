@@ -1,0 +1,2942 @@
+Confirmation=Confirmation
+-
+Defaite=Defeat
+-
+EmailOuPseudo=Email or Nickname
+-
+Non=No
+-
+Oui=Yes
+-
+Victoire=Victory
+-
+achat.acheterQuelquechose=Buy %1
+-
+achat.pourQuelquechose=for %1
+-
+bouton.afficher=Preview
+-
+bouton.ajouter=Add
+-
+bouton.annuler=Cancel
+-
+bouton.changerAvatar=Change avatar
+-
+bouton.charger=Load
+-
+bouton.connexion=Log in
+-
+bouton.connexionInvite=Play as guest
+-
+bouton.deconnexion=Log out
+-
+bouton.editer=Edit
+-
+bouton.enregistrer=Save
+-
+bouton.fermer=Close
+-
+bouton.ignorer=Ignore
+-
+bouton.inviter=Invite
+-
+bouton.jouer=Play
+-
+bouton.masquer=Hide
+-
+bouton.nouveau=New
+-
+bouton.ok=Ok
+-
+bouton.quitter=Exit
+-
+bouton.rechercher=Search
+-
+bouton.refaire=Redo
+-
+bouton.repondre=Answer
+-
+bouton.restaurer=Restore
+-
+bouton.retirer=Remove
+-
+bouton.retirerAvatar=Remove avatar
+-
+bouton.rouvrir=Reopen
+-
+bouton.seConnecter=Connect
+-
+bouton.signaler=Report
+-
+bouton.supprimer=Delete
+-
+bouton.tester=Test
+-
+bouton.valider=Submit
+-
+bouton.voir=See
+-
+chat.doucement=Quiet, thank you.
+-
+connexion.essaiReconnexion=Try to reconnect
+-
+connexion.impossible=Unable to connect to the server.
+-
+connexion.interrompue=The connection to the server has been interrupted.
+-
+langue.allemand=German
+-
+langue.anglais=English
+-
+langue.arabe=Arabic
+-
+langue.azeri=Azeri
+-
+langue.bresilien=Portuguese
+-
+langue.bulgare=Bulgarian
+-
+langue.chinois=Chinese
+-
+langue.chinoisSimplifie=Simplified Chinese
+-
+langue.croate=Croatian
+-
+langue.danois=Danish
+-
+langue.espagnol=Spanish
+-
+langue.estonien=Estonian
+-
+langue.finnois=Finnish
+-
+langue.francais=French
+-
+langue.hebreu=Hebrew
+-
+langue.hongrois=Hungarian
+-
+langue.indonesien=Indonesian
+-
+langue.italien=Italian
+-
+langue.japonais=Japanese
+-
+langue.letton=Latvian
+-
+langue.lituanien=Lithuanian
+-
+langue.neerlandais=Dutch
+-
+langue.norvegien=Norwegian
+-
+langue.philippin=Filipino
+-
+langue.polonais=Polish
+-
+langue.portugais=Portuguese
+-
+langue.roumain=Romanian
+-
+langue.russe=Russian
+-
+langue.scandinave=Scandinavian
+-
+langue.slovaque=Slovak
+-
+langue.suedois=Swedish
+-
+langue.tcheque=Czech
+-
+langue.turc=Turkish
+-
+popup.titre.information=Information
+-
+serveur=Server
+-
+serveur.extinctionMin=The server will restart in %1 minutes.
+-
+serveur.extinctionSec=The server will restart in %1 seconds.
+-
+terms.conditions.use=Terms and Conditions of Use
+-
+text.error=Error
+-
+text.general=General
+-
+text.langue=Language
+-
+texte.acheter=Buy
+-
+texte.acheterFraises=Buy fraises
+-
+texte.action=Action
+-
+texte.activer=Activate
+-
+texte.anniversaire=Birthday
+-
+texte.cleBeta=Beta key
+-
+texte.communaute=Community
+-
+texte.confirmation=Confirmation
+-
+texte.date=Date
+-
+texte.dateCreationTribu=Creation date
+-
+texte.dateInscription=Registration date
+-
+texte.deconnexion=Disconnection
+-
+texte.desactiver=Deactivate
+-
+texte.description=Description
+-
+texte.erreurDetaillee=Error: %1
+-
+texte.erreurInterneDetaillee=Internal error: %1
+-
+texte.etat=State
+-
+texte.exclure=Exclude
+-
+texte.fille=Female
+-
+texte.garcon=Male
+-
+texte.genre=Gender
+-
+texte.genreInconnu=None
+-
+texte.icone=Icon
+-
+texte.id=ID
+-
+texte.inconnu=Unknown
+-
+texte.indisponible=Unavailable
+-
+texte.joueur=Player
+-
+texte.localisation=Location
+-
+texte.login=Login
+-
+texte.magasin=Shop
+-
+texte.marieA=Married to
+-
+texte.menu=Menu
+-
+texte.message=Message
+-
+texte.messageConfirmation=Are you sure?
+-
+texte.nom=Name
+-
+texte.options=Settings
+-
+texte.presentation=Presentation
+-
+texte.profil=Profile
+-
+texte.question=Question
+-
+texte.raison=Reason
+-
+texte.recherche=Search
+-
+texte.recrutement=Recruitment
+-
+texte.reinitialiserFiltres=Reset filters
+-
+texte.renommer=Rename
+-
+texte.repondre=Answer
+-
+texte.role.admin=Admin
+-
+texte.role.arbitre=Arbiter
+-
+texte.role.brigadier=Brigader
+-
+texte.role.mapCrew=Map Crew
+-
+texte.role.moderateurPrive=Private moderator
+-
+texte.role.moderateurPublic=Public moderator
+-
+texte.role.modeur=Moder
+-
+texte.role.sentinelle=Sentinel
+-
+texte.source=Source
+-
+texte.titreSujet=Title
+-
+texte.tribu=Tribe
+-
+texte.url=URL
+-
+texte.utilisateur=User
+-
+texte.version.valeur=Version %1
+-
+texte.vide=Empty
+-
+Citer=Quote
+-
+texte.supprimerMessage=Delete this message
+-
+texte.supprimerTousMessages=Delete all messages of %1
+-
+SeConnecterAvec=Login with
+-
+SeConnecterAvecTFM=Login with an Atelier801 account
+-
+AuthSurGoogleRequise=Please sign in to your Google account and reload this page before proceeding.
+-
+ConnexionAssociationCompte=Please sign in in order to link this %1 account to your Atelier 801 account.
+-
+ErreurAssociationCompte=An error occured while linking your %1 account.
+-
+ErreurAuthGoogle=An error occurred with Google authentication services.
+Please try again.
+-
+Facebook=Facebook
+-
+FormatPseudo=Your nickname must start with a letter, can only have alphanumeric characters, and up to three non-consecutive underscores.
+-
+Google=Google
+-
+MDP_8caract=Your password must contain at least 8 characters.
+-
+MDP_Chiffre=Your password must contain at least a letter and a number.
+-
+MDP_Contient_Pseudo=Your password must not contain your nickname.
+-
+MDP_Desactive=Password disabled.
+-
+MDP_Dif_Pseudo=Your password must not be identical to your nickname.
+-
+MDP_Identique=Both your passwords must be identical.
+-
+NavigateurIncompatibleAuthGoogle=Your web browser is incompatible with Google's authentication services. 
+
+Please upgrade your web browser in order to sign in with Google.
+-
+Pseudo_3caract=Your nickname must contain at least 3 characters.
+-
+Pseudo_Invalide=This nickname is invalid, choose another.
+-
+Pseudo_Utilisé=This nickname is already taken, choose another.
+-
+QuestionAssocierCompte=Do you want to link this %1 account to an existing Atelier 801 account?
+-
+Saisir_Pseudo=Please enter the in-game name you want to use.
+-
+SeConnecterAvecFacebook=Sign in with Facebook
+-
+SeConnecterAvecGoogle=Sign in with Google
+-
+pseudo_premiere_lettre=Your nickname must begin with a letter.
+-
+texte_interface.1292.valeur=Your nickname shouldn't contain inappropriate words (insults, racism etc) under penalty of sanctions.
+-
+authentification.erreur.1=Already connected
+-
+authentification.erreur.2=Invalid login or password.
+-
+authentification.erreur.5=You have created an account recently. Please try again later.
+-
+authentification.erreur.7=You wrote the wrong text displaying on the image. We must check that you are not a robot.
+-
+authentification.erreur.8=Invalid beta key
+-
+authentification.erreur.10=This email address was already used.
+-
+authentification.erreur.14=Guest login disabled
+-
+AdresseEmail=Email address
+-
+Aide=Help
+-
+Attention=Warning!
+-
+CaptchaCopier=Type the text
+-
+Changement_MDP_ok=Your password was changed!
+-
+Créer_Un_Compte=Create account
+-
+GenreFeminin=Female
+-
+GenreMasculin=Male
+-
+Mot_De_Passe=Password
+-
+Pseudo=Nickname
+-
+Recup_MDP=Forgot password
+-
+TelechargerJeu=Download the game
+-
+Mois_0=january
+-
+Mois_1=february
+-
+Mois_2=march
+-
+Mois_3=april
+-
+Mois_4=may
+-
+Mois_5=june
+-
+Mois_6=july
+-
+Mois_7=august
+-
+Mois_8=september
+-
+Mois_9=october
+-
+Mois_10=november
+-
+Mois_11=december
+-
+Apparence=Appearance
+-
+Bas=Low
+-
+Chien=Dog
+-
+DimiSec=s
+-
+Ensemble=Set
+-
+Equipement=Gear
+-
+Haut=High
+-
+Manger=Eat
+-
+Moyen=Medium
+-
+Perime=Expired
+-
+Progression=Progression
+-
+Qualite=Quality
+-
+Recette=Recipe
+-
+Renommee=Renown
+-
+Vendre=Sell
+-
+Vetement=Cloth
+-
+adore=Love it!
+-
+bof=Meh
+-
+dommage=Too bad!
+-
+super=Great!
+-
+text.email=Email
+-
+text.filter=Filter
+-
+text.gameRules=Game Rules
+-
+text.tutorial=Tutorial
+-
+text.value=Value
+-
+aventuresSucces=Adventures
+-
+nbAventuresSucces=%1 adventures
+-
+nbBadges=%1 badges
+-
+nbPointsSucces=%1 points
+-
+nbTitres=%1 titles
+-
+pointsSucces=Adventure points
+-
+succes.tooltip.1=Hug a member of the opposing team in less than 45 seconds
+-
+succes.tooltip.2=Hug a member of the opposing team with the same pet
+-
+succes.tooltip.3=Hug a member of the opposing team with the same astrological cheese
+-
+Nv=Lv. %1
+-
+Jouer=Play
+-
+Jouer_Invite=Play as guest
+-
+NomSalon=Room name
+-
+ListeSalons=Room list
+-
+PlusTard=Later
+-
+dialogue.1=$dialogue.1
+-
+dialogue.2=$dialogue.2
+-
+dialogue.3=Hi there young lad! What can I do for you? Are you a plant lover?_P_Oh, if you aren't sure whether or not you can eat some of the plants please ask! I don't want you to get sick...
+-
+dialogue.4=Choosing the right flowers and plants to grind and mix is crucial. I almost turned my medicine into a poison..._P_Cynthia scolded me like never before, but it could have endangered someone... being a botanist is tough.
+-
+dialogue.5=You want to know more about plants and flowers too? They are fascinating. If you know what you’re doing, you can give life to any plant. You just need some water and the right fertilizer.
+-
+dialogue.6=What am I doing? Isn’t it obvious? I am waiting for something to happen. I’m a journalist!_P_I believe that information comes in several forms, especially when you don’t expect it._P_Fresh and rare informations from the field make the best articles!
+-
+dialogue.7=I better not catch you eating something you found on the ground. Or your tail will end up on today’s menu._P_And don’t mix everything you find together. Who knows what kind of strange mixture you could come up with...
+-
+dialogue.8=Have you talked to Ember? She’s such a great blacksmith. You can see how passionate she is just by looking in her eyes!_P_This made me want to be just like her, and I’m working hard to forge the best tools I can!
+-
+dialogue.9=Come on, come on! You look hungry, don’t you want some fresh fruit?_P_Or maybe you’re interested in some brand new clothes? You could surely benefit from a shinier hat.
+-
+dialogue.10=Ever heard of Pebbler Goods? Yeah? That's mine and my brother's company!_P_We worked heart and soul to build our shop and export our goods everywhere in the plains._P_Our childhood dream is to sell things everywhere in the world!
+-
+dialogue.11=How do you want your cheese, standard, sliced or melted, (sir|madam)? We also have several kind of juices and wine._P_Today’s menu is chef Gustave’s Sauteed hazelnut with a glass of blueberry wine. Tasty if I may say.
+
+-
+dialogue.12=Heya buddy! Whatcha doing here?_P_If ya don’t know what to do with your paws, I could use some help at the farm!
+-
+dialogue.13=Wanted
+
+An abnormal and extremely agressive beetle has been sighted south of the Mouscarpone Plains, at the marsh's border. A reward of 3000 pieces of cheese is  offered to whoever manages to calm it down._P_Due to the dangerousness of the situation, we're calling for caution. Only shamans and blessed mice are allowed to enter the area.
+
+- The Capital guard.
+-
+dialogue.14=It’s been a while since my last journey. But… The smell of adventure is lurking! Don’t you feel it?_P_Soon it will be time for me to explore the unknown world.
+-
+dialogue.15=Don’t you like this place? The wind carries the flowers’ perfume all around here.
+-
+dialogue.16=Heya mate. Care to listen? I think beetles are up to something. I don’t know what exactly, and I’m too scared to figure this out.
+-
+dialogue.17=The day is finally over.. I’m craving a glass of melted cheese. Time to go to the tavern.
+-
+dialogue.18=This village is quite peaceful... usually. But they are working on rebuilding things in the Ancient Capital and people are running all over the place._P_Unpleasant. How can I enjoy a fine wine in this situation?
+-
+dialogue.19=I’ve been asked to escort some workers to the neighbouring town. That’s why I asked Ember for this shield. Though… I'm wondering if a second sword would've been better..
+-
+dialogue.20=Rhaa, I don’t know what to do… being a journalist looks so cool but... I want to help people so maybe I should become a botanist… Why do I have to choose?
+-
+dialogue.21=Yesterday he was a journalist, last week an adventurer, and now my grandson wants to be a botanist..._P_You should ask that white furred lad from the forge if you want a new career too.
+-
+dialogue.22=I’m sorry but I can’t let ya go that way. The Ancient Capital is still being reconstructed, so we don’t want people to run around.
+-
+dialogue.23=There’s a lot of people coming and going today._P_Watch out if you’re going out there, I’ve seen a lot of people coming back with their tails between their legs. 
+-
+dialogue.24=You look like you are an adventurer too? That’s so cool! You’ll be my rival! But don’t expect me to go easy on you!_P_I want to discover unexplored lands, just like Indiana did! 
+-
+dialogue.25=My plants aren't looking so good lately. I should ask lady Cynthia if she has some fertilizer to help these poor babies..
+-
+dialogue.26=My teacher told me I can expect a good future if I keep studying hard. But I’m not sure…_P_I still can’t wall jump like the others, and I always miss the target with my cannonball...
+-
+dialogue.27=School will resume in a few weeks as most teachers are helping at the Capital.
+-
+dialogue.28=Good day!
+-
+dialogue.29=I just came back home and heard about the Ancient Capital. I should go on the road again to report other villages about that.
+-
+dialogue.30=This fountain has been here since I was a little mouse. Every so often people leave flowers in front of it.
+-
+dialogue.31=There's an old guy always trying to fish in the river. But I haven’t seen any fish in there..
+-
+dialogue.32=The other day I saw a bottle in the river, it had some paper inside of it._P_I should have caught it, I wonder what it was.
+-
+dialogue.33=Hey, if you want some action, you should check this board. People that need help put their requests on it.
+-
+dialogue.34=Are you new here? If you're lost, you should look out for blue logos.
+-
+dialogue.35=My dad keeps coming back covered in bruises from the reconstruction site. I should get some rice and cook him something special. 
+-
+dialogue.36=I am waiting for them to fill the cart so I can deliver to other shops.
+-
+dialogue.37=I am supposed to go to the shop to get some supplies before the next rush hour but… I’m taking a break before.
+-
+dialogue.38=My sister should be here by now... She’s from Brookleaf Town. It is not that far, I wonder why she’s late...
+-
+dialogue.39=That guy near the fireplace keeps coming everyday to tell strange stories… Lately he’s seeing conspiracies everywhere...
+-
+dialogue.40=I am stockpiling food for my family. Aria said next winter will be tough and long.
+-
+dialogue.41=A good chef picks his ingredients wisely. All sorts of meat are good for strong beefy mice for example._P_Beverages are the best for when you need a small refreshment before going back to work!
+-
+dialogue.42=Hello-o! I am Elise, nice to meet you! I am the owner of this stable, feel free to talk to my friend Scarf here if you have little buddies to take care of!
+-
+dialogue.43=You planning on going outside equipped with that, mate? Hm..._P_Lemme check that weapon of yours! 
+-
+dialogue.44=Heya buddy. Sorry ya can’t over there. Folks are busy with the reconstruction of the Ancient Capital.
+-
+dialogue.45=Heya buddy! Where are ya heading? I can give ya a ride back to the Mice Village if you want!
+-
+dialogue.46=Hmm… I h-hope everything will be a-alright... 
+-
+dialogue.47=Looking at the yellow feather on the handle, it seems this axe belongs to one of the missing woodcutters._P_It looks like someone had a hard time here.
+-
+dialogue.48=This is a woodcutter’s belongings. It looks like he rested here, but he’s not here anymore.
+-
+dialogue.49=My buddy here loves this place, don’t ya? Don’t forget to help us on Kickstarter before June 7th if you can!_P_I’ll find you a cool bird buddy like mine! 
+-
+dialogue.50=My brother Kicks and I are travelling, we’re just making a stop here for supplies._P_We are offering accessories and plushies to afford what we need.
+-
+dialogue.51=Wanted
+
+An abnormal and extremely agressive beetle has been sighted south of the Mouscarpone Plains, at the marsh's border. A reward of 3000 pieces of cheese is  offered to whoever manages to calm it down._P_Due to the dangerousness of the situation, we're calling for caution. Only shamans and mice blessed by Elisah are allowed to enter the area.
+
+- The Capital guard
+-
+ConfirmationSortirDonjon=You will have no reward if you leave the dungeon now. Are you sure ?
+-
+DifficulteDonjon1=Normal
+-
+DonjonAccepterInvitation=Accept
+-
+DonjonAnnonceAcceptationInvitation=%1 has joined the group.
+-
+DonjonAnnonceDepartGroupe=%1 has left the group.
+-
+DonjonAnnonceExpirationInvitation=Invitation for %1 to join the group has expired.
+-
+DonjonAnnonceInvitationJoueur=%1 has invited %2 to join the group.
+-
+DonjonAnnonceRefusInvitation=%1 has declined the invitation to join the group.
+-
+DonjonArretRechercheAnnulationJoueur=Dungeon cancelled by %1.
+-
+DonjonArretRechercheDecoJoueur=%1 has logged out.
+-
+DonjonArretRechercheJoueurPasPret=Some players were not ready during preparation.
+-
+DonjonBloquerInvitation=Block
+-
+DonjonChanger=Edit
+-
+DonjonCompetences=Skills
+-
+DonjonCompteAReboursDebut=Game will start in %1 seconds...
+-
+DonjonContinuer=Resume
+-
+DonjonDebutRechercheJoueurs=%1 has started a player search.
+-
+DonjonDemarrer=Start dungeon
+-
+DonjonDepassementTailleMaxGroupe=Group invitation limit exceeded.
+-
+DonjonDissolutionGroupe=%1 has disbanded the group.
+-
+DonjonDons=Gifts
+-
+DonjonEquipements=Equipments
+-
+DonjonEtape=Step
+-
+DonjonEtape=Step
+-
+DonjonExpirationInvitation=Invitation to join %1's group has expired.
+-
+DonjonInvitationRecue=%1 invited you to join their group and start a dungeon.
+-
+DonjonInvitationRecueTitre=Group invitation received
+-
+DonjonInviterJoueur=Invite player
+-
+DonjonJoueurDejaDansUnDonjon=Player %1 is already in a dungeon.
+-
+DonjonJoueurDejaDansUnGroupe=Player %1 is already in a group.
+-
+DonjonJoueurInviteInexistant=Player %1 does not exist.
+-
+DonjonJoueurPasPretExclu=You have been kicked from the group for inactivity.
+-
+DonjonNombreJoueursPrets=%1/%2 players ready
+-
+DonjonPartieVaCommencer=Game is about to start…
+-
+DonjonPerdu=Dungeon failed
+-
+DonjonPlusieursResultats=Several players match:
+-
+DonjonQuitterGroupe=Leave group
+-
+DonjonQuitterRechercheJoueurs=Leave search
+-
+DonjonRechercheJoueursEnCours=Searching for players
+-
+DonjonRecommencerZero=From the beginning
+-
+DonjonRefuserInvitation=Decline
+-
+DonjonRetourRechercheAnnulationJoueur=Returned to player search: dungeon cancelled by another player.
+-
+DonjonRetourRechercheDecoJoueur=Returned to player search: a player has logged out.
+-
+DonjonRetourRechercheJoueurPasPret=Returned to player search: some players were not ready during preparation.
+-
+DonjonSelectionner=Select dungeon
+-
+DonjonSortir=Leave the dungeon
+-
+DonjonStatutJoueurCreateur=Founder
+-
+DonjonStatutJoueurIntegre=Member
+-
+DonjonStatutJoueurInvite=Pending invitation
+-
+DonjonTermine=Dungeon finished
+-
+DonjonTextePopupRaid=You've reached the last step of this adventure. You're about to face a perilous threat that you can only try with 3 other mice. Do you still want to take on the challenge, or would you rather start from the beginning?
+-
+DonjonTextePopupSauvegarde=You are currently in Step %1 of the dungeon progression. Do you want to resume your progress, or start from the beginning?
+-
+DonjonTitreDissolutionGroupe=Group disbanded
+-
+DonjonTitreDonjonAnnule=Dungeon cancelled
+-
+DonjonTitreEchecInvitation=Invitation failed
+-
+DonjonTitrePopupSauvegarde=Current progression
+-
+DonjonTrouverJoueurs=Find players
+-
+DonjonValidationPret=Ready
+-
+DonjonVisualiserSauvegarde=View the progress
+-
+DonjonVousEtesPret=You are ready
+-
+DonjonVousNEtesPasPret=You are not ready
+-
+Donjon_donjondemo1=Rustling Glade
+-
+Donjon_donjondemo2=Brookleaf Town
+-
+FermetureZoneCombat=Closing the combat zone in %1 seconds
+-
+Sortir=Leave
+-
+don.1201.description=Damage is increased if it is mitigated.
+-
+don.1201.nom=Armor crusher
+-
+don.1202.description=Every 3 hits, the target is stunned.
+-
+don.1202.nom=Sap
+-
+don.1301.description=The arrows go through an additional enemy.
+-
+don.1301.nom=Heavy shot
+-
+don.11000.description=Ingredients improving the attack appear less often.
+
+-
+don.11000.nom=Vegetarian cuisine
+-
+don.11001.description=The ingredients providing heal appear less often.
+-
+don.11001.nom=Carnivorous cuisine
+-
+don.11002.description=Defense enhancing ingredients appear less often.
+-
+don.11002.nom=Exotic cuisine
+-
+don.12000.description=Allows to collect death testimony.
+-
+don.12000.nom=Dead testimony
+-
+don.1401.description=Increase the number of maximum uses.
+-
+don.1401.nom=Big quiver
+-
+don.1402.description=Increase the recovery speed.
+-
+don.1402.nom=Bottomless quiver
+-
+don.1403.description=The arrows go through the enemies.
+-
+don.1403.nom=Piercing shot
+-
+don.1404.description=The arrows stun the enemies.
+-
+don.1404.nom=Critical shot
+-
+don.1405.description=Arrows bounce off nearby enemies.
+-
+don.1405.nom=Blindside
+-
+don.1406.description=Arrow damage is increased but the shooting speed is reduced.
+-
+don.1406.nom=Sharpshooting
+-
+don.1407.description=Increases the shooting speed.
+-
+don.1407.nom=Barrage
+-
+don.1408.description=Arrow damage is increased but is inflicted over time.
+-
+don.1408.nom=Poisoned arrow
+-
+don.1409.description=Arrows can hit multiple targets, but damage is reduced.
+-
+don.1409.nom=Flaming arrow
+-
+don.1701.description=Increase the number of maximum uses.
+-
+don.1701.nom=Economy of scale
+-
+don.1702.description=Increase the recovery speed.
+-
+don.1702.nom=Supplies
+-
+don.1704.description=Heal two allies at the same time.
+-
+don.1704.nom=Triage
+-
+don.1705.description=Overhealing is converted into shield.
+-
+don.1705.nom=Vaccination
+-
+don.1706.description=Heal from the last use is increased.
+-
+don.1706.nom=Surgery
+-
+don.1707.description=Increase the healing provided to the healer.
+-
+don.1707.nom=Sterilize
+-
+don.1708.description=Heal over time inflicts damage to the nearest monster.
+-
+don.1708.nom=Disinfectant
+-
+don.1709.description=Reduce the damage taken by the target during healing.
+-
+don.1709.nom=Vitamin
+-
+don.1710.description=Increases the duration of periodic heal.
+-
+don.1710.nom=Placebo effect
+-
+don.10000.description=Enemies caught in the radius suffer additional physical damage in addition to being immobilized for 5 seconds.
+-
+don.10000.nom=Thorns
+-
+don.10001.description=No longer heal allies but the damage is increased.
+-
+don.10001.nom=Improved toxin
+-
+don.10002.description=No longer deals damage to enemies but healing is increased.
+-
+don.10002.nom=Essential oil
+-
+don.10003.description=Increases allies damage during the duration of the effect.
+-
+don.10003.nom=Prohibited substance
+-
+don.10004.description=The effects duration is increased.
+-
+don.10004.nom=Advanced distillation
+-
+don.10005.description=Summon a living leaf that can attack enemies.
+-
+don.10005.nom=Raging nature
+-
+don.10006.description=The flask bounces, hitting one more time.
+-
+don.10006.nom=Elastic essence
+-
+don.10201.description=The plants grow on their own when close to another plant.
+-
+don.10201.nom=Permaculture
+
+-
+don.10202.description=A bee comes to defend your plants when they are attacked.
+-
+don.10202.nom=Bee Team
+-
+don.10203.description=The damage of your thistle is increased but it can attack you.
+-
+don.10203.nom=Carduus ferox
+-
+don.10204.description=Your thistle can attack several enemies at the same time.
+-
+don.10204.nom=Carduus multa
+-
+don.10205.description=Your thistle poisons and slows the enemies caught in the radius.
+-
+don.10205.nom=Carduus venenum
+-
+don.10206.description=You can only plant thorns, but they are stronger.
+-
+don.10206.nom=Fallow
+-
+don.10207.description=Your thorns periodically inflict poison damage to nearby enemies.
+-
+don.10207.nom=Swampy undergrowth
+-
+don.10208.description=When a plant is destroyed, thorns appear instead.
+-
+don.10208.nom=Weeds
+-
+don.10209.description=Your lily-of-the-valley heals other nearby plants automatically.
+-
+don.10209.nom=Pollinating
+-
+don.10210.description=Your lily of the valley has a chance to multiply itself.
+-
+don.10210.nom=Wild cuttings
+-
+don.10211.description=Your lily of the valley's heal is increased and the excess heal is converted into shield.
+-
+don.10211.nom=Pink lily-of-the-valley
+-
+texte_interface.315.valeur=Carduus multa
+-
+don.1501.description=Increase the number of uses.
+-
+don.1501.nom=Aspect of the turtle
+-
+don.1502.description=Increase the recovery speed.
+-
+don.1502.nom=Aspect of the beetle
+-
+don.1503.description=Give back a portion of the blocked damage.
+-
+don.1503.nom=Aspect of the hedgehog
+-
+don.1504.description=Blocking an attack sometimes adds a use to your second weapon.
+-
+don.1504.nom=Aspect of the fox
+-
+don.1505.description=A portion of blocked damage is converted into health.
+-
+don.1505.nom=Aspect of the shark
+-
+don.1506.description=A portion of blocked damage is converted into shield.
+
+-
+don.1506.nom=Aspect of the bear
+-
+don.1507.description=Give a 30% chance to block an attack, without consuming a charge, even if the shield is not lifted.
+-
+don.1507.nom=Aspect of the snake
+-
+don.1508.description=A portion of blocked damage is added to your next attack.
+-
+don.1508.nom=Aspect of the cat
+-
+don.1509.description=Increase the protection radius of allies.
+-
+don.1509.nom=Aspect of the crow
+-
+don.11003.description=Increase the power of the recipes improving the attack.
+-
+don.11003.nom=Barbecue
+-
+don.11004.description=Increase the power of defense enhancing recipes.
+-
+don.11004.nom=Double frying
+-
+don.11005.description=Increase the power of recipes providing heal.
+-
+don.11005.nom=Mirepoix
+-
+don.11006.description=Increases the cauldron's radius effects.
+
+-
+don.11006.nom=Sauce-maker
+-
+don.11007.description=Your cauldron is following you!
+-
+don.11007.nom=Faithful cauldron
+-
+don.11008.description=The cauldron deals fire damage to nearby enemies when you add an ingredient to it.
+-
+don.11008.nom=Cheese frying
+-
+don.11009.description=Heal effects also deal damage to enemies.
+-
+don.11009.nom=Cheese Julienne
+-
+don.11011.description=Being attacked while carrying your cauldron increases the duration of its effects.
+-
+don.11011.nom=Oven mitt
+-
+don.11200.description=Before closing, the trap attracts nearby enemies.
+
+-
+don.11200.nom=Magnetic trap
+-
+don.11201.description=After the trap is activated, the enemies take damage when they move.
+-
+don.11201.nom=Trauma
+-
+don.11202.description=Your trap's damage is drastically increased if the target has been hit by an other trap less than 2 seconds ago.
+-
+don.11202.nom=Deadly trap
+-
+don.11203.description=The trap deals increased damage if it has been set for 2 seconds without being triggered.
+-
+don.11203.nom=Rusty trigger
+-
+don.11204.description=The trap is triggered manually and the damage is increased.
+-
+don.11204.nom=Manual activation
+-
+don.11205.description=Increase the trap's damage and radius
+-
+don.11205.nom=Bear trap
+-
+don.11206.description=The trap only affects one target but its damage is greatly increased.
+-
+don.11206.nom=Razor trap
+-
+don.11207.description=After activation, the trap burns the ground and the enemies there.
+-
+don.11207.nom=Incendiary trap
+-
+don.11209.description=After the trap activation an anvil falls from the sky on the enemies.
+-
+don.11209.nom=Totemic trap
+-
+texte_interface.179.valeur=The trap is triggered manually and the damage is increased.
+-
+don.1101.description=All poison damage is inflicted instantly.
+-
+don.1101.nom=Virulent poison
+-
+don.1102.description=Initial damage is reduced, but the poison damage is increased.
+-
+don.1102.nom=Poison of agony
+-
+don.1103.description=Increase the number of maximum uses.
+-
+don.1103.nom=Sharp blade
+-
+don.1104.description=Attacking from the back increases damage.
+-
+don.1104.nom=Contract
+-
+don.1105.description=The damage of the first use is increased.
+-
+don.1105.nom=Weak point
+-
+don.1106.description=Poison damage is increased and become lightning damage.
+
+-
+don.1106.nom=Lightning rod
+-
+don.1107.description=The last occurence of poison dealt by the dagger is greatly increased.
+-
+don.1107.nom=Sweet dreams
+
+-
+don.1108.description=The dagger's poison can stack several times.
+-
+don.1108.nom=Creeping poison
+-
+don.10101.description=Stun nearby enemies.
+-
+don.10101.nom=Blinding powder
+-
+don.10102.description=Applies the effects to nearby allies.
+-
+don.10102.nom=Chromatic powder
+-
+don.10103.description=The damage is no longer increased but the healing effects are strongly increased.
+-
+don.10103.nom=Miraculous powder
+-
+don.10104.description=The damage bonus is increased.
+-
+don.10104.nom=Smuggled powder
+-
+don.10105.description=When the effect ends an explosion is triggered at the origin of the disappearance.
+-
+don.10105.nom=Volatile powder
+-
+don.10106.description=Trigger the apparition of a tornado inflicting damage to the enemies at the time of the disappearance.
+-
+don.10106.nom=Tornado
+-
+don.10108.description=Damage dealt to enemies during the duration of the effect heals you.
+-
+don.10108.nom=Vampiric powder
+-
+don.10109.description=Summon a lure that does not attack, but that can be targeted by your opponents.
+-
+don.10109.nom=Lure
+-
+don.10110.description=Increase your item usage recovery speed for the duration of the effect.
+-
+don.10110.nom=Energy powder
+-
+don.10111.description=Increase your movement speed for the duration of the effect.
+-
+don.10111.nom=Perennial powder
+-
+don.10112.description=Summon a living leaf that can attack enemies.
+-
+don.10112.nom=Fertilizing powder
+-
+don.13000.description=Reduce the cooldown of Card Trick when two different cards are played in succession.
+-
+don.13000.nom=Cheater
+-
+don.13001.description=Allies affected by the ace of hearts return the next attack received.
+-
+don.13001.nom=Long sleeve
+-
+don.13002.description=The ace of hearts gives an extra shield.
+-
+don.13002.nom=Smooth talker
+-
+don.13003.description=Increase the radius effect of the ace of hearts.
+
+-
+don.13003.nom=Huckster
+-
+don.13004.description=Damage inflected to an enemy immobilized by the ace of diamonds are increased.
+-
+don.13004.nom=Skulduggery
+-
+don.13005.description=Increase the number of enemies hit by the ace of diamonds.
+-
+don.13005.nom=Hustle
+-
+don.13006.description=The ace of diamonds stuns enemies instead of immobilizing them.
+-
+don.13006.nom=Blackmail
+-
+don.13007.description=The ace of clubs' damages are greatly increased, but for a short time you are stunned and the damage you take are increased.
+-
+don.13007.nom=Bluff
+-
+don.13008.description=The ace of clubs deals increased damage against slowed enemies and greatly increased damage against stunned enemies.
+-
+don.13008.nom=Cheap shot
+-
+don.13009.description=The damages of the ace of clubs are increased but inflicted over time as poison.
+-
+don.13009.nom=Venomous tongue
+-
+don.13010.description=An additional ace of spades is thrown at each nearby enemy.
+-
+don.13010.nom=The pledge
+-
+don.13011.description=The ace of spades returns to the Trickster after a few moments.
+-
+don.13011.nom=The trick
+-
+don.13012.description=The first enemy hit by your ace of spades is slowed, the second is stunned and the third explodes.
+-
+don.13012.nom=The prestige
+-
+don.14000.description="Lightning" reports strikes all nearby enemies.
+-
+don.14000.nom=State scandal
+-
+don.14001.description=Weapon upgrades affect nearby allies.
+-
+don.14001.nom=War photographer
+-
+don.14002.description=Reduce the recovery time.
+-
+don.14002.nom=Freelance journalist
+-
+don.14003.description=Poison effects deal their damage instantly.
+-
+don.14003.nom=Columnist
+-
+don.14004.description=You and your pet deal extra ice damage.
+-
+don.14004.nom=Wildlife documentary
+-
+don.14005.description=Healing applies an extra shield.
+-
+don.14005.nom=Substantive paper
+-
+don.14006.description=Enemies poisoned by your reports suffer more damage.
+-
+don.14006.nom=Propaganda
+-
+don.14007.description=Increases the frequency of testimonies spawn.
+-
+don.14007.nom=Press agency
+-
+don.14500.description=Increase the radius of interviews.
+-
+don.14500.nom=Heading covers
+-
+don.14501.description=Increase the duration of the interviews.
+
+-
+don.14501.nom=Press conference
+-
+don.14502.description=Your pet can trigger interviews.
+-
+don.14502.nom=Trainee
+-
+don.14503.description=Nearby enemies are drawn to the interviews.
+-
+don.14503.nom=Tabloid newspaper
+-
+don.14504.description=The enemies being in an interview during its activation are frozen.
+-
+don.14504.nom=Defamation
+-
+don.14505.description=Reduce the recovery time.
+-
+don.14505.nom=Small adverts
+-
+don.14506.description=Interview triggers an additional nearby testimony.
+-
+don.14506.nom=Front page
+-
+don.14507.description=Triggers a fire explosion when an interview is activated.
+-
+don.14507.nom=Scoop
+-
+don.14508.description=Drop lightning when an interview is triggered.
+-
+don.14508.nom=Investigation
+-
+don.1001.description=Increase the amount of enemies hit during each attack.
+
+-
+don.1001.nom=Circular attack
+-
+don.1002.description=Increase damage on additional targets.
+-
+don.1002.nom=Shear
+-
+don.1003.description=No longer hit additional enemies, but increase the damage caused.
+-
+don.1003.nom=Trump card
+-
+don.1004.description=Slows down the main target.
+
+-
+don.1004.nom=Duelist
+-
+don.1005.description=Consecutive attacks deal more and more damage.
+-
+don.1005.nom=Chain strike
+-
+don.1006.description=Give a chance to parry the attacks received.
+-
+don.1006.nom=Parry
+-
+don.1007.description=Damage is increased against the last enemy attacking you.
+-
+don.1007.nom=Ripost
+-
+don.1008.description=Not attacking for a while increases the damage of the next attack.
+-
+don.1008.nom=Balestra
+-
+AideKS=We're working hard to make Transformice Adventures as fun as possible. You can help us making it possible by supporting us on Kickstarter! Help us, and you will receive collector items when the game is out, both for Transformice AND Transformice Adventures!
+-
+AideKS.aimer=Do you like Transformice Adventures?
+-
+bouton.AideKS=Support Transformice Adventures on Kickstarter
+-
+donsElisah=Élisah's Gifts
+-
+ecurie=Stable
+-
+ecurie.invoquerFamilier=Summon
+-
+ecurie.rappelerFamilier=Call back
+-
+flyer.countdown=The Demo ends in: %1 days
+-
+flyer.texte=We need your help!
+Participate to the Kickstarter to support the game and be part of the closed beta!
+-
+profil.armeNonEquipable=This weapon can't be equipped.
+-
+profil.familiers=Pets: 
+-
+profil.niveau=Level: 
+-
+profil.titreEnCours=Current title: 
+-
+ui.aucun=None
+-
+ui.choisir=Choose
+-
+ui.competenceActive=Current
+-
+ui.competences=Skills
+-
+ui.dons=Gifts
+-
+ui.equipements=Equipments
+-
+ui.metierActif=Current job
+-
+ui.metierPrincipal=Main job
+-
+ui.metierSecondaire=Secondary job
+-
+ui.metiers=Jobs
+-
+ui.modifier=Edit
+-
+ui.nonDisponible=Not available
+-
+comp.desc.1006=Concoct carefully and throw a herbal elixir. Upon landing, it explodes, healing nearby allies over time and poisoning enemies 
+-
+comp.desc.1007=Caught red-handed? Turn yourself invisible in a cloud of smoke! Your next attack will be more effective, but will break your invisibility.
+-
+comp.desc.1009=Use your cauldron to gather ingredients that enemies drop during the fight, and it will deal damage, heal you, or increase your defense, depending on the ingredients!
+Once the recipe is over, you can click to clean your cauldron and heal you and your pet.
+-
+comp.desc.1010=Set the table! Instantly throw a picnic blanket hiding a sharp trap on the ground. When an enemy steps on it, the trap will trigger, damaging and immobilizing all the nearby enemies.
+Enemies caught in the trap also have a high chance of dropping ingredients.
+-
+comp.desc.1011=The pen is mightier than the sword! Gather and stock a nearby Testimony.
+After gathering two, write a Report with various effects depending on the Testimonies.
+-
+comp.desc.1012=Draw a card from your deck full of aces!
+- Ace of Clubs: Boost your next physical attack.
+- Ace of Diamonds: Throw a card, immobilizing and stunning the first enemy hit.
+- Ace of Spades: Throw a piercing card, dealing damage in a line.
+- Ace of Hearts: Heal allies in the target area.
+-
+comp.desc.1013=Use your green thumbs and spawn a friendly plant at your feet.
+
+- Thorns: Can attract enemy attacks. After it grows, also reflect a part of the damage received.
+- Lily-of-the-valley: Heal nearby injured allies.
+- Thistle: Attack nearby enemies.
+
+Plants can grow up to two times if you stay near them.
+-
+comp.desc.1014=Write your way to victory, on the spot! Activates a Testimony on the ground, turning it into an area with various effects, depending on the Testimony's type.
+-
+comp.nom.1006=Elixir
+-
+comp.nom.1007=Vanish
+-
+comp.nom.1009=Cauldron
+-
+comp.nom.1010=Picnic Trap
+-
+comp.nom.1011=Report
+-
+comp.nom.1012=Card Trick
+-
+comp.nom.1013=Green Thumb
+-
+comp.nom.1014=Interview
+-
+metier.desc.1=Botanists are plant specialists! They can throw potions that will deal damage to enemies while healing allies, and their Green Thumb skill allows them to spawn plants that will help them in combat.
+-
+metier.desc.2=Chefs got more than a trick in their cooking pot! They can gather ingredients around to cook some recipes that will either heal allies, deal damage to enemies, or increase your defense.
+Their picnic trap is also very efficient at slowing down potential foes!
+-
+metier.desc.3=Journalists are always at the heart of the action! On the field, these information peddlers make use of testimonies collected from allies and enemies to their news and reports!
+-
+metier.desc.4=Their sleeves full of cards, "Tricksters" are shady street performers. Deceptive scammer, they wander around the streets of Kürbisses-Nacht.
+These prestidigitators are cunning, throwing cards and smoke bombs to fool their prey before disappearing!
+-
+metier.nom.1=Botanist
+-
+metier.nom.2=Chef
+-
+metier.nom.3=Journalist
+-
+metier.nom.4=Trickster
+-
+metier.nouveau=New job
+-
+obj_araignée=Kill the spider.
+-
+obj_clique_droit=Click on the right mouse button to use your bandage and heal.
+-
+obj_clique_gauche=Click on the left mouse button to use your weapon and attack an enemy.
+-
+obj_compétence=Press 1 or 2 to use a skill.
+-
+obj_continuez=Continue your progression.
+-
+obj_donjon=Click on the billboard to start a dungeon. You can start a dungeon in solo, invite friends, or find other players automatically. You will loot fabulous rewards at each completed dungeon!
+-
+obj_déplacement=Use the arrow keys on your keyboard to move.
+-
+obj_metier=Talk to Mura to change your job. You can learn a secondary job starting level 10. Don't hesitate to test various combinations, changing your job is free!
+-
+obj_papaille=Talk with Papaille.
+-
+obj_soins=Heal the pet on the ground to get it back on its feet. Use your bandage or your Elixir.
+-
+option.afficherPseudo=Display own nickname
+-
+option.divers=Miscellaneous
+-
+option.effetEau=Water effects
+-
+option.effetLumiere=Lighting effects
+-
+option.effets=Visual effects
+-
+option.optimAuto=Automatic optimizations
+-
+option.pleinEcran=Fullscreen mode
+-
+SlotEquipement1=Head
+-
+SlotEquipement2=Neck
+-
+SlotEquipement3=Body
+-
+SlotEquipement4=Glasses
+-
+SlotEquipement5=Mouth
+-
+SlotEquipement6=Ears
+-
+SlotEquipement7=Fur
+-
+SlotEquipement8=Tail
+-
+SlotEquipement9=Gloves
+-
+SlotEquipement10=Haircut
+-
+SlotEquipement21=Right Hand
+-
+SlotEquipement22=Left Hand
+-
+talent.type.0=Weapons
+-
+talent.type.1=Skills
+-
+talent.type.2=Mouse
+-
+talents=Talents
+-
+talents.obtenir=Get for %1 talent points
+-
+talents.palierNonDisponibleDemo=This level isn't available in the demo.
+-
+talents.pointsRestant=You have %1 remaining talent points.
+-
+talent.19.description=Increase the fire rate.
+-
+talent.19.nom=Archer
+-
+talent.20.description=The further away the target is, the more damage is done.
+-
+talent.20.nom=Straight shot
+-
+talent.21.description=Repell the target if it's too close.
+-
+talent.21.nom=Point blank shot
+-
+talent.22.description=Shooting an isolated enemy increases the damage done.
+-
+talent.22.nom=Marksman's path
+-
+talent.23.description=Your pet sometimes brings back your arrows.
+-
+talent.23.nom=Training : Gatherer
+-
+talent.24.description=Increase the bow's damage but reduces the fire rate.
+-
+talent.24.nom=Focused shot
+-
+talent.arbre.4=Bow
+-
+talent.25.description=Increase personal heal.
+-
+talent.25.nom=Nurse
+-
+talent.26.description=Increase the initial heal of bandages.
+-
+talent.26.nom=First aid
+-
+talent.27.description=Increase the periodic heal of bandages.
+-
+talent.27.nom=Treatment
+-
+talent.28.description=Increase the bandages' use recovery speed.
+-
+talent.28.nom=Rescuer's path
+-
+talent.29.description=Bandages heal an extra ally.
+-
+talent.29.nom=Group therapy
+-
+talent.30.description=Your pet can heal injured allies.
+-
+talent.30.nom=Training : Search and rescue
+-
+talent.arbre.5=Bandage
+-
+talent.43.description=Increase the radius of the Elixir.
+-
+talent.43.nom=Doctors without limits
+-
+talent.44.description=Temporarily reduce the damage from enemies affected by the Elixir.
+-
+talent.44.nom=Anesthetic decoction
+-
+talent.45.description=Temporarily slow the enemies affected by the Elixir.
+-
+talent.45.nom=Hypodermic decoction
+-
+talent.46.description=Increase the periodic damage of the Elixir.
+-
+talent.46.nom=Full Alchemist
+-
+talent.47.description=Allies touched by your Elixir suffer less elemental damage from enemies.
+-
+talent.47.nom=Antipyretic medicine
+-
+talent.48.description=Allies under the effect of your Elixir can not be slowed down.
+-
+talent.48.nom=Stimulating medicine
+-
+talent.49.description=Your plants grow faster if near your pet.
+-
+talent.49.nom=Training: Gardener
+-
+talent.50.description=The Lily-of-the-valley is planted first. Improve the heal it provides.
+-
+talent.50.nom=Pharmaceutical crop
+-
+talent.51.description=Thorns grow faster.
+-
+talent.51.nom=Spiky fertilizer
+-
+talent.52.description=Increase the health of your plants.
+-
+talent.52.nom=Herbalist
+-
+talent.53.description=The thistle is planted first. Improve the attack range of the thistle.
+-
+talent.53.nom=Wild crop
+-
+talent.54.description=The Lily-of-the-valley heals you in addition to healing its target.
+-
+talent.54.nom=Curative fertilizer
+-
+talent.arbre.23=Botanist - Elixir
+-
+talent.arbre.24=Botanist - Green Thumb
+-
+talent.13.description=Increase the maximum amount of uses.
+-
+talent.13.nom=Protector
+-
+talent.14.description=Blocked attacks deal damage to the attacker.
+-
+talent.14.nom=Riposting parry
+-
+talent.15.description=After parrying an attack, temporarily reduce the damage received.
+-
+talent.15.nom=Assertive parry
+-
+talent.16.description=Increase the weapon's use recovery speed.
+-
+talent.16.nom=Sentinel's path
+-
+talent.17.description=Your pet can also parry attacks.
+-
+talent.17.nom=Training : Guard
+-
+talent.18.description=Increases the power of heal received.
+-
+talent.18.nom=Galvanizing parry
+-
+talent.arbre.3=Shield
+-
+talent.31.description=Increase the recipes' effect duration.
+-
+talent.31.nom=Saucier
+-
+talent.32.description=Your cauldron can be attacked by enemies.
+-
+talent.32.nom=Fragrant sauce
+-
+talent.33.description=Your pet can add nearby ingredients to your cauldron.
+-
+talent.33.nom=Training: Clerk
+-
+talent.34.description=Reduce the damage received when carrying your cauldron.
+-
+talent.34.nom=Waiter
+-
+talent.35.description=Increase the heal provided by the cauldron.
+-
+talent.35.nom=Refreshing sauce
+-
+talent.36.description=Increase the damage done by the cauldron.
+-
+talent.36.nom=Spicy sauce
+-
+talent.37.description=Reduce the trap's arming time after being placed.
+-
+talent.37.nom=Trapper
+-
+talent.38.description=Increase the stun duration of the trap.
+-
+talent.38.nom=Scathing trap
+-
+talent.39.description=Increase the damage of the trap.
+-
+talent.39.nom=Sharp trap
+-
+talent.40.description=Trap's damage progressively increases as long as it has not been triggered.
+-
+talent.40.nom=Tracker
+-
+talent.41.description=Your pet can reactivate a triggered trap.
+-
+talent.41.nom=Training: Hunter
+-
+talent.42.description=Slow down the enemies hit by the trap.
+-
+talent.42.nom=Sticky trap
+-
+talent.arbre.21=Chef - Cauldron
+-
+talent.arbre.22=Chef - Picnic Trap
+-
+talent.7.description=Increase the maximum amount of uses.
+-
+talent.7.nom=Vicious
+-
+talent.8.description=Increase the poison damage dealt by the dagger.
+-
+talent.8.nom=Sly fang
+-
+talent.9.description=Increase the initial damage of the dagger.
+-
+talent.9.nom=Impactful fang
+-
+talent.10.description=Increase the weapon's use recovery speed.
+-
+talent.10.nom=Predator's path
+-
+talent.11.description=Initial damage dealt to unpoisoned enemies is increased.
+-
+talent.11.nom=Fierce fang
+-
+talent.12.description=Damage is increased against targets with less than 50% of remaining health.
+-
+talent.12.nom=Merciless fang
+-
+talent.arbre.2=Dagger
+-
+talent.1.description=Increase the maximum amount of uses.
+-
+talent.1.nom=Swordsman
+-
+talent.2.description=Increase the range of your sword.
+-
+talent.2.nom=Long blade
+-
+talent.3.description=Increase the amount of enemies hit per attack.
+-
+talent.3.nom=Wide blade
+-
+talent.4.description=Increase the weapon's use recovery speed.
+-
+talent.4.nom=Warrior's path
+-
+talent.5.description=Temporarily increases the damage of the sword after hitting at least 3 enemies simultaneously.
+-
+talent.5.nom=Thirsty blade
+-
+talent.6.description=Touching a single target gives a chance to not consume a charge.
+-
+talent.6.nom=Precise blade
+-
+talent.arbre.1=Sword
+-
+talent.79.description=The more your pet is injured, the less damage it receives. 
+-
+talent.79.nom=Don't Stop Me Now
+-
+talent.80.description=Increases the heal received by your pet.
+-
+talent.80.nom=Good Samaritan
+-
+talent.81.description=Increase the speed attack of your pet.
+-
+talent.81.nom=Flash
+-
+talent.82.description=When you are down, your pet tries to get you up.
+-
+talent.82.nom=The Real MVPet
+-
+talent.83.description=Increase the damage of your pet.
+-
+talent.83.nom=Berserk
+-
+talent.84.description=Increase the maximum health of your pet.
+-
+talent.84.nom=Inevitable
+-
+talent.arbre.29=Pet
+-
+talent.67.description=Reduce Card trick's cooldown.
+-
+talent.67.nom=Dealer
+-
+talent.68.description=Increase the power of the ace of spades. It now deals fire damage.
+-
+talent.68.nom=Burning spades
+-
+talent.69.description=Freeze the enemies hit by the ace of diamonds and increase the stunning duration.
+-
+talent.69.nom=Freezing diamonds
+-
+talent.70.description=Increase the heal of your ace of hearts on you and your pet.
+-
+talent.70.nom=Queen of hearts
+-
+talent.71.description=After using Card trick, the damage of your pet's next attack is increased.
+-
+talent.71.nom=Training : White rabbit
+-
+talent.72.description=Decrease the ace of clubs's damage bonus but gives a shield upon activating.
+-
+talent.72.nom=Jack of clubs
+-
+talent.73.description=Vanish removes all movement impairments.
+-
+talent.73.nom=Escapology
+-
+talent.74.description=Vanish heals you upon activating
+-
+talent.74.nom=Intermission
+-
+talent.75.description=Increase the damage bonus granted by the Vanish skill.
+-
+talent.75.nom=Acrobatics
+-
+talent.76.description=Stuns the first enemy hit while under Vanish's invisibility
+-
+talent.76.nom=Stunning performance
+-
+talent.77.description=Your pet vanishes with you and attacks your first target.
+-
+talent.77.nom=Training : Circus
+-
+talent.78.description=Vanish is automatically triggered when getting too much damage.
+-
+talent.78.nom=Bowing out
+-
+talent.arbre.27=Trickster - Card Trick
+-
+talent.arbre.28=Trickster - Vanish
+-
+talent.55.description=Activating a testimony heals you at the same time.
+-
+talent.55.nom=Scholar
+-
+talent.56.description=Increase the heal provided by your reports.
+-
+talent.56.nom=Soothing chronicle
+-
+talent.57.description=Increase the elemental damage done by your reports.
+-
+talent.57.nom=Diversified chronicle
+-
+talent.58.description=When your pet is down, it regularly generates heal testimonials.
+-
+talent.58.nom=Grieving chronicle
+-
+talent.59.description=Your pet sometimes reveal a random testimony.
+-
+talent.59.nom=False testimony
+-
+talent.60.description=Activating a healing testimonial gives you a temporary shield.
+-
+talent.60.nom=Preventive chronicle
+-
+talent.61.description=Increase the radius of interviews.
+-
+talent.61.nom=Informer
+-
+talent.62.description=Activating a heal testimonial reduce Interview's cooldown.
+-
+talent.62.nom=Sanitary investigation
+-
+talent.63.description=Activating an elemental testimonial reduce Interview's cooldown.
+-
+talent.63.nom=Dangerous investigation
+-
+talent.64.description=Healing interviews on downed allies are increased.
+-
+talent.64.nom=Emergency investigation
+-
+talent.65.description=Increase the pet's damage while he is in the effect area of an interview.
+-
+talent.65.nom=Training : Witness
+-
+talent.66.description=Reduce the damage taken while in the effect area of an interview.
+-
+talent.66.nom=Journalistic immunity
+-
+talent.arbre.25=Journalist - Report
+-
+talent.arbre.26=Journalist - Interview
+-
+titre.0=No title
+-
+titre.1=Guard
+-
+titre.2=Stable mouse
+-
+titre.3=Billboard
+-
+titre.4=Adventurer
+-
+titre.5=Explorer
+-
+titre.6=Fighter
+-
+titre.7=Daredevil
+-
+titre.8=Villager
+-
+titre.9=Meadow mouse
+-
+titre.10=Volunteer
+-
+titre.11=Rookie
+-
+titre.12=Good samaritan
+-
+titre.13=Little mouse
+-
+titre.14=Jobs
+-
+editeur.modeCollisionActive=Collision mode: on
+-
+editeur.modeCollisionDesactive=Collision mode: off
+-
+statequipement.1=Attack bonus: %1%
+-
+statequipement.2=Attack bonus for skills: %1%
+-
+statequipement.3=Attack bonus for weapons: %1%
+-
+statequipement.4=Healing bonus: %1%
+-
+statequipement.5=Damage bonus: %1%
+-
+statequipement.6=Max health bonus: %1%
+-
+statequipement.7=Fire damage: %1
+-
+statequipement.8=Ice damage: %1
+-
+statequipement.9=Lightning damage: %1
+-
+statequipement.10=Resistance bonus: %1%
+-
+statequipement.11=Pet's max health bonus: %1%
+-
+statequipement.12=Pet damage bonus: %1%
+-
+statequipement.13=Poison damage: %1
+-
+equipement.25001.nom=Training bow
+-
+equipement.25002.nom=Noble bow
+-
+equipement.25003.nom=Ornate bow
+-
+equipement.25004.nom=Elisean bow
+-
+equipement.25005.nom=Coldsting's bow
+-
+equipement.26001.nom=Simple bandage
+-
+equipement.24001.nom=Training shield
+-
+equipement.24002.nom=Noble shield
+-
+equipement.24003.nom=Ornate shield
+-
+equipement.24004.nom=Elisean shield
+-
+equipement.24005.nom=Coldsting's shield
+-
+equipement.23001.nom=Training dagger
+-
+equipement.23002.nom=Noble dagger
+-
+equipement.23003.nom=Ornate dagger
+-
+equipement.23004.nom=Elisean dagger
+-
+equipement.23005.nom=Coldsting's sting
+-
+equipement.21001.nom=Training sword
+-
+equipement.21002.nom=Noble sword
+-
+equipement.21003.nom=Ornate sword
+-
+equipement.21004.nom=Elisean sword
+-
+equipement.21005.nom=Spider leg
+-
+equipement.21006.nom=Wasp sting
+-
+equipement.21007.nom=Frog's eye
+-
+equipement.21008.nom=Coldsting's blade
+-
+equipement.22001.nom=Training greatsword
+-
+equipement.22002.nom=Noble greatsword
+-
+equipement.22003.nom=Ornate greatsword
+-
+equipement.22004.nom=Elisean claymore
+-
+equipement.22005.nom=Coldsting's claymore
+-
+equipement.7001.nom=Jewel of gratitude
+-
+equipement.7002.nom=Small bell
+-
+equipement.4001.nom=Fortuneteller's veil
+-
+equipement.4002.nom=Ear of wheat
+-
+equipement.4003.nom=Old wooden pipe
+-
+equipement.4004.nom=Pencil
+-
+equipement.5001.nom=Floral earrings
+-
+equipement.5002.nom=Farmer's earrings
+-
+equipement.5003.nom=Pink bow
+-
+equipement.5004.nom=Fortuneteller's earrings
+-
+equipement.5005.nom=Brass earrings
+-
+equipement.5006.nom=Daisy
+-
+equipement.5007.nom=Hibiscus
+-
+equipement.5008.nom=Gratitude earrings
+-
+equipement.5009.nom=Don's fin
+-
+equipement.1.nom=Rookie hero's helmet
+-
+equipement.2.nom=Chef's hat
+-
+equipement.3.nom=Botanist's bandana
+-
+equipement.4.nom=Fortuneteller's hat
+-
+equipement.5.nom=Journalist's cap
+-
+equipement.6.nom=Trickster's fedora
+-
+equipement.7.nom=Gratitude Krown
+-
+equipement.8.nom=Explorer's hat
+-
+equipement.9.nom=Classic top hat
+-
+equipement.10.nom=Farmer's straw hat 
+-
+equipement.11.nom=Spring flower wreath
+-
+equipement.12.nom=Autumn flower wreath
+-
+equipement.13.nom=Blue winter cap
+-
+equipement.14.nom=Starry hat
+-
+equipement.15.nom=Feather bonnet
+-
+equipement.16.nom=White bow headband
+-
+equipement.17.nom=Devilhorn's Kabuto helmet
+-
+equipement.18.nom=Coldsting's down
+-
+equipement.9001.nom=Turquoise sidecut
+-
+equipement.9002.nom=Blonde bob with bangs
+-
+equipement.9003.nom=Blonde bun with bangs
+-
+equipement.9004.nom=French braid
+-
+equipement.9005.nom=Brown bangs
+-
+equipement.9006.nom=Man bun
+-
+equipement.9007.nom="Fairy waves" hairstyle
+-
+equipement.1001.nom=Chef's scarf
+-
+equipement.1002.nom=Rookie hero's cape
+-
+equipement.1003.nom=Green scarf
+-
+equipement.1004.nom=Flower choker
+-
+equipement.1005.nom=Blue lace collar
+-
+equipement.1006.nom=Shiny neckbell
+-
+equipement.1007.nom=Red bowtie
+-
+equipement.1008.nom=Devilhorn's elytra
+-
+equipement.1009.nom=Coldsting's wings
+-
+equipement.6002.nom=Grey fur
+-
+equipement.6003.nom=White fur
+-
+equipement.6004.nom=Black fur
+-
+equipement.6005.nom=Field mouse fur
+-
+equipement.6006.nom=Town mouse fur
+-
+equipement.6007.nom=Gratitude fur
+-
+equipement.6008.nom=White spotted brown fur
+-
+equipement.6009.nom=Dark brown fur
+-
+equipement.6010.nom=Fluffy fur
+-
+equipement.6011.nom=Cockatiel fur
+-
+equipement.6012.nom=Cloudy fur
+-
+equipement.6013.nom=White chinchilla fur
+-
+equipement.6014.nom=Tiger fur
+-
+equipement.8001.nom=Capital guard's gloves
+-
+equipement.8002.nom=Leather gloves
+-
+equipement.3001.nom=Fighter's blindfold
+-
+equipement.3002.nom=Nose clip glasses
+-
+equipement.3003.nom=Blue pearl
+-
+equipement.3004.nom=Ornate tiara
+-
+equipement.2001.nom=Kitchen apron
+-
+equipement.2002.nom=Gardening apron
+-
+equipement.2003.nom=Chef's apron
+-
+equipement.2004.nom=Heart apron
+-
+equipement.2005.nom=Journalist's shirt
+-
+equipement.2006.nom=Farmer's white tunic
+-
+equipement.2007.nom=Farmer's green tunic
+-
+equipement.2008.nom=Gracious tunic
+-
+equipement.2009.nom=Green tartan shirt
+-
+equipement.2010.nom=Woodcutter's shirt
+-
+equipement.2011.nom=Waiter's vest
+-
+equipement.2012.nom=Wool poncho
+-
+equipement.2013.nom=Trickster's coat
+-
+equipement.2014.nom=Explorer's shirt
+-
+equipement.2015.nom=Capital guard's armor
+-
+equipement.2016.nom=Leather apron
+-
+equipement.2017.nom=Don's jacket
+-
+communaute.1.nom=International
+-
+communaute.2.nom=French
+-
+communaute.3.nom=Russian
+-
+communaute.4.nom=Brazilian
+-
+communaute.5.nom=Spanish
+-
+communaute.6.nom=Taiwanese
+-
+communaute.7.nom=Turkish
+-
+communaute.8.nom=Skandinavian
+-
+communaute.9.nom=Polish
+-
+communaute.10.nom=Hungarian
+-
+communaute.11.nom=Dutch
+-
+communaute.12.nom=Romanian
+-
+communaute.13.nom=Indonesian
+-
+communaute.14.nom=German
+-
+communaute.15.nom=English
+-
+communaute.16.nom=Arabic
+-
+communaute.17.nom=Filipino
+-
+communaute.18.nom=Lithuanian
+-
+communaute.19.nom=Japanese
+-
+communaute.20.nom=Chinese
+-
+communaute.21.nom=Finnish
+-
+communaute.22.nom=Czech
+-
+communaute.23.nom=Croatian
+-
+communaute.24.nom=Slovak
+-
+communaute.25.nom=Bulgarian
+-
+communaute.26.nom=Latvian
+-
+communaute.27.nom=Israeli
+-
+communaute.28.nom=Italian
+-
+communaute.29.nom=Estonian
+-
+communaute.30.nom=Azerbaijani
+-
+communaute.31.nom=Portuguese
+-
+droit_tribu.1.description=Leader
+-
+droit_tribu.1.nom=Leader
+-
+droit_tribu.2.description=Can change the greeting message
+-
+droit_tribu.2.nom=Greeting message
+-
+droit_tribu.3.description=Can edit ranks
+-
+droit_tribu.3.nom=Edit ranks
+-
+droit_tribu.4.description=Can change the members' ranks
+-
+droit_tribu.4.nom=Assign rank
+-
+droit_tribu.5.description=Can invite new members
+-
+droit_tribu.5.nom=Invite
+-
+droit_tribu.6.description=Can exclude members
+-
+droit_tribu.6.nom=Exclude members
+-
+droit_tribu.7.description=Can play music
+-
+droit_tribu.7.nom=Music
+-
+droit_tribu.8.description=Can change Tribe House map
+-
+droit_tribu.8.nom=Change Transformice tribe map
+-
+droit_tribu.9.description=Can load a map (/np @code)
+-
+droit_tribu.9.nom=Transformice map loading
+-
+droit_tribu.10.description=Can manage the forum
+-
+droit_tribu.10.nom=Manage the forum
+-
+TG_0=Stooge
+-
+TG_1=Cooker
+-
+TG_2=Soldier
+-
+TG_3=Treasurer
+-
+TG_4=Recruiter
+-
+TG_5=Hunteress
+-
+TG_6=Initiated
+-
+TG_7=Shaman Apprentice
+-
+TG_8=Tribe's Shaman
+-
+TG_9=Spiritual Chief
+-
+bouton.envoyerMessage=Send message
+-
+erreur.tribulle2.joueurDejaMarie=The player %1 is already married.
+-
+erreur.tribulle2.joueurInconnu=Unknown player
+-
+erreur.tribulle2.joueurNonConnecte=The player %1 is not connected.
+-
+erreur.tribulle2.limiteAmisAtteinte=You can't add more players in your friend list.
+-
+erreur.tribulle2.limiteAtteinte=Limit reached.
+-
+erreur.tribulle2.limiteIgnoresAtteinte=You can't add more players in your blacklist.
+-
+erreur.tribulle2.nomIndisponible=This name %1 is not available.
+-
+erreur.tribulle2.nomInvalide=The name %1 is invalid.
+-
+erreur.tribulle.0=Success
+-
+erreur.tribulle.1=The player is already in a tribe.
+-
+erreur.tribulle.2=The player is not connected.
+-
+erreur.tribulle.3=The name is invalid.
+-
+erreur.tribulle.4=This name is not available.
+-
+erreur.tribulle.5=The player is already your friend.
+-
+erreur.tribulle.6=The player is not your friend.
+-
+erreur.tribulle.7=Invalid author.
+-
+erreur.tribulle.8=The player is already in your blacklist.
+-
+erreur.tribulle.9=The player is not in your blacklist.
+-
+erreur.tribulle.10=Invalid ID.
+-
+erreur.tribulle.11=Internal error.
+-
+erreur.tribulle.12=Invalid address.
+-
+erreur.tribulle.13=Invalid channel.
+-
+erreur.tribulle.14=Forbidden channel.
+-
+erreur.tribulle.15=You are already in this channel.
+-
+erreur.tribulle.16=You are not in a tribe.
+-
+erreur.tribulle.17=You don't have sufficient rights.
+-
+erreur.tribulle.18=Maximum amount of players reached.
+-
+erreur.tribulle.19=The rank has not been changed.
+-
+erreur.tribulle.20=Forbidden.
+-
+erreur.tribulle.21=Invalid tribe.
+-
+erreur.tribulle.22=Not enough %1!
+-
+erreur.tribulle.23=%1 disabled the whispers
+-
+erreur.tribulle.24=No result.
+-
+erreur.tribulle.29=You are already married.
+-
+erreur.tribulle.30=You must wait one hour before getting married again.
+-
+erreur.tribulle.31=The player is already married.
+-
+erreur.tribulle.32=The player must wait an hour before getting married again.
+-
+erreur.tribulle.33=Expired request.
+-
+jeu.description.bouboum=Compete against your friends on Bouboum. Be the fastest and smartest to avoid bombs and get rid of your enemies. Bombs and powerups will be your weapons, choose wisely. Be the last one standing!
+-
+jeu.description.deadmaze=Dead Maze is a 2D MMO game set in a destroyed contemporary world, filled with zombies. Explore the world, scavenge and craft as many items as possible, to survive the hostile environment and upgrade your gear and camp as you go.
+-
+jeu.description.fortoresse=Charge! The fortress is under attack. Take up arms to defend it with your allies. Adapt your surroundings to your needs, build pixel defensive walls and destroy those of your enemies.
+-
+jeu.description.nekodancer=Rock your body on Nekodancer. Put on your fur-vorite tunes and let's dance! Get some purr-fects to be the star of the catfloor!
+-
+jeu.description.runforcheese=You’re the almighty shaman mouse. Gather as much cheese as possible to feed the starving mice in this original endless runner.
+-
+jeu.description.transformice=Come join all other mice to gather as much cheese as possible on Transformice. Play with players from all around the world, chat live with your friends and customize your mouse.
+-
+popup.dejaDemande=%1 has already been invited, but hasn't answered yet.
+-
+text.rangTribu=Rank
+-
+texte.dateEntreeTribu=Tribe join date: %1
+-
+texte.dateEntreeTribuSimple=Tribe join date
+-
+texte.infoSanction.heures.avatar=You are not allowed to change avatar for %1 hour(s).
+-
+texte.infoSanction.heures.muteforum=You are not allowed to post for %1 hour(s).
+-
+texte.infoSanction.heures.mutemessage=You are not allowed to send private messages for %1 hour(s).
+-
+texte.infoSanction.heures.profile=You are not allowed to edit profile for %1 hour(s).
+-
+texte.infoSanction.heures.report=You are not allowed to report for %1 hour(s).
+-
+texte.infoSanction.permanente.avatar=You are not allowed to change avatar.
+-
+texte.infoSanction.permanente.muteforum=You are not allowed to post.
+-
+texte.infoSanction.permanente.mutemessage=You are not allowed to send private messages.
+-
+texte.infoSanction.permanente.profile=You are not allowed to edit your profile.
+-
+texte.infoSanction.permanente.report=You are not allowed to report.
+-
+texte.infoSanction.terminee.avatar=You can change your avatar again.
+-
+texte.infoSanction.terminee.muteforum=You can post again.
+-
+texte.infoSanction.terminee.mutemessage=You can send private messages again.
+-
+texte.infoSanction.terminee.profile=You can edit profile again.
+-
+texte.infoSanction.terminee.report=You can report again.
+-
+texte.messagerie.nouveauMessage=You have a new message from %1.
+-
+texte.messagerie.nouveauxMessages=You have %1 new messages.
+-
+texte.resultat.auteurInvalide=Unknown user, please reconnect.
+-
+texte.resultat.authentificationInvalide=Invalid login or password.
+-
+texte.resultat.authentificationRefusee=Connection refused because you are banned.
+-
+texte.resultat.deconnecteDuServeur=Disconnected from server.
+-
+texte.resultat.delaiAttenteDepasse=The time limit of the request has been reached.
+-
+texte.resultat.delaiEntreMessagesInsuffisant=You must wait %1 seconds between two messages.
+-
+texte.resultat.delaiEntrePostsInsuffisant=You must wait %1 seconds between two posts.
+-
+texte.resultat.delaiEntreRecherchesInsuffisant=You must wait a little before doing another search.
+-
+texte.resultat.delaiReauthentification=You must wait %1 seconds before being able to log in.
+-
+texte.resultat.doublePost=Please wait a few seconds before submitting the message again.
+-
+texte.resultat.droitsInsuffisants=You don't have enough rights to do this action.
+-
+texte.resultat.echecCodeCertification=The certification code you entered is invalid.
+-
+texte.resultat.echecDefinirMailIdentiquePrecedent=The email you entered is the same as the one you already registered.
+-
+texte.resultat.echecVerificationCaptcha=The captcha you entered is invalid.
+-
+texte.resultat.erreurInterne=Internal error.
+-
+texte.resultat.formatFichierInvalide=Invalid file format
+-
+texte.resultat.imageTropGrosse=The image cannot exceed %1 Kb.
+-
+texte.resultat.inactivite=The page has timed out. Please try again.
+-
+texte.resultat.interdit=Forbidden.
+-
+texte.resultat.mailInvalide=Invalid email.
+-
+texte.resultat.maxFavorisAtteint=The maximum number of favorites has been reached: %1.
+-
+texte.resultat.maxMembresConversationAtteint=The maximum participant number to the discussion has been reached: %1.
+-
+texte.resultat.maxProfondeurSectionAtteint=Section max depth has been reached.
+-
+texte.resultat.maxSectionsAtteint=The maximum number of sections of the forum has been reached: %1.
+-
+texte.resultat.messageTropCourt=The message must contain at least %1 character(s).
+-
+texte.resultat.messageTropLong=The message must not contain more than %1 characters.
+-
+texte.resultat.objetTropCourt=The subject must contain at least %1 characters.
+-
+texte.resultat.objetTropLong=The subject must not contain more than %1 characters.
+-
+texte.resultat.pasDeDestinataireValide=The players are invalid, ignoring you or are in your blacklist.
+-
+texte.resultat.rechercheDesactivee=The search engine is temporarily disabled.
+-
+texte.resultat.rechercheTropCourte=The search term must contain at least %1 characters.
+-
+texte.resultat.rechercheTropLongue=The search term cannot contain more than %1 characters.
+-
+texte.resultat.serveurNeRepondsPas=The server doesn't answer.
+-
+texte.resultat.succes=Success!
+-
+texte.resultat.succesDemandeDefinirMail=Your demand for linking your email to your account has been handled. You will receive a validation email.
+-
+texte.resultat.tempsJeuInsuffisant=Insufficient play time (two hours).
+-
+texte.resultat.timeoutRequete=The request has expired.
+-
+texte.resultat.titreTropCourt=The title must contain at least %1 characters.
+-
+texte.resultat.titreTropLong=The title must not contain more than %1 characters.
+-
+texte.resultat.tribuSanctionnee=You cannot do this because your tribe is sanctioned.
+-
+texte.resultat.utilisateurInexistant=Non-existent player.
+-
+tribu.chef=Spiritual chief
+-
+tribu.memb=Member
+-
+tribu.nouv=New member
+-
+{trad#TG_0}=Stooge
+-
+{trad#TG_1}=Cooker
+-
+{trad#TG_2}=Soldier
+-
+{trad#TG_3}=Treasurer
+-
+{trad#TG_4}=Recruiter
+-
+{trad#TG_5}=Hunteress
+-
+{trad#TG_6}=Initiated
+-
+{trad#TG_7}=Shaman Apprentice
+-
+{trad#TG_8}=Tribe's Shaman
+-
+{trad#TG_9}=Spiritual Chief
+-
+{trad#tribu.chef}=Spiritual chief
+-
+{trad#tribu.memb}=Member
+-
+{trad#tribu.nouv}=New member
+-
+titre.1.nom=Admin
+-
+titre.2.nom=Mapcrew
+-
+titre.3.nom=Modsent
+-
+titre.4.nom=Referee
+-
+titre.5.nom=Sentry
+-
+titre.6.nom=Moderator
+-
+type_service.1.nom=None
+-
+type_service.2.nom=Tribulle
+-
+type_service.3.nom=Standalone
+-
+type_service.4.nom=Transformice
+-
+type_service.5.nom=Celousco
+-
+type_service.6.nom=Fortoresse
+-
+type_service.7.nom=Bouboum
+-
+type_service.8.nom=Aaaah
+-
+type_service.9.nom=Forum
+-
+type_service.10.nom=Tool
+-
+type_service.11.nom=Old forum
+-
+type_service.12.nom=Extinction
+-
+type_service.13.nom=General
+-
+type_service.14.nom=Orwell
+-
+type_service.15.nom=Nekodancer
+-
+type_service.16.nom=Run for Cheese
+-
+type_service.17.nom=Dead Maze
+-
+type_service.18.nom=Modules
+-
+type_service.19.nom=Games
+-
+type_service.20.nom=$type_service.20.nom
+-
+type_service.21.nom=Antares
+-
+type_service.22.nom=Transformice Adventures
+-
+chat.amis.signaleAjoutAmi=%1 has been added to your friendlist.
+-
+chat.amis.signaleAjoutListeNoire=%1 has been added to the blacklist.
+-
+chat.amis.signaleAuteurDivorce=You divorced %1.
+-
+chat.amis.signaleConnexionAmi=%1 just connected.
+-
+chat.amis.signaleConnexionAmis=<BL>%1 friends just connected.
+-
+chat.amis.signaleDeconnexionAmi=%1 has disconnected.
+-
+chat.amis.signaleDeconnexionAmis=<BL>%1 friends have disconnected.
+-
+chat.amis.signaleDivorce=%1 put an end to your marriage.
+-
+chat.amis.signaleMarieAvec=You are now married with %1!
+-
+chat.amis.signaleRetireAmi=%1 has been removed from your friends.
+-
+chat.amis.signaleRetraitListeNoire=%1 has been removed from the blacklist.
+-
+chat.message.antiFlood=You have sent too many messages. Please wait a few moments before trying again.
+-
+chat.message.canalDejaPresent=You are already in this discussion channel.
+-
+chat.message.canalInterdit=Forbidden channel
+-
+chat.message.canalInvalide=Invalid channel
+-
+chat.message.canalQuitte=You have left the channel.
+-
+chat.message.canalRejoins=Channel joined
+-
+chat.message.chatPlein=This chat is full. Please wait a few moments before trying again.
+-
+chat.message.compteTropRecentPourChat=You can't talk in this chat for now, because your account has less than %1 hours of playtime.
+-
+chat.message.compteTropRecentPourChuchotement=Since your account has less than %1 hours of playtime, you can't whisper yet players who haven't added you in their friendlist.
+-
+chat.message.erreurListeNoire=This player is in your blacklist.
+-
+chat.message.erreurMute=You have been muted.
+-
+chat.message.joueurInexistant=Disconnected player
+-
+chat.message.joueurNonConnecte=Disconnected player
+-
+chat.message.mute=You can not talk for now.
+-
+chat.message.nomInvalide=The chat name contains invalid characters.
+-
+chat.message.rejoindreCanal=You have joined the channel [%1], use the command /who to list the online members on this channel.
+-
+chat.message.rejoindreCanalTribu=Welcome to your Tribe. Use the command /t to discuss with your Tribe members in your Tribe channel. You can also use the command /t* or /tc to open a new tab for this channel.
+-
+chat.tribu.signaleChangementCodeMaisonTFM=%1 has changed the code of the tribe house to @%2.
+-
+chat.tribu.signaleChangementMessageJour=%1 has changed the greeting message:
+-
+chat.tribu.signaleChangementRang=%1 received the rank %2.
+-
+chat.tribu.signaleConnexionMembre=%1 just connected.
+-
+chat.tribu.signaleConnexionMembres=%1 members just connected.
+-
+chat.tribu.signaleDeconnexionMembre=%1 has disconnected.
+-
+chat.tribu.signaleDeconnexionMembres=%1 members have disconnected.
+-
+chat.tribu.signaleDepartMembre=%1 has left the tribe.
+-
+chat.tribu.signaleDissolutionTribu=The tribe has been dissolved.
+-
+chat.tribu.signaleExclusion=%1 has excluded %2 from the tribe.
+-
+chat.tribu.signaleNouveauMembre=%1 has joined the tribe.
+-
+historique.tribu.changementCodeMaisonTFM=%1 has changed the tribe house code: %2
+-
+historique.tribu.creation=%1 has created the tribe %2!
+-
+historique.tribu.dissolutionTribu=%1 has dissolved the tribe.
+-
+historique.tribu.membreChangeDeRang=%1 has changed the rank of %2 to %3.
+-
+historique.tribu.membreExclu=%1 has kicked %2 out of the tribe.
+-
+historique.tribu.membreInvite=%1 has joined the tribe thanks to %2.
+-
+historique.tribu.membreParti=%1 has left the tribe.
+-
+historique.tribu.messageDuJourChange=%1 has changed the greeting message: %2
+-
+historique.tribu.messageDuJourChange2=%1 has changed the greeting message.
+-
+historique.tribu.nouveauMembre=%1 has joined the tribe.
+-
+interface.amis.amiDeconnecte=<G>%1 (offline)
+-
+interface.amis.bouton.ajouterAmi=Add friend
+-
+interface.amis.bouton.ajouterIgnore=Ignore a player
+-
+interface.amis.bouton.amis=Friends
+-
+interface.amis.bouton.demanderEnMariage=Marriage
+-
+interface.amis.bouton.listeNoire=Ignored
+-
+interface.amis.messageDemandeMariage=Who would you like to make your wedding proposal to?
+-
+interface.amis.texte.aucunAmi=No friends yet :'(
+-
+interface.amis.texte.aucunIgnore=No ignored players
+-
+interface.amis.titre=Friendlist
+-
+interface.tribu.bouton.accueil=Home
+-
+interface.tribu.bouton.ajouterRang=New rank
+-
+interface.tribu.bouton.changerCodeMaisonTFM=Change code
+-
+interface.tribu.bouton.changerMessageJour=Change the message
+-
+interface.tribu.bouton.changerRang=Change the rank
+-
+interface.tribu.bouton.descendre=Go down
+-
+interface.tribu.bouton.designerChef=Designate as the Chief
+-
+interface.tribu.bouton.dissoudreTribu=Dissolve tribe
+-
+interface.tribu.bouton.entrerMaisonTFM=Enter into the tribe house
+-
+interface.tribu.bouton.exclure=Kick out
+-
+interface.tribu.bouton.historique=History logs
+-
+interface.tribu.bouton.inviter=Recruit
+-
+interface.tribu.bouton.membresConnectes=Disconnected members
+-
+interface.tribu.bouton.messagePrive=Whisper
+-
+interface.tribu.bouton.monter=Go up
+-
+interface.tribu.bouton.quitterTribu=Leave the tribe
+-
+interface.tribu.bouton.rangs=Ranks
+-
+interface.tribu.bouton.rejoindre=Join
+-
+interface.tribu.bouton.renommer=Rename
+-
+interface.tribu.bouton.supprimer=Delete
+-
+interface.tribu.bouton.trierParNom=Sort by name
+-
+interface.tribu.bouton.trierParRang=Sort by rank
+-
+interface.tribu.derniere.connexion=Last connection
+-
+interface.tribu.etiquette.codeMaisonTFM=Tribe house code
+-
+interface.tribu.etiquette.membres=Members
+-
+interface.tribu.etiquette.messageJour=Greeting message
+-
+interface.tribu.titre.membres=Members
+-
+listeNoire.ajoutImpossible=You can't ignore this player.
+-
+menu.contextuel.annulerDemandeMariage=Cancel the marriage proposal
+-
+menu.contextuel.joueur.ajouterAmi=Add to your friendlist
+-
+menu.contextuel.joueur.chuchoter=Whisper
+-
+menu.contextuel.joueur.chuchoterOnglet=Whisper (tab)
+-
+menu.contextuel.joueur.ignorer=Ignore
+-
+menu.contextuel.joueur.inviterTribu=Invite
+-
+menu.contextuel.joueur.moderation=Moderation
+-
+menu.contextuel.joueur.profil=Profile
+-
+menu.contextuel.joueur.retireIgnore=Remove from your blacklist
+-
+menu.contextuel.joueur.retirerAmi=Remove from your friendlist
+-
+menu.contextuel.joueur.signaler=Report
+-
+menu.contextuel.joueur.tribu=Tribe
+-
+popup.amis.ajoutImpossible=You can't friend this player.
+-
+popup.amis.demandeMariageEnvoye=Your marriage proposal has been sent to %1.
+-
+popup.amis.divorcer.contenu=Are you sure you want to divorce %1?
+-
+popup.amis.divorcer.titre=Divorce
+-
+popup.amis.erreurListeAmis=Friend list error
+-
+popup.amis.ignorerJoueur.contenu=Are you sure you want to ignore %1?
+-
+popup.amis.ignorerJoueur.titre=Ignore player
+-
+popup.amis.resultatAjoutAmi=Add friend result
+-
+popup.amis.resultatDemandeDivorce.titre=Divorce request
+-
+popup.amis.resultatDemandeEnMariage.titre=Marriage proposal
+-
+popup.amis.resultatRepondDemandeEnMariage.titre=Answer to the marriage proposal.
+-
+popup.amis.resultatRetireAmi=Remove friend result
+-
+popup.amis.signaleDemandeEnMariage.contenu=%1 asked your hand in marriage!
+-
+popup.amis.signaleDemandeEnMariage.titre=Marriage proposal
+-
+popup.amis.supprimerAmi.contenu=Are you sure you want to remove %1 from your friendlist?
+-
+popup.amis.supprimerAmi.titre=Remove friend
+-
+popup.ignores.resultatAjoutListeNoire.titre=Add to ignored result
+-
+popup.ignores.resultatRetireListeNoire.titre=Removed from ignored result
+-
+popup.mariage.demandeEnCours=There is already a pending marriage proposal.
+-
+popup.mariage.demandeImpossible=You can't propose marriage to this player.
+-
+popup.tribu.affecterRang.titre=Assign rank
+-
+popup.tribu.ajouterRang.titre=New rank
+-
+popup.tribu.changerCodeMaison.contenu=New code
+-
+popup.tribu.changerCodeMaison.titre=Tribe house code
+-
+popup.tribu.changerMessageJour.titre=Change the message
+-
+popup.tribu.choisirNouveauRang=Please choose the new rank of 
+-
+popup.tribu.creation.information=Attention: creating a tribe costs %1 %2!
+-
+popup.tribu.creation.titre=Tribe creation
+-
+popup.tribu.designerChefSpirituel.etiquette=Nominate %1 as the Spiritual Chief?
+-
+popup.tribu.designerChefSpirituel.titre=Nominate Spiritual Chief
+-
+popup.tribu.dissolution.titre=Tribe dissolution
+-
+popup.tribu.dissoudre.etiquette=Are you sure you want to dissolve the tribe?
+-
+popup.tribu.dissoudre.titre=Dissolve tribe
+-
+popup.tribu.erreurInformationsTribu.titre=Tribe information error
+-
+popup.tribu.erreurIntiverMembre.titre=Player invitation error
+-
+popup.tribu.erreurListeHistorique.titre=History error
+-
+popup.tribu.erreurListeNoire.titre=Blacklist error
+-
+popup.tribu.erreurMembresTribu.titre=Tribe members error
+-
+popup.tribu.erreurRepondInvitationTribu.titre=Invitation answer error
+-
+popup.tribu.exclureMembre.etiquette=Kick %1 out?
+-
+popup.tribu.exclureMembre.titre=Kick a member out
+-
+popup.tribu.exclusion.contenu=You have been kicked out of the tribe.
+-
+popup.tribu.inviter.titre=Invite player
+-
+popup.tribu.messageTropLong=The message is too long.
+-
+popup.tribu.monnaieInsuffisante=You don't have enough %1.
+-
+popup.tribu.pleine=The tribe is full.
+-
+popup.tribu.plusieursChefs=A tribe can't be dissolved if there are multiple chefs.
+-
+popup.tribu.quitter.etiquette=Are you sure you want to leave the tribe?
+-
+popup.tribu.quitter.message.chef=You must designate a new Chief before being able to leave the tribe.
+-
+popup.tribu.quitter.titre=Leave tribe
+-
+popup.tribu.renommerRang.titre=Rename rank %1
+-
+popup.tribu.resultatAffecterRang.titre=Rank assignment result
+-
+popup.tribu.resultatAjouterDroitRang.titre=Add permission result
+-
+popup.tribu.resultatAjouterRang.titre=Add rank result
+-
+popup.tribu.resultatChangerCodeMaisonTFM.titre=House code  change result
+-
+popup.tribu.resultatChangerMessageJour.titre=Message change result
+-
+popup.tribu.resultatCreerTribu.titre=Tribe creation result
+-
+popup.tribu.resultatDesignerChefSpirituel.titre=Spiritual Chief designation result
+-
+popup.tribu.resultatDissoudreTribu.titre=Tribe dissolution result
+-
+popup.tribu.resultatExclureMembre.titre=Exclusion result
+-
+popup.tribu.resultatInverserOrdreRangs.titre=Rank inversion result
+-
+popup.tribu.resultatInviterMembre.titre=Invitation of %1 result
+-
+popup.tribu.resultatRenommerRang.titre=Rename rank result
+-
+popup.tribu.resultatSupprimerDroitRang.titre=Remove permission result
+-
+popup.tribu.resultatSupprimerRang.titre=Remove rank result
+-
+popup.tribu.signaleInvitationTribu.contenu=%1 is inviting you to join the tribe "%2".
+-
+popup.tribu.signaleInvitationTribu.titre=Tribe invitation
+-
+popup.tribu.supprimerRang.etiquette=Delete the rank %1? Members with this rank will be demoted.
+-
+popup.tribu.supprimerRang.titre=Delete rank
+-
+texte.demandeEnMariage.0=%1 agreed to marry you!
+-
+texte.demandeEnMariage.1=%1 refused to marry you.
+-
+texte.demandeEnMariage.2=%1 refused to marry you.
+-
+texte.invitation.tribu.0=%1 has accepted to join the tribe.
+-
+texte.invitation.tribu.1=%1 has refused to join the tribe.
+-
+texte.invitation.tribu.2=%1 has refused to join the tribe.
+-
+date_ans=year(|s)
+-
+date_mois=month(|s)
+-
+date_jours=day(|s)
+-
+date_heures=hour(|s)
+-
+date_minutes=minute(|s)
+-
+date_secondes=second(|s)
+-
+ValiderTexte=Validate the text
+-
+Garder=Keep
+-
+AfficherManquantUniquement=Show only missing or outdated texts
+-
+Historique=History
+-
+ClefAcces=Access key
+-
+Divers=Miscellaneous
+-
+Selectionner=Select
+-
+Objets=Items
+-
+GetSteam=Attention!
+
+You're playing %1 through your browser, but soon that will not be possible anymore. Please download and install the Steam version so you can keep on playing!
+-
+MDP_Definition=Set password
+-
+GetSteam2=You must create a password to keep playing %1. You'll then be able to use your nickname %2 and your new password to connect.
+-
+GetSteam3=You can now reload the game and connect with your nickname %1 and your new password.
+-
+GetSteam4=Required to open your gifts.
+-
+Exécuter=Execute
+-
+CréerPartie=Create a room
+-
+succes.tooltip.4=Earn 3 rainbow seeds in one map
+-
+QuoiDeNeuf=What's new?
+-
+MasquerLangueVide=Hide empty entries
+-
+café.afficherTousMessage=Show all %1's messages
+-
+AccepterRegles=I agree to all of the above
+-
+BtnRèglesConduite=Rules of conduct
+-
+BtnCGU=Terms and conditions of use
+-
+BtnPolitiqueConfidentialité=Privacy policy
+-
+AcceptationRequise=You must agree to the rules
+-
+ALaUne=In the spotlight
+-
+Mon_Compte=My account
+-
+café.règles=<D>Beware, the messages reported here might contain problematic content, such as violence, gore or pornography. Viewer discretion is advised. By accessing this section, you agree to help enforcing the rules of the Café :
+
+<O>CAFÉ RULES</O>
+  - Any form of violence against another person is strictly prohibited. This includes, but is not limited to: insults, harrassement, racism, xenophobia, transphobia, and any form of attack towards another person or a group of people.
+  - Any inappropriate content, including but not limited to: sexual talk, pornography or gore is stritcly prohibited and will lead to severe sanctions.
+  - Any religious or political content is forbidden.
+-
+validationAvatar=Your profile picture has been modified.
+-
+MDP_ChangementEnCours=Changing password...
+-
+Outils_Compo=Tools
+-
+texte.jusqua=Until %1
+-

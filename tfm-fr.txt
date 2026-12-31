@@ -1,0 +1,5498 @@
+Confirmation=Confirmation
+-
+Defaite=Défaite
+-
+EmailOuPseudo=Email ou Pseudo
+-
+Non=Non
+-
+Oui=Oui
+-
+Victoire=Victoire
+-
+achat.acheterQuelquechose=Acheter %1
+-
+achat.pourQuelquechose=pour %1
+-
+bouton.afficher=Afficher
+-
+bouton.ajouter=Ajouter
+-
+bouton.annuler=Annuler
+-
+bouton.changerAvatar=Changer avatar
+-
+bouton.charger=Charger
+-
+bouton.connexion=Connexion
+-
+bouton.connexionInvite=Jouer en invité
+-
+bouton.deconnexion=Déconnexion
+-
+bouton.editer=Editer
+-
+bouton.enregistrer=Enregistrer
+-
+bouton.fermer=Fermer
+-
+bouton.ignorer=Ignorer
+-
+bouton.inviter=Inviter
+-
+bouton.jouer=Jouer
+-
+bouton.masquer=Masquer
+-
+bouton.nouveau=Nouveau
+-
+bouton.ok=Ok
+-
+bouton.quitter=Quitter
+-
+bouton.rechercher=Rechercher
+-
+bouton.refaire=Refaire
+-
+bouton.repondre=Répondre
+-
+bouton.restaurer=Restaurer
+-
+bouton.retirer=Retirer
+-
+bouton.retirerAvatar=Retirer avatar
+-
+bouton.rouvrir=Rouvrir
+-
+bouton.seConnecter=Se connecter
+-
+bouton.signaler=Signaler
+-
+bouton.supprimer=Supprimer
+-
+bouton.tester=Tester
+-
+bouton.valider=Valider
+-
+bouton.voir=Voir
+-
+chat.doucement=Doucement, merci.
+-
+connexion.essaiReconnexion=Essayer de se reconnecter
+-
+connexion.impossible=Impossible d'établir une connexion avec le serveur.
+-
+connexion.interrompue=La connexion avec le serveur vient d'être interrompue.
+-
+langue.allemand=Allemand
+-
+langue.anglais=Anglais
+-
+langue.arabe=Arabe
+-
+langue.azeri=Azéri
+-
+langue.bresilien=Portugais (brésilien)
+-
+langue.bulgare=Bulgare
+-
+langue.chinois=Chinois
+-
+langue.chinoisSimplifie=Chinois simplifié
+-
+langue.croate=Croate
+-
+langue.danois=Danois
+-
+langue.espagnol=Espagnol
+-
+langue.estonien=Estonien
+-
+langue.finnois=Finnois
+-
+langue.francais=Français
+-
+langue.hebreu=Hébreu
+-
+langue.hongrois=Hongrois
+-
+langue.indonesien=Indonésien
+-
+langue.italien=Italien
+-
+langue.japonais=Japonais
+-
+langue.letton=Letton
+-
+langue.lituanien=Lituanien
+-
+langue.neerlandais=Néerlandais
+-
+langue.norvegien=Norvégien
+-
+langue.philippin=Philippin
+-
+langue.polonais=Polonais
+-
+langue.portugais=Portugais
+-
+langue.roumain=Roumain
+-
+langue.russe=Russe
+-
+langue.scandinave=Scandinave
+-
+langue.slovaque=Slovaque
+-
+langue.suedois=Suédois
+-
+langue.tcheque=Tchèque
+-
+langue.turc=Turc
+-
+popup.titre.information=Information
+-
+serveur=Serveur
+-
+serveur.extinctionMin=Le serveur va redémarrer dans %1 minutes.
+-
+serveur.extinctionSec=Le serveur va redémarrer dans %1 secondes.
+-
+terms.conditions.use=Conditions Générales d'Utilisation
+-
+text.error=Erreur
+-
+text.general=Général
+-
+text.langue=Langue
+-
+texte.acheter=Acheter
+-
+texte.acheterFraises=Acheter des fraises
+-
+texte.action=Action
+-
+texte.activer=Activer
+-
+texte.anniversaire=Date de naissance
+-
+texte.cleBeta=Clé beta
+-
+texte.communaute=Communauté
+-
+texte.confirmation=Confirmation
+-
+texte.date=Date
+-
+texte.dateCreationTribu=Date de création
+-
+texte.dateInscription=Date d'inscription
+-
+texte.deconnexion=Déconnexion
+-
+texte.desactiver=Désactiver
+-
+texte.description=Description
+-
+texte.erreurDetaillee=Erreur : %1
+-
+texte.erreurInterneDetaillee=Erreur interne : %1
+-
+texte.etat=Etat
+-
+texte.exclure=Exclure
+-
+texte.fille=Féminin
+-
+texte.garcon=Masculin
+-
+texte.genre=Genre
+-
+texte.genreInconnu=Aucun
+-
+texte.icone=Icone
+-
+texte.id=Identifiant
+-
+texte.inconnu=Inconnu
+-
+texte.indisponible=Indisponible
+-
+texte.joueur=Joueur
+-
+texte.localisation=Localisation
+-
+texte.login=Identifiant
+-
+texte.magasin=Magasin
+-
+texte.marieA=Marié(e) à
+-
+texte.menu=Menu
+-
+texte.message=Message
+-
+texte.messageConfirmation=Êtes-vous sûr ?
+-
+texte.nom=Nom
+-
+texte.options=Options
+-
+texte.presentation=Présentation
+-
+texte.profil=Profil
+-
+texte.question=Question
+-
+texte.raison=Raison
+-
+texte.recherche=Recherche
+-
+texte.recrutement=Recrutement
+-
+texte.reinitialiserFiltres=Réinitialiser les filtres
+-
+texte.renommer=Renommer
+-
+texte.repondre=Répondre
+-
+texte.role.admin=Admin
+-
+texte.role.arbitre=Arbitre
+-
+texte.role.brigadier=Brigadier
+-
+texte.role.mapCrew=Map Crew
+-
+texte.role.moderateurPrive=Modérateur privé
+-
+texte.role.moderateurPublic=Modérateur public
+-
+texte.role.modeur=Modeur
+-
+texte.role.sentinelle=Sentinelle
+-
+texte.source=Source
+-
+texte.titreSujet=Titre
+-
+texte.tribu=Tribu
+-
+texte.url=URL
+-
+texte.utilisateur=Utilisateur
+-
+texte.version.valeur=Version %1
+-
+texte.vide=Vide
+-
+Citer=Citer
+-
+texte.supprimerMessage=Supprimer ce message
+-
+texte.supprimerTousMessages=Supprimer tous les messages de %1
+-
+SeConnecterAvec=Se connecter avec
+-
+SeConnecterAvecTFM=Se connecter avec un compte Atelier801
+-
+AuthSurGoogleRequise=Veuillez vous connecter à votre compte Google et recharger cette page pour poursuivre l'authentification.
+-
+ConnexionAssociationCompte=Veuillez vous identifier afin d'associer ce compte %1 à votre compte Atelier 801.
+-
+ErreurAssociationCompte=Une erreur est survenue lors de l'association avec votre compte %1.
+-
+ErreurAuthGoogle=Une erreur est survenue avec les services d'authentification Google.
+Veuillez réessayer.
+-
+Facebook=Facebook
+-
+FormatPseudo=Votre pseudo doit commencer par une lettre, ne peut contenir que des caractères alphanumériques, et jusqu'à trois tirets bas non consécutifs.
+-
+Google=Google
+-
+MDP_8caract=Votre mot de passe doit contenir au moins 8 caractères.
+-
+MDP_Chiffre=Votre mot de passe doit contenir au moins une lettre et un chiffre.
+-
+MDP_Contient_Pseudo=Votre mot de passe ne doit pas contenir votre pseudo.
+-
+MDP_Desactive=Mot de passe désactivé.
+-
+MDP_Dif_Pseudo=Votre mot de passe ne doit pas être identique à votre pseudo.
+-
+MDP_Identique=Vos deux mots de passe doivent être identiques.
+-
+NavigateurIncompatibleAuthGoogle=Votre navigateur web est incompatible avec les services d'authentification Google.
+
+Veuillez mettre à jour votre navigateur web afin de vous connecter avec Google.
+-
+Pseudo_3caract=Votre pseudo doit contenir au moins 3 caractères.
+-
+Pseudo_Invalide=Ce pseudo n'est pas valide, choisissez-en un autre.
+-
+Pseudo_Utilisé=Ce pseudo est déjà utilisé, choisissez-en un autre.
+-
+QuestionAssocierCompte=Voulez-vous associer ce compte %1 à un compte Atelier 801 existant ?
+-
+Saisir_Pseudo=Veuillez saisir le pseudo que vous souhaitez utiliser en jeu.
+-
+SeConnecterAvecFacebook=Se connecter avec Facebook
+-
+SeConnecterAvecGoogle=Se connecter avec Google
+-
+pseudo_premiere_lettre=Votre pseudo doit commencer par une lettre.
+-
+texte_interface.1292.valeur=Votre pseudo ne doit pas contenir de propos inappropriés (insultes, racisme etc) sous peine de sanctions.
+-
+authentification.erreur.1=Déjà connecté
+-
+authentification.erreur.2=Identifiant ou mot de passe invalide.
+-
+authentification.erreur.5=Vous avez créé un compte récemment. Merci de patienter et de réessayer ultérieurement.
+-
+authentification.erreur.7=Vous avez mal recopié le texte sur l'image. Nous devons vérifier que vous n'êtes pas un robot.
+-
+authentification.erreur.8=Clé beta invalide
+-
+authentification.erreur.10=Cette adresse email est déjà utilisée.
+-
+authentification.erreur.14=Connexion en invité impossible
+-
+AdresseEmail=Adresse email
+-
+Aide=Aide
+-
+Attention=Attention !
+-
+CaptchaCopier=Recopiez le texte
+-
+Changement_MDP_ok=Votre mot de passe a été modifié !
+-
+Créer_Un_Compte=Créer un compte
+-
+GenreFeminin=Femme
+-
+GenreMasculin=Homme
+-
+Mot_De_Passe=Mot de passe
+-
+Pseudo=Pseudo
+-
+Recup_MDP=Mot de passe oublié
+-
+TelechargerJeu=Télécharger le jeu
+-
+Mois_0=janvier
+-
+Mois_1=février
+-
+Mois_2=mars
+-
+Mois_3=avril
+-
+Mois_4=mai
+-
+Mois_5=juin
+-
+Mois_6=juillet
+-
+Mois_7=août
+-
+Mois_8=septembre
+-
+Mois_9=octobre
+-
+Mois_10=novembre
+-
+Mois_11=décembre
+-
+Apparence=Apparence
+-
+Bas=Bas
+-
+Chien=Chien
+-
+DimiSec=s
+-
+Ensemble=Ensemble
+-
+Equipement=Équipement
+-
+Haut=Haut
+-
+Manger=Manger
+-
+Moyen=Moyen
+-
+Perime=Périmé
+-
+Progression=Progression
+-
+Qualite=Qualité
+-
+Recette=Recette
+-
+Renommee=Renommée
+-
+Vendre=Vendre
+-
+Vetement=Vêtement
+-
+adore=J'adore !
+-
+bof=Bof
+-
+dommage=Dommage !
+-
+super=Super !
+-
+text.email=Mail
+-
+text.filter=Filtre
+-
+text.gameRules=Règles du jeu
+-
+text.tutorial=Tutoriel
+-
+text.value=Valeur
+-
+aventuresSucces=Aventures
+-
+nbAventuresSucces=%1 aventures
+-
+nbBadges=%1 badges
+-
+nbPointsSucces=%1 points
+-
+nbTitres=%1 titres
+-
+pointsSucces=Points d'aventure
+-
+succes.tooltip.1=Faire un câlin à un membre de l'équipe adverse en moins de 45 secondes
+-
+succes.tooltip.2=Faire un câlin à un membre de l'équipe adverse ayant le même familier
+-
+succes.tooltip.3=Faire un câlin à un membre de l'équipe adverse ayant le même signe astrofromagique
+-
+Nv=Nv. %1
+-
+item_chamane.3574.forum=[img]http://atelier801.com/img/logo_41x18.png[/img]
+-
+item_chamane.3574.html=<h1>test<h1>
+-
+AFK=Vous êtes afk depuis trop longtemps :'(
+-
+Accepter=Accepter
+-
+Acheter=Acheter
+-
+AcheterFraise1=Acheter <R>%1
+-
+AcheterFraise2=pour <J>%1
+-
+ActionIrreversible=Attention, cette action est irréversible !
+-
+AideBouboum=Bienvenue sur <J>Bouboum<N> !
+
+Utilisez les touches directionnelles de votre clavier pour vous déplacer et appuyez sur espace pour poser une bombe. Il ne peut en rester qu'un ! Soyez le dernier survivant pour remporter la partie !
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/n.png' /><V>Pensez à ramasser les noisettes sur le sol pour acheter de nouveaux animaux.
+
+<N>Vous pouvez aussi ramasser de nombreux bonus !<BL>
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/bb.png' />Ce bonus augmente votre nombre de bombes de 1.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/bf.png' />Ce bonus augmente la portée de vos bombes de 1.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/br.png' />Ce bonus vous donne une chance de courir plus vite mais peut aussi vous ralentir.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/ba.png' />Ce bonus change le type de vos bombes de façon aléatoire.
+
+<N>Voici la liste des bombes que vous pouvez rencontrer sur <J>Bouboum<N> :<BL>
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/b1.png' />La bombe tête de mort peut détruire deux blocs au lieu d'un.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/b2.png' />La bombe "mauvais contact" explose après une durée aléatoire.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/b3.png' />La bombe écologique a une chance de faire apparaitre un bloc destructible après son explosion.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/b4.png' />La bombe laser peut détruire les blocs indestructibles.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/b5.png' />La bombe confetti a une portée aléatoire. De plus, elle explose plus vite quand elle se fait toucher par une autre bombe.
+
+<img vspace='0' src='http://www.transformice.com/images/x_bouboum/x_aide/b6.png' />La bombe nucléaire a toujours une portée de 1. Par contre, elle propage sa puissance aux bombes qu'elle touche.
+-
+Ami=Ami
+-
+Amis=Amis
+-
+Annuler=Annuler
+-
+Appât=Appât
+-
+Armurie=Armurerie
+-
+AstuceLogin=<V>Astuce : <BL>Vous pouvez utiliser votre compte %1 pour vous connecter
+-
+Attaquer=Attaquer
+-
+AttendreNouveauMessage=Vous devez attendre %1 secondes avant de pouvoir poster un nouveau message.
+-
+AttendreNouveauSujet=Vous devez attendre %1 minutes avant de pouvoir créer un nouveau sujet.
+-
+Attente=Vous devez attendre la fin de la partie en cours pour pouvoir jouer.
+-
+AttenteFinFraise=Validation en cours...
+Veuillez patienter
+-
+AttenteFraise=Paiement en cours...
+Veuillez suivre les instructions
+
+Ne fermez pas cette fenêtre avant d'avoir confirmé votre paiement.
+
+<G>Si aucune page n'apparait, essayez d'utiliser un navigateur different et de désactiver le bloqueur de popup ! Ou copiez-collez le lien suivant dans votre navigateur internet :
+
+%1</G>
+-
+AutresJeux=Autres jeux
+-
+Avatar=Avatar
+-
+Blanc=Blanc
+-
+Bleu=Bleu
+-
+C_Fromage=Fromages récupérés personnellement
+-
+C_SourisSauvées=Souris avec fromage sauvées
+-
+CadeauJoueur=%1 vient de vous offrir un cadeau !
+-
+Canal_Actif_0=%1 a désactivé le canal de la tribu.
+-
+Canal_Actif_1=%1 a réactivé le canal de la tribu.
+-
+Capture_Drapeau=L'équipe %1 vient de capturer l'objectif !
+-
+CarteBancaire=Carte bancaire
+-
+CarteChargee=Carte %1 chargée
+-
+CarteIntrouvable=Carte introuvable.
+-
+CarteIntrouvable2=La carte %1 n'existe pas.
+-
+Carte_Perma=Cette carte est maintenant permanente.
+-
+Chamane=Chamane :
+-
+Changer=Changer
+-
+ChangerCodeMaison=Définir le code de votre maison de tribu
+-
+Changer_Grade=Changer le grade de %1
+-
+Changer_Les_Droits=Modifier les droits des membres
+-
+Changer_Passe=Changer de mot de passe
+-
+ChargementBoleto=Chargement du coupon en cours…
+
+<G>Si aucune page n'apparait, essayez d'utiliser un navigateur different et de désactiver le bloqueur de popup ! Ou copiez-collez le lien suivant dans votre navigateur internet :</G>
+-
+ChargementCarteInconnue=Carte inconnue, chargement...
+-
+Chargement_1=
+Chargement.
+-
+Chargement_2=
+Chargement..
+-
+Chargement_En_Cours=
+Chargement en cours.
+-
+ChatMenuHaut=Chats :
+-
+Chaussures=Chaussures
+-
+Choisir_Nom_Tribu=Choisissez un nom de tribu
+-
+ChuchoImpossibleIgnore=Vous ne pouvez pas chuchoter aux joueurs que vous avez ignorés.
+-
+ChuchoImpossibleSilence=En mode /silence, vous ne pouvez pas chuchoter aux joueurs que vous n'avez pas ajouté en ami.
+-
+ChuchoImpossibleSilenceEtoile=En mode /silence*, vous ne pouvez chuchoter à personne.
+-
+Chuchoter=Chuchoter
+-
+ChuchoterTribulle=Chuchoter dans une fenêtre
+-
+Classement=Classement
+-
+CodeMaison=Code de la carte servant de maison à votre tribu :
+-
+CodeXML=Code XML :
+-
+CollerLienYoutube=Entrez ici l'url d'une vidéo youtube
+-
+Commande_Ami=Tapez /ami NomJoueur pour ajouter un joueur à votre liste d'amis.
+-
+Commande_Titre=Tapez /titre X pour choisir un titre dans la liste ci-dessous :
+-
+Commentaire=Commentaire
+-
+Communaute=Communauté
+-
+CompBouboum_1=Bunker Bombe
+-
+CompBouboum_2=Kamikaze
+-
+CompBouboum_4=Vampire
+-
+CompBouboum_5=Boue
+-
+CompBouboum_6=Zombie
+-
+CompBouboum_7=Banane
+-
+CompBouboum_8=Bouclier
+-
+CompBouboum_9=Vitesse
+-
+CompBouboum_10=Deminage
+-
+CompBouboum_12=Noisette
+-
+CompBouboum_13=Bunker
+-
+CompBouboum_14=Bonus
+-
+CompBouboum_15=Pousse
+-
+CompBouboum_16=Glace
+-
+CompteForumPret=<J><font size='12'>Vous pouvez maintenant vous rendre sur le forum de Transformice : <a href='http://forums.transformice.com' target='_blank'><u>http://forums.transformice.com</u></a></font>
+-
+CompteNonExistant=Le compte %1 n'existe pas.
+-
+ComptePatate=Vous devez créer un compte pour gagner des patates.
+-
+Connexion_Ami=%1 vient de se connecter.
+-
+Connexion_Impossible=
+
+Impossible d'établir une connexion avec le serveur :'(
+-
+Connexion_Interrompue=
+
+La connexion avec le serveur vient d'être interrompue :'(
+-
+Connexion_Serveur=
+
+Tentative de connexion avec le serveur...
+-
+ConsoTempsJeu=%1 jours %2 heures
+-
+ContactAllopass=http://www.allopass.com/fr/contact/buyer
+-
+ContesterBan=Pourquoi suis-je banni ?
+-
+CopierLienPressePapiers=Copier le lien vers le presse-papiers
+-
+Couleur=Couleur
+-
+CouleurFourrure=Couleurs
+-
+Cout_Tribu=La création d'une tribu coûte 500 fromages.
+-
+Creation_Deja_Tribu=Vous faites déjà partie d'une tribu.
+-
+Créer_Compte_Parler=Vous devez créer un compte pour pouvoir parler.
+-
+DC=Peut charger une carte (commande /np @code).
+-
+DD=Peut changer les droits des membres.
+-
+DE=Peut exclure des membres.
+-
+DI=Peut inviter de nouveaux membres.
+-
+DM=Peut changer la maison de la tribu.
+-
+DateInscription=Date d'inscription : %1
+-
+Deballer=Déballer son cadeau (niveau %1)
+-
+Deco_Joueur_Tribu=%1 vient de se déconnecter.
+-
+Defaut=Défaut
+-
+Defendre=Défendre
+-
+DefinirNomNouveauRang=Veuillez définir le nom du nouveau rang.
+-
+DefinirNouveauNomRang=Veuillez définir le nouveau nom du rang « %1 ».
+-
+DejaPlaylist=Cette vidéo est déjà dans votre playlist.
+-
+Deja_Ami=%1 fait déjà partie de vos amis.
+-
+Deja_Dans_Une_Tribu=Ce joueur fait déjà partie d'une tribu.
+-
+Demande_Ban=Votre demande a été prise en compte.
+-
+Demande_Envoyée=Votre invitation a été envoyée.
+-
+Desequiper=Déséquiper
+-
+Destinataire=Destinataire
+-
+Dites=Tapez :
+-
+Dm=Peut changer le message d'accueil.
+-
+DonItemOk=Votre cadeau a bien été envoyé à %1.
+-
+DonItemPossedeDeja=Le joueur %1 a déjà cet accessoire.
+-
+DonItemRecu=Le joueur %1 a bien reçu votre cadeau.
+-
+Doucement=Doucement, merci.
+-
+DuelDejaInscrit=Vous êtes déjà inscrit pour un duel.
+-
+DuelInscription=Vous êtes maintenant inscrit pour un duel. La recherche d'un adversaire peut prendre un certain temps.
+-
+Dupliquer=Dupliquer
+-
+Dz=Peut jouer une musique en utilisant la radio.
+-
+Déconnecté=déconnecté
+-
+Déjà_Connecté=Déjà connecté
+-
+E_A_Angulaire=Amortissement angulaire
+-
+E_A_Linéaire=Amortissement linéaire
+-
+E_Ame=Âme soeur
+-
+E_Angle=Angle
+-
+E_AngleFixe=Angle fixe (1=oui)
+-
+E_ArrierePlan=Arrière plan
+-
+E_Aucun=Aucun
+-
+E_AvantPlan=Avant plan
+-
+E_CarteInvalide=Cette carte doit être validée.
+-
+E_CarteValide=Cette carte a été validée. Vous pouvez maintenant retourner sur l'éditeur pour exporter votre carte sur le serveur.
+-
+E_Charger=Charger
+-
+E_Collision=Collision
+-
+E_CollisionAutre=Collision sols et objets
+-
+E_CollisionSouris=Collision souris
+-
+E_CopierCarte=Copier la carte dans le presse-papier
+-
+E_ErreurChargement=<R>Cette carte n'existe pas, ou n'existe plus.
+-
+E_ErreurFormatage=<R>Cette carte est invalide.
+-
+E_ErreurPerma=<R>Cette carte est validé, elle ne peut plus être modifiée.
+-
+E_ExporterCarte=Exporter la carte (%1 fromages)
+-
+E_ExporterMaison=Exporter en maison de tribu (5 from.)
+-
+E_F0=Jour
+-
+E_F1=Aurore
+-
+E_F2=Crépuscule
+-
+E_F3=Pleine lune
+-
+E_Friction=Frottement
+-
+E_Gravité=Gravité
+-
+E_InfoSauver=Entrez un code ci-dessous pour charger une carte.
+("@1234" ou "&lt;C&gt;&lt;P /&gt;&lt;...")
+-
+E_Inverser=Inverser
+-
+E_Limite=Sols : <V>%1 <N>- Objets : <V>%2
+-
+E_Masse=Masse (0=auto)
+-
+E_Nuit=Nuit
+-
+E_OS_Fromage=Fromage
+-
+E_OS_SpawnC=Départ chamane
+-
+E_OS_SpawnS=Départ souris
+-
+E_OS_Trou=Trou de souris
+-
+E_OUF=Votre carte a été sauvegardée ci-dessous.
+-
+E_ObjetFantome=Objet fantôme
+-
+E_ObjetSouris=Objets pour souris
+-
+E_ObjetsChamane=Objets chamane
+-
+E_P0=Buisson
+-
+E_P1=Arbre
+-
+E_P2=Fougère
+-
+E_P3=Fleur bleue
+-
+E_P4=Panneau
+-
+E_P5=Touffe d'herbe
+-
+E_P6=Palmier
+-
+E_P7=Parasol
+-
+E_P8=Château de sable
+-
+E_P9=Pelle
+-
+E_P10=Seau
+-
+E_P11=Fleur rouge
+-
+E_P12=Ronces
+-
+E_P13=Barrière
+-
+E_P14=Fenêtre
+-
+E_P15=Canapé
+-
+E_P16=Chaise
+-
+E_P17=Table
+-
+E_P18=Fleurs
+-
+E_P19=Fauteuil
+-
+E_P20=Plante
+-
+E_P21=Poulet
+-
+E_P22=Bibliothèque
+-
+E_P23=Poster
+-
+E_P24=Lit
+-
+E_P25=Radio
+-
+E_P26=Nounours
+-
+E_P27=Lampadaire
+-
+E_P28=Réfrigérateur
+-
+E_P29=Armoire
+-
+E_P30=Télévision
+-
+E_P31=Bouteille
+-
+E_P32=Petite plante
+-
+E_P33=Table de chevet
+-
+E_P34=Fond
+-
+E_Param=Paramètres de carte
+-
+E_PasAssezFromage=<ROSE>Exporter une carte coûte 40 fromages. Vous n'en avez pas assez.
+-
+E_PasAssezFromage2=<ROSE>Vous devez avoir récupéré au moins 1000 fromages au total pour pouvoir exporter une map.
+-
+E_Quitter=Quitter
+-
+E_Reset=Reset
+-
+E_Restitution=Restitution
+-
+E_Retour=Retour éditeur
+-
+E_SolClassique=Bois
+-
+E_SolCouleur=Rectangle
+-
+E_SolDur=Chocolat
+-
+E_SolDynamique=Sol dynamique
+-
+E_SolEau=Eau
+-
+E_SolGlace=Glace
+-
+E_SolHerbe=Herbe
+-
+E_SolLave=Lave
+-
+E_SolNeige=Neige
+-
+E_SolNuage=Nuage
+-
+E_SolPierre=Pierre
+-
+E_SolRond=Rond
+-
+E_SolSable=Sable
+-
+E_SolTerre=Terre
+-
+E_SolTramp=Trampoline
+-
+E_TesterCarte=Valider cette carte
+-
+E_TexteEdition=Auteur : <V>%1<N> - Nombre de votes : <BL>%2<N> - Note actuelle : <BL>%3
+-
+E_Validation=Sauver / Charger / Tester
+-
+E_Vent=Vent
+-
+EchecPaiement=Echec de la transaction, veuillez réessayer plus tard.
+-
+Echec_Cavalier=Cavalier
+-
+Echec_Fou=Fou
+-
+Echec_Pion=Pion
+-
+Echec_Reine=Reine
+-
+Echec_Roi=Roi
+-
+Echec_Tour=Tour
+-
+EcrireMessage=Ecrire un message
+-
+Editeur=Editeur de carte
+-
+Eliminer=Eliminer
+-
+Enlever=Enlever
+-
+Entrainement=Entrainement
+-
+EnvoiImpossibleCanalMute=Vous ne pouvez pas envoyer de message sur les chats mis en sourdine.
+-
+EnvoyerMP=Message privé
+-
+Equipe_Attaque=L'équipe %1 attaque !
+-
+Equipe_Gagne=L'équipe %1 remporte la victoire !
+-
+Equiper=Équiper
+-
+ErreurGeneriqueSurvenue=Une erreur est survenue, veuillez réessayer ultérieurement.
+-
+Erreur_Droit=Vous n'avez pas les droits suffisants pour effectuer cette action.
+-
+Escorter=Escorter
+-
+EssayerCouleur=Essayer cette personnalisation
+-
+Evenement=Évènements
+-
+Exclure=Exclure %1
+-
+Exclusion_Tribu=%1 ne fait plus partie de la tribu !
+-
+Exclusion_Tribu_Soit=Vous ne faites plus partie de la tribu '%1' !
+-
+Exp=Exportation terminée !
+-
+ExtinctionServeurMIN=<ROSE><b>• [SERVEUR] Le serveur va redémarrer dans %1 minutes.</b></font>
+-
+ExtinctionServeurSEC=<ROSE><b>• [SERVEUR] Le serveur va redémarrer dans %1 secondes.</b></font>
+-
+Fermer=Fermer cette fenêtre
+-
+FermerCourt=Fermer
+-
+File_Adresse=Vous pouvez aussi rejoindre le serveur secondaire :
+-
+File_Info=Le serveur est plein. :'(
+
+Votre position dans la file d'attente : %1
+-
+Forum=Forum
+-
+FraiseAchat=Quantité
+-
+Fromaaaage=Fromaaaage *-* (%1)
+-
+Fromages=Fromages
+-
+Fullscreen=Plein écran
+-
+GainBadge=Vous avez gagné un nouveau badge !
+-
+GainFraise=<BL>Vous venez de gagner <R>%1<BL> fraises !
+-
+GainFromage=<BL>Vous venez de gagner <J>%1<BL> fromages !
+-
+GainPatate=Vous avez gagné %1 patates.
+-
+Gain_Titre=<J>%1 vient de débloquer le titre «%2»
+-
+Grade=Grade
+-
+Hamster=Hamster :
+-
+Identification=S'identifier
+-
+Ignorer_Temporairement=Ignorer pour aujourd'hui
+-
+InfoAvatar=<V>Pour être valide votre avatar doit :
+<N>- être de format jpg ou jpeg.
+- faire moins de 5 ko.
+- faire exactement 40 pixels de large et de hauteur.
+-
+InfoCarte1=<J>Cette carte est maintenant permanente, vous ne pouvez plus la modifier.
+-
+InfoCarte2=<R>Cette carte a été supprimée, vous ne pouvez plus la modifier.
+-
+InfoDrag=Laissez enfoncer la touche ESPACE et cliquez-glissez pour déplacer la carte. Appuyez sur ECHAP pour recentrer la carte.
+Utilisez CTRL+Z ou CTRL+Y pour annuler une modification.
+-
+InfoExp=Voici le code de votre carte.
+Il vous servira à modifier votre carte ultérieurement, ne le perdez pas !
+-
+InfoVote=(Les cartes ayant une note inférieure à 50% sont supprimées automatiquement)
+-
+Info_Changement_Passe=Tapez votre nouveau mot de passe :
+-
+Info_Fin_Chamane=<J>Vous devez sauver toutes vos souris avant de pouvoir rentrer.
+-
+Info_Fromage_Chamane=Grâce à <V>%1<BL> nous avons récupéré %2 morceau(x) de fromage !
+-
+Info_Mute=<J>Vous ne recevrez plus les messages de [%1].
+-
+Info_Mute2=<J>%1 peut à nouveau vous parler.
+-
+Info_Titre=<ROSE>Tapez /titre pour choisir un titre.
+-
+InstructionsChargementBoleto=Une fois le coupon chargé, vous aurez la possibilité de l'imprimer afin de le régler.
+Vos %1 fraises vous seront créditées une fois le paiement validé.
+-
+Intro_Création_Compte=En créant un compte, vous pourrez accéder à toutes les fonctionnalités du jeu. Comme faire progresser votre souris, débloquer des objets, utiliser le chat, etc ^_^
+-
+Intructions=Instructions
+-
+InvTribu_AnnulationEnvoyee=Vous avez annulé l'invitation de %1.
+-
+InvTribu_AnnulationRecue=La tribu %1 a annulé votre invitation.
+-
+InvTribu_IgnorerTout=ne plus recevoir d'invitation
+-
+InvTribu_InvitationEnvoyee=Vous avez invité %1 à rejoindre votre maison de tribu.
+-
+InvTribu_InvitationRecue=%1 vous invite dans la maison de tribu de %2.
+-
+InvTribu_MaisonVide=Vous ne pouvez pas faire d'invitation s'il n'y a personne dans votre maison de tribu !
+-
+InvTribu_Rejoindre=rejoindre
+-
+Invalide=*Invalide*
+-
+Inventaire=Inventaire
+-
+Inventaire_DejaEnEchange=%1 est déjà en train de faire un échange.
+-
+Inventaire_EchangeTermine=L'échange s'est terminé avec succès !
+-
+Inventaire_Echanger=Echanger
+-
+Inventaire_FinEchange=%1 a mis fin à l'échange.
+-
+Inventaire_MemeSalon=Vous devez être dans le même salon que %1 pour faire un échange.
+-
+Inventaire_QueteDebloquee=Vous avez complété une nouvelle relique !
+-
+Inventaire_VeutEchanger=%1 souhaite faire un échange avec vous.
+-
+Inventaire_VeutPasEchanger=%1 ne souhaite pas faire d'échange.
+-
+Invitation=Invitation
+-
+InvitationChangerCodeMaison=Veuillez indiquer le code de la nouvelle carte de maison de tribu.
+-
+JackpotHalloween=<ROSE>[Halloween] %1 VIENT DE GAGNER LE JACKPOT !
+-
+Jouer=Jouer
+-
+Jouer_Invite=Jouer en invité
+-
+JoueurGainBadge=%1 a gagné un nouveau badge !
+-
+Joueur_Chamane=<J>Vous êtes la chamane ! Aidez vos adeptes à récupérer du fromage !
+-
+Joueur_Existe_Pas=Ce joueur n'existe pas.
+-
+Joueurs=Joueurs
+-
+LISTE_FILTRE_CENSURE=transforleaks.com#heal.zapto.org#suppmice.com#testemicelines.xpg.com.br#goldmice.ru#lifemice.com#transforone.fr#transformj.altervista.org#spacemice.ru#transfor-iks.fr#evergame.hj.cx#transforangel.net#transforcheese.free-h.fr#planetesouris.tk#transforlight.fr#smallmouse.fr.nf#transfortitan.craym.eu#planetesouris.net#everprod.com#transforwalk.comoj.com#transforlolmice2013.vai.la#bibbosly.net#nanomice.ru#transforangel.net#jimdo.com#transforgalaxt.net#ransforselect.xpg.com.br#transformicehackers.com#8r8r.zapto.org#gams.zz.mu#http://transforhtml.de.nu#miiceebr.xpg.com.br#acremice.de.nu#hexmice.de.nu# micein.com#infomice.net#legendmicex.xpg.com.br#xat.com#transfortulisite.xpg.com.br#herumice.de.nu#papamice.com.br#
+-
+LISTE_FILTRE_INSULTE=abruti,autist,autiste,baise,baiz,batar,batard,bez,bitch,bite,bouffon,boufon,bougnoul,bougnoule,bounioul,bounioule,branle,branler,branleur,bz,chiasse,chieur,chieuse,chiure,con,conar,conard,conasse,connar,connard,connasse,couille,couilles,couillon,crevur,crevure,debil,débil,debile,débile,dp,ducon,ducone,duconne,emerdeur,emmerdeur,encule,enculé,enculer,enflure,enfoire,enfoiré,fdc,fdg,fdp,fdt,filsdepute,ftg,fuck,fumié,fumier,garce,gogol,gogole,golmon,gouinasse,gouine,guignol,idio,idiot,imbecile,imbecile,imbécile,imbécile,inbecil,inbécil,inbecile,inbécile,merd,merde,merdeu,merdeuse,merdeux,minabl,minable,mongol,mongole,nik,nike,niker,nique,niquer,ntm,otist,otiste,pd,pede,pédé,petasse,pétasse,plouc,pouffiass,pouffiasse,poufiass,poufiasse,pouriture,pourriture,prostit,put,putain,pute,putin,salaud,salo,salop,salope,sodom,taffiole,taffiolle,tafiole,tafiolle,tageule,tagueule,tégé,tepu,teub,tg,triso,trizo,trouduc
+-
+LancerLaPartie=Lancer la partie !
+-
+Langage=Langage
+-
+LettreHeure=h
+-
+LettreJour=j
+-
+ListeBadges=Badges débloqués :
+-
+ListeMembres=Liste des membres
+-
+Liste_Titre=
+/titre %1 -> «%2»
+-
+Lunettes=Lunettes
+-
+MP_Forum=<J>Vous avez %1 message(s) non lu(s) sur le forum <a href='http://forums.transformice.com' target='_blank'><u>http://forums.transformice.com</u></a>
+-
+Magasin=Magasin
+-
+MagasinFraise=Acheter des Fraises
+-
+MagasinVisionnerVideoFraises=Regarder une vidéo et obtenir des fraises gratuites !
+-
+MalusVitesse=Nouveau malus de vitesse : %1 (Jouez en partie classée pour ne pas subir de malus lorsque vous tuez trop de joueurs).
+-
+Match_A_Mort=Détruisez l'équipe adverse. Vous n'avez qu'une seule vie !
+-
+Match_Nul=Match nul !
+-
+Max_Amis=Vous ne pouvez pas avoir plus de 200 amis.
+-
+MeilleurJoueur=<J>%1 <BL>remporte la partie !
+-
+Menu=Menu
+-
+Message=Message
+-
+MessageBanDefSalon=%1 a été banni définitivement. Raison : %2
+-
+MessageTriche=Hack. Votre compte sera banni définitivement si vous continuez à ne pas respecter les règles !
+-
+MessageTricheDef=Hack. Vous avez été prévenu.
+-
+Message_Ban=%1 a été banni pendant %2 heures. Raison : %3
+-
+Message_Ban_3=Vous êtes banni pendant %1 heures, pour la raison suivante : %2
+-
+Message_Ban_4=Ce compte a été banni définitivement, pour la raison suivante : %1
+-
+Message_Identique=Votre dernier message est identique.
+-
+Message_Salon=Vous venez d'entrer dans le salon [%1]. Tapez <V>/salon NomSalon<BL> pour créer ou rejoindre un salon.
+-
+Message_Voleuse=%1 vient de voler le fromage ! ATTRAPEZ-(LE|LA) !
+-
+MethodePaiementAchatFraises=Méthode de paiement
+-
+ModeDeJeu=Mode de jeu
+-
+ModeDiff=Utiliser le mode chamane difficile
+-
+ModeMusic_AjoutVideo=Vidéo ajoutée. Position dans la liste d'attente : %1
+-
+ModeMusic_EnvoyePar=Envoyée par %1
+-
+ModeMusic_ErreurVideo=La vidéo souhaitée ne peut pas être jouée. Vous pouvez en ajouter une autre.
+-
+ModeMusic_InfoVideo=Vidéo "%1", envoyée par %2
+-
+ModeMusic_InterfaceDescription=Ajoutez le lien d'une vidéo YouTube dans la zone de texte ci-dessous afin de la jouer dans le salon. Elle passera après les autres vidéos déjà en attente.
+-
+ModeMusic_InterfaceTitre=Ajouter une vidéo
+-
+ModeMusic_VideoEnAttente=Vous avez déjà une vidéo en attente.
+-
+ModePaiementPrimeiroPay=Payer via :
+-
+Moderation=Modération
+-
+ModifierTotem=Modifier votre Totem
+-
+Modifier_Message_Tribu=Modifier le message d'accueil
+-
+Monde=Monde :
+-
+Mort=Vous êtes mort !
+-
+MotForum=Forum
+-
+Mot_Chamane=Chamane
+-
+Mot_De=De
+-
+Mot_Salon=Salon
+-
+Mot_Souris=Souris
+-
+Mot_À=À
+-
+Musique=Musique
+-
+MusiqueAjoutEchec=Cette musique (%1) n'a pas pu être ajoutée à votre playlist. Erreur %2.
+-
+MusiqueAjoutOK=La vidéo a bien été ajoutée à votre playlist.
+-
+MusiqueMax=Vous ne pouvez pas enregistrer plus de %1 musiques.
+-
+MuteFini=Vous pouvez à nouveau parler.
+-
+MuteInfo1=Vous n'avez plus le droit de parler pendant %1 heure(s). Raison : %2
+-
+MuteInfo2=%1 n'a plus le droit de parler pendant %2 heure(s). Raison : %3
+-
+NePlusAfficher=Ne plus afficher
+-
+NePlusAfficherFenetre=Ne plus afficher ce type de fenêtre
+-
+NePlusAfficherPopupsJoueur=Ne plus afficher les invitations de ce joueur
+-
+Niveau=Niveau %1
+-
+Noel=Noël
+-
+Noir=Noir
+-
+NomSalon=Nom du salon
+-
+Nombre_Joueur=Joueurs en ligne : %1
+-
+NouveauSujet=Créer un nouveau sujet
+-
+NouveauSync=Nouveau synchroniseur :
+-
+Nouveau_Ami=%1 est maintenant votre ami(e).
+-
+Nouveau_Grade=%1 est maintenant de grade '%2'.
+-
+Nouveau_Titre=Votre nouveau titre sera «%1» après la fin de cette partie.
+-
+Nouvelle_Chamane=<CH>%1<BL> est maintenant votre chamane, suivez la !
+-
+Nouvelle_Tribu=Nouvelle tribu
+-
+NuageSombre=Nuages sombres
+-
+NuageSombre2=Nuages sombres 2
+-
+NumArme=Arme %1
+-
+NumComp=Comp %1
+-
+OC_ClouJaune=Clou jaune
+-
+OC_ClouRouge=Clou rouge
+-
+OC_ClouVert=Clou vert
+-
+OC_Concentration=Conjuration
+-
+OC_MoteurRouge1=Moteur rouge (droite)
+-
+OC_MoteurRouge2=Moteur rouge (gauche)
+-
+OC_MoteurVert1=Moteur vert (droite)
+-
+OC_MoteurVert2=Moteur vert (gauche)
+-
+Offrir=Offrir son cadeau à %1 (niveau %2)
+-
+OffrirCadeau=Cadeau (%1)
+-
+OffrirItem=Offrir
+-
+Option_1=Zoomer en plein écran
+-
+Option_2=Afficher les costumes des autres souris
+-
+Option_3=Activer le filtre anti-insultes
+-
+Option_4=Afficher les titres
+-
+Option_5=Afficher son pseudo
+-
+Option_6=Afficher les messages des joueurs des communautés étrangères
+-
+Option_7=Afficher les effets de particule
+-
+Option_8=Afficher le pseudo des joueurs invités
+-
+Option_9=Activer la musique
+-
+Option_10=Activer les bruitages
+-
+Option_11=Activer la clochette au début d'une partie
+-
+Option_12=Afficher l'heure devant les messages
+-
+Option_13=Activer les optimisations automatiques
+-
+Option_14=Activer le mode minimaliste
+-
+Option_16=Toujours afficher les hashtags dans les pseudos
+-
+Options=Options
+-
+Pantalon=Pantalon
+-
+Parrainage=Parrainage
+-
+ParrainageBouboum=<J>Vous voulez gagner des noisettes gratuitement ?
+
+<N>Parrainez d'autres joueurs ! Chaque fois que vos filleuls gagneront 10 noisettes, vous recevrez <J>1<N> noisette gratuite ! Pour parrainer des joueurs, faites connaître Bouboum avec le lien ci-dessous. Tous les joueurs qui créeront un compte depuis ce lien seront automatiquement vos filleuls.
+-
+ParrainageForteresse=<J>Vous voulez gagner des patates gratuitement ?
+
+<N>Parrainez d'autres joueurs ! Chaque fois que vos filleuls gagneront 10 patates, vous recevrez <J>1<N> patate gratuite ! Pour parrainer des joueurs, faites connaître Fortoresse avec le lien ci-dessous. Tous les joueurs qui créeront un compte depuis ce lien seront automatiquement vos filleuls.
+-
+ParrainageTransformice=<J>Vous voulez gagner des fromages gratuitement ?
+
+<N>Parrainez d'autres joueurs ! Chaque fois que vos filleuls gagneront 10 fromages, vous recevrez <J>1<N> fromage gratuit ! Pour parrainer des joueurs, faites connaître Transformice avec le lien ci-dessous. Tous les joueurs qui créeront un compte depuis ce lien seront automatiquement vos filleuls.
+-
+Partenaire=<ROSE>%1 est maintenant votre âme soeur !
+-
+PartieClasse=Partie classée
+-
+PartieClassee=Bienvenue dans le mode classé de Bouboum ! Une partie classée n'a pas les mêmes règles qu'une partie normale :
+ - Vous jouez entre joueurs de même niveau.
+ - Vous gagnez deux fois plus de noisettes.
+ - Les malus de vitesse sont désactivés.
+-
+PartieDuel=Duel
+-
+PartieNormale=Partie normale
+-
+PasAutoriseParlerSurServeur=Vous n'êtes pas autorisé à parler sur ce serveur.
+-
+PasCarteMaison=<R>Cette carte n'est pas exportée en tant que maison de tribu.
+-
+PasVoter=Ne pas voter
+-
+Pas_Assez_Fromage=Vous n'avez pas assez de fromages pour acheter cet objet.
+-
+Pas_De_Fromage=Pas de fromage pour vous ! ^_^
+-
+PayerBonbon=Payer %1 bonbon(s)
+-
+Personnaliser=Personnaliser
+-
+Playlist=Playlist
+-
+PlusFromage=Plus de fromages
+-
+PlusNoisette=Plus de noisettes
+-
+PlusPatate=Plus de patates
+-
+PointRestant=Points restants : %1
+-
+Police=Police du chat
+-
+Prix=Prix
+-
+ProchaineMusique=Prochaine musique
+-
+Profil=Profil
+-
+ProfilForum=Profil forum
+-
+QuiInviter=Qui souhaitez-vous inviter ?
+-
+Quitter_Tribu=Quitter la tribu
+-
+Quitter_Tuto=Quitter le tutorial
+-
+R_Autre=Autre
+-
+R_Fishing=Phishing
+-
+R_Flood=Spam / Flood
+-
+R_Hack=Triche
+-
+R_Insultes=Insultes
+-
+Reapparition=Réapparition dans %1 secondes
+-
+Rechercher=Rechercher
+-
+Recruter_Tribu=Recruter
+-
+Redistribuer=Redistribuer
+-
+Refuser=Refuser
+-
+Rejoindre_Maison=Entrer dans la maison de la tribu
+-
+Rejoindre_Tribu=%1 fait maintenant partie de la tribu '%2' !
+-
+Remercier=Remercier
+-
+RenommageRang=Renommage de rang
+-
+Reporter=Signaler
+-
+RespawnProchainePartie=Vous allez réapparaître à la prochaine partie.
+-
+Retour=Retour
+-
+Rouge=Rouge
+-
+Rune=Rune
+-
+S_Fromage=Fromages récupérés
+-
+S_Prems=Fromages rapportés en premier
+-
+S_classementElo=Niveau partie classée : %1
+-
+S_joueurTue=Joueurs tués / morts : %1 / %2 - %3
+-
+S_partieClassee=Statistiques parties classées :
+-
+S_partieGagne=Parties gagnées : %1
+-
+S_partieJouee=Nombre de parties jouées : %1
+-
+S_partieNormale=Statistiques parties normales :
+-
+S_tourGagne=Tours gagnés : %1
+-
+Salon_Cible=Salon : %1
+-
+Sauvegarder=Sauvegarder
+-
+SecuriteMDP=<ROSE>NE DIVULGUEZ JAMAIS VOTRE MOT DE PASSE. LES ADMINISTRATEURS NE VOUS LE DEMANDERONT JAMAIS. Si quelqu'un vous le demande, c'est qu'il essaye de VOLER votre compte.
+-
+Selection=Sélection
+-
+SelectionAvatar=Selectionner un avatar
+-
+Silence=%1 refuse les chuchotements
+-
+Silence_0=Vous ne recevrez plus de chuchotements.
+-
+Silence_1=Vous pouvez à nouveau recevoir des chuchotements.
+-
+Sol=Sols
+-
+Soldat=Soldat : 
+-
+Souris=Souris :
+-
+SourisIci=Vous êtes ici
+-
+StatVote=Auteur : <V>%1
+<N>Nombre de votes : <BL>%2
+<N>Note actuelle : <BL>%3
+-
+Stat_1=Parties jouées
+-
+Stat_2=Parties finies
+-
+Stat_3=Podium
+-
+Stat_4=Parties finies (+98%)
+-
+Stat_5=Parties jouées
+-
+Stat_6=Parties gagnées
+-
+Stat_7=Joueurs tués
+-
+Stat_8=Morts
+-
+Stat_9=Zones capturées
+-
+Stat_10=VIP assassinés
+-
+Stat_11=Points de vie soignés
+-
+Stat_12=Dégâts explosifs infligés
+-
+Suppr_Ami=%1 ne fait plus partie de votre liste d'amis.
+-
+Supprimer=Supprimer
+-
+SyncEnCours=Synchroniseur actuel :
+-
+T_Sauvegarder=Sauver
+-
+Taille=Taille
+-
+TaperTexteIci=Tapez votre message ici.
+-
+TempsDeJeu=Vous avez joué pendant %1 jours, %2 heures, %3 minutes et %4 secondes.
+-
+Temps_Restant=Temps restant :
+-
+TexteInfo0=<J>• Woooohoooo ! Nouveau chapeau disponible ! ^_^
+-
+Texte_Invitation=<V>%1 <N>vous invite à rejoindre la tribu <BL>%2<N>. Acceptez-vous ?
+-
+Titre=Titre
+-
+TitreVote=Aimez-vous cette carte ?
+-
+Tour=Tour :
+-
+TournoiCompte=Vous devez créer un compte pour participer à un tournoi.
+-
+TournoiInscription=Vous allez participer au prochain tournoi.
+-
+TournoiNouveau=Un nouveau tournoi va commencer dans 2 minutes, %1[cliquez ici]%2 pour y participer.
+-
+TournoiPerdu=Vous avez été éliminé !
+-
+TournoiVictoire=%1 a gagné le tournoi !
+-
+Traitement=Traitement
+-
+Traitement_Signalement=Votre signalement au sujet du joueur %1 a été traité.
+-
+Tribu=Tribu
+-
+Tribu_Créée=Vous venez de créer la tribu '%1' !
+-
+Tribu_Utilisée=Ce nom de tribu est déjà utilisé, choisissez-en un autre.
+-
+Tribunal=Tribunal
+-
+Tribunal_AucunSignalement=Aucun signalement à traiter.
+-
+Tribunal_Coupable=Coupable
+-
+Tribunal_Description=Surveillez les joueurs ayant été signalés (affichés en rose) et jugez si leur comportement est contraire aux règles.
+
+/!\ Ne votez que si vous êtes sûrs ! Répondez "Je ne sais pas" dans le cas contraire.
+-
+Tribunal_Fini=Le signalement que vous étiez en train de traiter a expiré.
+-
+Tribunal_Gain=Votre participation au Tribunal vous a rapporté %1 fromage(s).
+-
+Tribunal_Invitation=Avec la commande /tribunal, vous pouvez aider les modérateurs en surveillant les joueurs signalés.
+-
+Tribunal_NeSaisPas=Je ne sais pas
+-
+Tribunal_NonCoupable=Non coupable
+-
+Tribunal_Quitter=Vous avez quitté le Tribunal.
+-
+Tribunal_Stats=Votre nombre de votes corrects : %1 / %2
+-
+TrouverPartie=Trouver une partie
+-
+TuePar=Vous avez été tué par %1 !
+-
+Tutorial_0=<J>Vous êtes une petite souris !
+<N>Allez chercher le fromage qui se trouve à droite en utilisant les <VP>flèches directionnelles<N> de votre clavier. Appuyez sur la <VP>flèche du haut<N> pour sauter.
+-
+Tutorial_1=<J>Bien joué !
+<N>Maintenant, rapportez votre fromage dans le <VP>trou de souris<N> !
+-
+Tutorial_2=<J>Félicitations !
+<N>Vous venez de gagner un <VP>fromage<N> ! Préparez-vous à jouer avec plusieurs autres joueurs !
+-
+Type=Type : 
+-
+Utiliser=Utiliser
+-
+Valider=Valider
+-
+ValiderPaiement=Valider le paiement
+-
+Valider_Et_Payer_Fromage=Valider et payer %1 fromages
+-
+Valider_Message_Tribu=Valider le message d'accueil
+-
+Version=Version %1
+-
+VersionFlash=<a href='http://get.adobe.com/flashplayer/' target='_blank'><font color='#ED67EA'><u>Cliquez ici pour télécharger la dernière version de flash player !</u></font></a>
+-
+VersionIncorrecte=Version incorrecte, essayez de relancer le jeu.
+-
+Version_Chargeur=
+Chargement..
+-
+Version_Chargeur_OLD=
+
+Cette version est incorrecte, vous devez télécharger une nouvelle version exécutable ou vider le cache de votre navigateur.
+-
+Version_Incorrecte=
+
+Votre version du jeu est incorrecte :'(
+-
+Village_bootcamp=Bootcamp
+-
+Village_editeur=Editeur de carte
+-
+Village_magasin=Magasin
+-
+Village_maison=Maison de tribu
+-
+Village_normal=Normal
+-
+Village_racing=Racing
+-
+Village_survivor=Survivor
+-
+Village_tutorial=Tutorial
+-
+Village_vanilla=Vanilla
+-
+VoirMessage=Voir le message
+-
+VosFraises=<BL>Vos Fraises :  <R>%1
+-
+VousAvezRecu=Vous avez reçu :
+-
+id=Id
+-
+monnaie.fromages=Fromages
+-
+monnaie.noisettes=Noisettes
+-
+monnaie.nom.pluriel=Fromages
+-
+monnaie.nom.singulier=Fromage
+-
+monnaie.patates=Patates
+-
+monnaie.sushis=Sushis
+-
+AchatFourrureRequis1=Vous devez acheter une fourrure et attendre %1 jours avant de pouvoir offrir un cadeau à un autre joueur.
+-
+AchatFourrureRequis2=Vous devez attendre au moins %1 jours après l'achat de votre première fourrure pour offrir un cadeau à un autre joueur.
+-
+AssociationMailRequiseAchatFraises=Vous devez associer une adresse mail à votre compte avant de pouvoir acheter des fraises.
+-
+AvertissementKongregateChrome=Attention : les paiements Kongregate rencontrent actuellement quelques dysfonctionnements avec le navigateur Google Chrome.
+-
+DelaiAchatSteam=Vous devez attendre quelques jours avant de pouvoir effectuer un nouvel achat sur Steam.
+-
+ErreurAchatFraises=Une erreur s'est produite lors du traitement de votre requête, veuillez réessayer.
+
+Si le problème persiste, veuillez contacter notre support en utilisant notre formulaire de contact.
+-
+FormatPrix=%1,%2 %3
+-
+FromageRequisDon=Vous devez avoir récolté au moins %1 fromages avant de pouvoir utiliser cette fonctionnalité.
+-
+LimiteDonParJour=Vous ne pouvez pas offrir plus de %1 cadeaux par jour.
+-
+QuantiteFraisesBaseEtBonus=%1 + %2 gratuites
+-
+SteamTrustedRequis=Vous devez avoir effectué d'autres paiements sur Steam pour pouvoir acheter des fraises.
+-
+SuppressionFourrure=Un utilisateur vous ayant offert des costumes et/ou des objets chamane a été banni pour utilisation frauduleuse de notre système de paiement. En conséquence, ces fourrures et objets chamane ont été supprimés de votre inventaire.
+-
+TempsJeuRequisFraise=Vous devez passer plus de temps sur le jeu avant de pouvoir y effectuer un paiement.
+-
+AideChamane=Cet autre joueur est une Chamane, une souris dotée de puissants pouvoirs magiques. Suivez-la !
+-
+Badge_0=Carnaval
+-
+Badge_1=Carnaval
+-
+Badge_6=Pâques
+-
+Badge_7=Pâques
+-
+Badge_16=Pêche
+-
+Badge_17=Pêche
+-
+Badge_18=Pêche
+-
+Badge_28=Halloween
+-
+Badge_29=Halloween
+-
+Badge_30=Halloween
+-
+Badge_33=Noël
+-
+Badge_34=Noël
+-
+Badge_35=Noël
+-
+Badge_42=Steam
+-
+Badge_46=Pâques
+-
+Badge_47=Pâques
+-
+Badge_50=Pêche
+-
+Badge_51=Pêche
+-
+Badge_57=Rentrée
+-
+Badge_58=Rentrée
+-
+Badge_59=Rentrée
+-
+Badge_64=Halloween
+-
+Badge_65=Halloween
+-
+AcheterCoffres=Acheter des coffres
+-
+Choisir=Choisir
+-
+ConfirmationAchatCoffre=Êtes-vous sûr(|e) de vouloir acheter ce coffre ?
+-
+ContenuCoffre=Contenu du coffre
+-
+DetailCoffre=Détail
+-
+GardeRobe=Garde-robe
+-
+OuvrirCoffre=Ouvrir
+-
+EquipePasEnLigne=Personne de cette équipe n'est en ligne.
+-
+FunCorpActive=Le mode FunCorp a été activé dans ce salon.
+-
+FunCorpActiveAvecMembres=Le mode FunCorp a été activé dans ce salon. Il est actuellement géré par les animateurs suivants : %1
+-
+FunCorpDesactive=Le mode FunCorp a été désactivé.
+-
+MapcrewEnLigne=Membres Map Crew connectés :
+-
+MapcrewPasEnLigne=Il n'y a aucun membre Map Crew connecté.
+-
+ModoEnLigne=Modérateurs connectés :
+-
+ModoPasEnLigne=Il n'y a aucun modérateur connecté.
+-
+PasProchaineChamane=%1 ne sera pas la prochaine chamane.
+-
+ProchaineCarte=Prochaine carte
+-
+ProchaineCarteAleatoire=La prochaine carte sera choisie aléatoirement.
+-
+ProchaineCarteAvecInfo=Prochaine carte : %1
+-
+ProchaineChamane=%1 sera la prochaine chamane !
+-
+C_0=Augmente le temps d'une partie de %1 secondes.
+-
+C_0_T=Temps supplémentaire
+-
+C_1=Grossit le fromage de %1%.
+-
+C_1_T=Gros fromage
+-
+C_2=Grossit votre Chamane de %1%.
+-
+C_2_T=Grosse chamane
+-
+C_3=Lorsque vous dansez, vous faites danser %1 souris à proximité.
+-
+C_3_T=Super star
+-
+C_4=Lorsque vous mourez, vous réapparaissez une fois.
+-
+C_4_T=Increvable
+-
+C_5=Invoque un objet qui fait gagner une souris. Ne fonctionne que si la souris a un fromage. Utilisable %1 fois.
+-
+C_5_T=Victoire facile
+-
+C_6=Ressuscite %1 souris morte(s).
+-
+C_6_T=Ambulance
+-
+C_7=Donne votre fromage à la souris ciblée.
+-
+C_7_T=Nourriture du chef
+-
+C_8=Les balles tombent moins vite. Puissance %1.
+-
+C_8_T=Weightless
+-
+C_9=Téléporte une souris près de vous. Utilisable %1 fois.
+-
+C_9_T=Téléporteur
+-
+C_10=Invoque un bonus qui permet d'augmenter la vitesse des souris. Utilisable %1 fois.
+-
+C_10_T=Bonus vitesse
+-
+C_11=Invoque une pomme. Vous pouvez invoquer des objets dans le cercle d'invocation des pommes. Utilisable %1 fois.
+-
+C_11_T=Pomme
+-
+C_12=Vous pouvez continuer à invoquer des objets après être mort pendant %1 secondes.
+-
+C_12_T=Esprit ancestral
+-
+C_13=Invoque un bonus qui permet de faire sauter les souris. Utilisable %1 fois.
+-
+C_13_T=Ressort
+-
+C_14=Invoque un nuage.
+-
+C_14_T=Nuage
+-
+C_20=Augmente la vitesse de votre chamane de %1%.
+-
+C_20_T=Endurance
+-
+C_21=Lorsqu'une souris meurt, elle fait apparaître une grosse bulle. Se déclenche %1 fois.
+-
+C_21_T=Souris propre
+-
+C_22=Augmente les frictions de votre chamane de %1%.
+-
+C_22_T=Crampons
+-
+C_23=Diminue la masse de votre chamane de %1%.
+-
+C_23_T=Régime
+-
+C_24=Lorsque la dernière souris entre dans le trou, vous gagnez automatiquement.
+-
+C_24_T=Opportuniste
+-
+C_25=Lorsque vous êtes assis, %1 souris à proximité vous font un bisou.
+-
+C_25_T=Chocobisou
+-
+C_26=Se baisser pendant un certain temps permet de vous éjecter vers le haut. Puissance %1.
+-
+C_26_T=Rocket
+-
+C_27=Invoque une caisse compagnon.
+-
+C_27_T=Caisse de compagnie
+-
+C_28=Invoque une petite planche. Utilisable %1 fois.
+-
+C_28_T=Budget serré
+-
+C_29=Téléporte votre chamane à l'endroit ciblé. Utilisable %1 fois.
+-
+C_29_T=Téléporteur personnel
+-
+C_30=Projette votre chamane vers l'avant, en appuyant rapidement 2 fois vers la gauche ou la droite.
+-
+C_30_T=Projection
+-
+C_31=Donne des pouvoirs de transformation à la souris ciblée. Utilisable %1 fois.
+-
+C_31_T=Transformice
+-
+C_32=Donne %1 glaçons supplémentaires.
+-
+C_32_T=Souris sévère
+-
+C_33=Vous pouvez invoquer en vous déplaçant.
+-
+C_33_T=Acrobate
+-
+C_34=En laissant la touche du haut appuyée, vous déployez vos ailes.
+-
+C_34_T=Ange
+-
+C_40=Augmente le rayon d'effet de l'esprit de %1%.
+-
+C_40_T=Gros esprit
+-
+C_41=Invoque %1 balles supplémentaires.
+-
+C_41_T=Balles multiples
+-
+C_42=Augmente le poids des boulets de %1%.
+-
+C_42_T=Gros boulet
+-
+C_43=Augmente le poids des enclumes de %1%.
+-
+C_43_T=Super enclume
+-
+C_44=Invoque une planche de glace.
+-
+C_44_T=Planche de glace
+-
+C_45=Augmente la vitesse des ballons de %1%.
+-
+C_45_T=Ballon aérodynamique
+-
+C_46=Invoque une rune fixe. Utilisable %1 fois.
+-
+C_46_T=Rune stable
+-
+C_47=Invoque une planche en chocolat.
+-
+C_47_T=Chocoplanche
+-
+C_48=Les %1 premiers ballons sont invoqués instantanément.
+-
+C_48_T=Ballon pré-gonflé
+-
+C_49=Augmente votre vitesse d'invocation de %1%.
+-
+C_49_T=Maître invocateur
+-
+C_50=L'esprit transparent invoque un anti-esprit.
+-
+C_50_T=Mauvais esprit
+-
+C_51=Vous pouvez supprimer un objet. Utilisable %1 fois.
+-
+C_51_T=Démolisseur
+-
+C_52=Vous pouvez alterner la transparence d'un objet. Utilisable %1 fois.
+-
+C_52_T=Architecte
+-
+C_53=Invoque un mouton explosif.
+-
+C_53_T=Mouton
+-
+C_54=Augmente la portée d'invocation de %1%.
+-
+C_54_T=Vision d'aigle
+-
+C_60=Empêche un objet de tourner sur lui même. Utilisable %1 fois.
+-
+C_60_T=Réparatrice
+-
+C_61=Lorsque vous vous mettez en colère, %1 souris à proximité se mettent à pleurer.
+-
+C_61_T=Colère
+-
+C_62=Supprime un clou. Utilisable %1 fois.
+-
+C_62_T=Recyclage
+-
+C_63=Désactive la gravité pendant %1 secondes.
+-
+C_63_T=Anomalie gravitationnelle
+-
+C_64=Les boulets peuvent maintenant être dirigés vers le haut.
+-
+C_64_T=Savant fou
+-
+C_65=Supprime la gravité d'un objet. Utilisable %1 fois.
+-
+C_65_T=Anti-gravité
+-
+C_66=Donne la compétence "meep" à une souris. Utilisable %1 fois.
+-
+C_66_T=Meep !
+-
+C_67=Plus jamais d'âme sœur.
+-
+C_67_T=Solitaire
+-
+C_68=Diminue la taille de votre chamane de %1%.
+-
+C_68_T=Petite mais costaude
+-
+C_69=Permet à une souris de rouler sur elle même. Utilisable %1 fois.
+-
+C_69_T=Bouboule
+-
+C_70=Augmente votre vitesse d'invocation de %1% pour chaque souris sauvée ou morte.
+-
+C_70_T=Esprit grégaire
+-
+C_71=Diminue la taille d'une souris. Utilisable %1 fois.
+-
+C_71_T=Passe par là !
+-
+C_72=Les planches deviennent moins glissantes. Puissance %1.
+-
+C_72_T=Ronces
+-
+C_73=Supprime tous les objets invoqués.
+-
+C_73_T=Retour de la nature
+-
+C_74=Permet de vous accrocher partout. Utilisable %1 fois.
+-
+C_74_T=Grappin
+-
+C_80=Permet à une souris de planer avec une feuille. Utilisable %1 fois.
+-
+C_80_T=Feuille
+-
+C_81=Divise les boulets en %1 rochers.
+-
+C_81_T=Éboulement
+-
+C_82=Gèle les souris autour de vous pendant %1 secondes.
+-
+C_82_T=Stop !
+-
+C_83=Place un booster. Utilisable %1 fois.
+-
+C_83_T=Booster
+-
+C_84=Invoque un objet en forme de triangle.
+-
+C_84_T=Symbole de la terre
+-
+C_85=Accroche deux objets ensemble à l'aide d'une chaîne. Utilisable %1 fois.
+-
+C_85_T=Bricoleuse
+-
+C_86=Place un feu de camp pour un moment convivial ! Dure %1 secondes.
+-
+C_86_T=Feu de camp
+-
+C_87=Invoque un objet en forme de S.
+-
+C_87_T=S
+-
+C_88=Invoque une toile d’araignée. Utilisable %1 fois.
+-
+C_88_T=Spidersouris
+-
+C_89=Augmente votre vitesse d'invocation mais diminue votre portée d'invocation de %1%.
+-
+C_89_T=Réflexe
+-
+C_90=Invoque une très grande planche.
+-
+C_90_T=Grande planche
+-
+C_91=Quand une souris meurt, elle laisse un petit arc électrique sur lequel les autres souris peuvent rebondir.
+-
+C_91_T=Désintégration contrôlée
+-
+C_92=Réinitialise toutes vos compétences.
+-
+C_92_T=Renouveau
+-
+C_93=Augmente la puissance de saut d'une souris. Utilisable %1 fois.
+-
+C_93_T=Évolution
+-
+C_94=Vous transforme en chat !
+-
+C_94_T=Chatmane
+-
+C_Attente_Respe=Vous devez attendre 5 minutes avant de pouvoir redistribuer vos points.
+-
+C_Competence=Compétences
+-
+C_GainNiveau=%1 est maintenant niveau %2 !
+-
+C_GainXPChamane=Vous avez gagné %1 points d'expérience en sauvant %2 souris !
+-
+C_GuideSprirituel=Guide spirituel
+-
+C_MaitresseDuVent=Maîtresse du vent
+-
+C_Mecanicienne=Mécanicienne
+-
+C_Physicienne=Physicienne
+-
+C_Sauvageonne=Sauvageonne
+-
+CafeDislike=J'aime pas
+-
+CafeLike=J'aime
+-
+Enregistrer=Enregistrer
+-
+Espace=espace
+-
+Inventaire_Chamane=Vous ne pouvez pas démarrer un échange avec %1 car il / elle est chamane en ce moment.
+-
+MessageEnvoye=Message envoyé
+-
+NbJoueurs=Joueurs : %1
+-
+Election=Élection
+-
+ElectionAucunCandidat=Personne ne s'est encore présenté comme candidat pour représenter votre type de souris.
+-
+ElectionAucunCandidatType=Personne ne représente ce type de souris.
+-
+ElectionCandidats=Candidats
+-
+ElectionCandidatureOk=Votre candidature a été acceptée !
+-
+ElectionConfirmationSilence=Êtes-vous sûr(e) de vouloir réduire au silence %1 ?
+-
+ElectionDiscours=Discours
+-
+ElectionExplicationMaire=Il est temps d'élire votre Maire ! Il représentera votre type de souris (couleur ou fourrure) et aura la responsabilité d'élire le Président de Transformice !
+-
+ElectionExplicationPresident=Il est désormais temps d'élire votre président ! Il représentera votre communauté jusqu'aux prochaines élections... Alors choisissez bien !
+-
+ElectionFourrureRequise=Vous devez équiper une couleur ou une fourrure pour pouvoir vous présenter.
+-
+ElectionJoueurPasCandidat=Ce joueur n'est pas candidat. Vous ne pouvez pas voter pour lui.
+-
+ElectionMaire=Maire
+-
+ElectionNomMaire=Maire %1
+-
+ElectionNomPresident=Président %1
+-
+ElectionNombreVoix=%1 voix
+-
+ElectionNouveauMaire=%1 est maintenant votre nouveau Maire !
+-
+ElectionNouveauPresident=%1 est maintenant votre nouveau Président !
+-
+ElectionPasDeDiscoursMaire=Votre maire n'a pas encore fait de discours.
+-
+ElectionPasDeDiscoursPresident=Votre président n'a pas encore fait de discours.
+-
+ElectionPresident=Président
+-
+ElectionProchainTour=Prochaine phase : %1 j %2 hrs
+-
+ElectionPublierDiscours=Faire un discours
+-
+ElectionSePresenter=Se présenter en tant que Maire
+-
+ElectionSlogan=Slogan
+-
+ElectionVoirTousCandidats=Voir tous les candidats
+-
+ElectionVoteManuel=Nom du joueur
+-
+ElectionVoteOk=Votre vote a bien été pris en compte !
+-
+ElectionVoter=Voter
+-
+Sondage=Sondage
+-
+Sondage_Epuise=Vous avez épuisé votre stock de sondages.
+-
+Sondage_Lancer=Lancer le sondage
+-
+Sondage_President=Le président de votre communauté, %1, vous propose le sondage suivant :
+-
+Sondage_Publier=Publier le sondage
+-
+Sondage_Reponse=Réponse
+-
+Sondage_Sanction=Vous ne pouvez pas faire de sondage car vous avez reçu une sanction récemment.
+-
+NouvelleAventure=Une nouvelle aventure commence !
+-
+RepliqueBerta_1=Pfiou… la capitale est en ruine…
+
+En tant que grande prêtresse d'Elisah, je vous demande votre aide.
+
+Ramassez et rapportez ici tous ces débris.
+-
+RepliqueBerta_2=Merci de votre aide, mais il y a encore beaucoup de décombres.
+
+Pas le temps de se reposer. Allez !
+-
+RepliqueBerta_3=Ha, parfait. Pas trop tôt. Vous ne devez pas être chamane très souvent.
+
+Hm, ces dessins sur la statue ? Il s'agit d'un sort d'Elisah pour la renforcer.
+
+Il n'y a pas quoi s'inquiéter. Continuez à ramasser ces débris.
+-
+RepliqueBerta_4=Ah, enfin ! Mais à quoi vous servent vos pouvoirs ?
+
+Tout est sous mon contrôle, ne posez pas de question et filez.
+-
+RepliqueBerta_5=Haaa ! Laissez-moi tranquille maintenant, j'ai à faire.
+
+J'en ai encore pour quelque temps avec cette incantation. Tout va comme prévu.
+
+Retournez jouer avec vos pouvoirs pendant que je termine.
+-
+RepliqueMirolle_1=P-pourquoi… C'est horrible… Il faut v-vite reconstruire la statue.
+
+Les morceaux ont dû t-tomber dans l'eau pas loin.
+-
+RepliqueMirolle_2=J-je ne comprends pas… 
+
+La s-statue d'Elisah nous protège tous, sans elle nous sommes en d-danger.
+
+Sa présence repousse les intentions m-maléfiques.
+-
+RepliqueMirolle_3=Il y a longtemps, E-Elisah m'a sauvée de la n-noyade… 
+
+Reconstruire cette s-statue est le moins que je puisse faire.
+-
+RepliqueMirolle_4=Merci de votre aide, on y est p-presque !
+
+Je suis M-Mirolle Gooda, une proche de la grande prêtresse !
+Sa... s-sœur.
+-
+RepliqueMirolle_5=Bravo à vous, Elisah est de r-retour !
+
+Mais je reste inquiète à propos de la g-grande prêtresse...
+-
+AucunBadgeDispo=Aucun badge n'est disponible.
+-
+AucunConsoDispo=Aucun consommable n'est disponible.
+-
+AucunTitreDispo=Aucun titre n'est disponible.
+-
+AucuneRecompenseDispo=Vous n'avez pas assez pour obtenir cette récompense.
+-
+RecompensesDispo=Récompenses disponibles
+-
+RentreeBonPays=Vous avez trouvé le bon pays !
+-
+RentreeEpreuveEchouee=Vous n'avez pas réussi cette épreuve.
+-
+RentreeEpreuveReussie=Vous avez réussi cette épreuve !
+-
+RentreeMauvaisPays=Vous n'avez pas trouvé le bon pays.
+-
+RentreePasAssezRapide=Bravo, mais vous n'avez pas été assez rapide pour réussir cette épreuve.
+-
+RentreeSerieEchouee=Vous n'avez pas réussi à compléter cette série.
+-
+RentreeSerieReussie=Vous avez réussi cette série !
+-
+ViensIci=Viens ici !
+-
+AllerSurSite=Accéder au site Web
+-
+CaptchaInvalide=Vous avez mal recopié le texte sur l'image. Nous devons vérifier que vous n'êtes pas un robot.
+-
+CertificationCompte=Vérification de compte
+-
+CertificationErreur=Une erreur s'est produite lors de la vérification du compte.
+-
+CertificationOK=Votre compte a été vérifié avec succès.
+-
+ChoixPseudoMemeEmail=Cette adresse email est liée à plusieurs comptes. Veuillez choisir celui avec lequel vous souhaitez vous connecter.
+-
+Code_Email_Invalide=Code invalide
+-
+Confirmation_Identite=Afin de confirmer votre identité, un code vous a été envoyé à l'adresse : %1
+-
+CreationCompteBloqueeTemps=Vous avez créé un compte récemment. Merci de patienter et de réessayer ultérieurement.
+-
+CreationCompteExterne=Il semblerait que ça soit votre première connexion. Choisissez un nom pour votre compte !
+-
+DemarchageMail=Validez votre adresse email et gagnez un objet exclusif !
+Un lien de confirmation vous sera envoyé.
+-
+EmailInvalide=Adresse email invalide
+-
+EmailMDPSite=Pour gérer mot de passe et adresse email liée au compte, vous devez vous rendre sur la page "Mon Compte" du site Atelier 801.
+-
+EmailNecessaire=Pour faire cette opération, vous devez au préalable lier votre compte à une adresse email via le site.
+-
+Email_Non_Unique=Cette adresse email est déjà utilisée.
+-
+Email_Valide=Votre email a été validé. Vous venez de gagner votre accessoire, 40 fromages, et la possibilité de changer votre mot de passe !
+-
+Info_Email=Pour lier une adresse email à votre compte, tapez-la deux fois dans les champs ci-dessous puis cliquez sur "Valider". Vous gagnerez un accessoire unique, 40 fromages et la possibilité de changer votre mot de passe.
+-
+Info_Validation_Email=Un code d'activation a été envoyé à l'adresse que vous avez saisi. Copiez-collez ce code dans le champ ci-dessous pour valider votre email.
+-
+Info_Validation_Email_Affiche=Un code d'activation a été envoyé à l'adresse que vous avez saisi (%1). Copiez-collez ce code dans le champ ci-dessous pour valider votre email.
+-
+NouveauPseudoKongregate=Le pseudo de votre compte Kongregate ne peut être utilisé sur Transformice. Merci de bien vouloir en choisir un nouveau pour le jeu.
+-
+PseudoExterneDejaPris=Votre pseudo est déjà utilisé. Merci de bien vouloir en choisir un nouveau pour le jeu.
+-
+RelancerProcedure=Relancer la procédure
+-
+RemerciementConfirmationMail=Merci d'avoir confirmé votre adresse email. Vous venez de recevoir votre accessoire exclusif !
+-
+SeConnecter=Se connecter
+-
+SeConnecterAvecTFM=Se connecter avec un compte Atelier801
+-
+Titre_Email=Email et mot de passe
+-
+Envoyer=Envoyer
+-
+ErreurConnexion2FA=Afin de vous connecter depuis ce nouvel appareil, il doit tout d'abord y être autorisé.
+
+Un email a été envoyé dans votre boîte mail. Veuillez suivre le lien fourni dans ce mail pour autoriser la connexion depuis cet appareil.
+-
+ListeSalons=Liste des salons
+-
+PlusTard=Plus tard
+-
+AcheterTenueComplete=Acheter la tenue complète
+-
+AvertissementValiditeAllopass=Attention : le code que vous allez recevoir ne fonctionne que pendant une heure. Une fois obtenu, utilisez-le dès que possible.
+-
+Coiffure=Coiffures
+-
+Collector=Collector
+-
+DejaPossede=Déjà possédé
+-
+DescriptifAchatTenueComplete=En achetant cette tenue complète proposée par la Fashion Squad, vous économisez %1 fraises !
+-
+DonInterditChargeback=Vous ne pouvez plus offrir de costumes car il y a eu une opposition de paiement sur un de vos achats de fraises sur Steam.
+-
+Fourrure=Fourrures
+-
+Lentilles=Lentilles
+-
+Mains=Mains
+-
+Nouveautes=Nouveautés
+-
+OM0=Tous les costumes
+-
+OM1=Costumes équipés
+-
+OM2=Costumes possédés
+-
+OM3=Tête
+-
+OM4=Oreilles
+-
+OM5=Yeux
+-
+OM6=Bouche
+-
+OM7=Cou
+-
+OM8=Noël
+-
+OM9=Pâques
+-
+OM10=Saint Valentin
+-
+OM11=Poisson d'Avril
+-
+OM12=Carnaval
+-
+OM13=Halloween
+-
+Offert=Offert
+-
+Personnalisation=Personnalisation
+-
+PrixTotal=Prix total
+-
+Queue=Queue
+-
+Soldes=SOLDES
+-
+Tenues=Tenues
+-
+ETB_1=Expérience %1
+-
+ETB_2=Augmente les chances de récupérer des objets supplémentaires.
+-
+ETB_3=Augmente les chances de récupérer des réserves de nourriture.
+-
+ETB_4=Augmente les chances de récupérer des caisses de matériaux.
+-
+ETB_5=Les objets récupérés sont moins souvent abîmés ou périmés.
+-
+ETB_6=Augmente les chances de récupérer des objets rares.
+-
+ETB_7=Augmente les chances de récupérer des objets de qualité.
+-
+ETB_8=Augmente les chances de récupérer des kits de qualité.
+-
+ETB_9=Augmente la durabilité des armes.
+-
+ETB_10=Augmente les chances de récupérer de l'équipement de survie de meilleure qualité.
+-
+ETM_1=Les infectés vous remarques de plus loin et sont plus agressifs.
+-
+ETM_2=Faim et soif %1
+-
+ETM_3=Durée des maladies %1
+-
+ETM_4=Vitesse d'attaque des infectés %1
+-
+ETM_5=Dégâts subis %1
+-
+ETM_6=Chance de coup critique des infectés %1
+-
+ETM_7=Soins reçus %1
+-
+ETM_8=Les objets coûtent plus cher à ramasser.
+-
+ETM_Base=Augmente l'agressivité des infectés.
+-
+NiveauMenace=Niveau de menace : %1
+-
+Totem_1=Récupérateur
+-
+Totem_2=Infatigable
+-
+Totem_3=Économe
+-
+Totem_4=Collectionneur
+-
+Totem_5=Mule
+-
+Totem_6=Indépendant
+-
+ModeChamane_DescriptionDifficile=Dans ce mode, il n'y a ni esprit, ni clou rouge. Pour les cartes les moins faciles, vous pourrez néanmoins vous aider de votre totem !
+-
+ModeChamane_DescriptionNormal=C'est par là que tout le monde commence ! C'est le mode chamane par défaut, avec tous les objets disponibles.
+-
+ModeChamane_DescriptionSuperDifficile=Vous faites partie des meilleurs des meilleurs ? Ce mode est fait pour vous ! Oubliez totems et clous jaunes, il faudra être ingénieux.
+-
+ModeChamane_Difficile=Mode difficile
+-
+ModeChamane_Normal=Mode normal
+-
+ModeChamane_SuperDifficile=Mode divin
+-
+ModeJeuDesc_1=Le mode normal est le mode de jeu par défaut. Ces salons passent des cartes créées par les joueurs et les administrateurs.
+-
+ModeJeuDesc_2=Le bootcamp est le mode de jeu le plus difficile du jeu et est, par conséquent, destiné aux joueurs expérimentés.
+-
+ModeJeuDesc_3=Les salons vanilla regroupent les cartes créées par les administrateurs du jeu. Il y a de nombreuses cartes très simples à faire quand on débute.
+-
+ModeJeuDesc_8=Attention : la chamane veut éliminer toutes les souris ! Sois le dernier debout pour gagner.
+-
+ModeJeuDesc_9=En salon racing, il faut apporter le fromage le plus vite possible au trou de souris sans aide de la chamane. Les parties durent 1 minute au lieu de 2.
+-
+ModeJeuDesc_10=La carte défile à toute vitesse. Attention donc à ne pas perdre le rythme ! Le gagnant doit finir la carte mais aussi avoir récolté le plus de points possible.
+-
+ModeJeuDesc_11=Partagez vos chansons favorites avec vos amis et jouez à Transformice au rythme de vos airs préférés !
+-
+ModeJeuDesc_16=Venez vous relaxer dans le village des souris. Discutez avec vos amis, achetez des récompenses et profitez d'un repos bien mérité !
+-
+ModeJeuDesc_18=Les modules sont des mini-jeux créés par des joueurs de Transformice. Pour découvrir des modes de jeux originaux, c'est par ici que ça se passe !
+-
+ModeJeuDesc_30=Affronte tes amis sur Bouboum. Sois le plus rapide et le plus malin pour éviter les bombes et te débarrasser de tes adversaires. Bombes et bonus seront tes armes, choisis bien. À la fin, il n’en restera qu’un !
+
+-
+ModeJeuDesc_31=Affronte les meilleurs joueurs de Bouboum dans le mode classé. Parties sérieuses et difficiles !
+-
+ModeJeuDesc_33=Affrontez votre pire ennemi dans ce mode duel. Uniquement en un contre un.
+-
+ModeJeuDesc_34=En mode Arène, l'équipe bleue et l'équipe rouge s'affronte pour la domination totale ! Tuer un coéquipier vous fait exploser immédiatement.
+-
+ModeJeuDesc_40=En avant soldat ! Prenez votre arme et accomplissez les objectifs avec votre équipe.
+-
+ModeJeuDesc_42=En mode domination vous n'avez qu'une vie ! Anéantissez l'équipe adverse pour remporter la victoire.
+-
+ModeJeuDesc_50=Viens remuer tes moustaches sur Nekodancer ! Tous les chatons sont sur le catfloor. Bouge les pattes en rythme pour amasser les perrrfects avec tes amis sur tes chansons préférées.
+-
+ModeJeuNom_1=Transformice
+-
+ModeJeuNom_2=Bootcamp
+-
+ModeJeuNom_3=Vanilla
+-
+ModeJeuNom_8=Survivor
+-
+ModeJeuNom_9=Racing
+-
+ModeJeuNom_10=Defilante
+-
+ModeJeuNom_11=Musique
+-
+ModeJeuNom_16=Village
+-
+ModeJeuNom_18=Module
+-
+ModeJeuNom_30=Bouboum
+-
+ModeJeuNom_31=Classée
+-
+ModeJeuNom_33=Duel
+-
+ModeJeuNom_34=Arène
+-
+ModeJeuNom_40=Fortoresse
+-
+ModeJeuNom_42=Domination
+-
+ModeJeuNom_50=Nekodancer
+-
+Aleatoire=Aléatoire
+-
+Ameliorer=Améliorer
+-
+Optionnel=Optionnel
+-
+Voyager=Voyager
+-
+MulodromeAnnule=Le mulodrome a été annulé.
+-
+MulodromeAnnuleTour=Le mulodrome a été annulé au tour %1.
+Résultats : %2
+-
+MulodromePartieSuivante=Le mulodrome va commencer à la prochaine partie.
+-
+Balle=Balle
+-
+Balle_Lourde=Balle lourde
+-
+Ballon=Ballon
+-
+Boulet=Boulet
+-
+Enclume=Enclume
+-
+Esprit=Esprit
+-
+Flèche=Flèche indicative
+-
+Glacon=Glaçon
+-
+Grande_Planche=Grande planche
+-
+Grosse_Caisse=Grosse caisse
+-
+Petite_Caisse=Petite caisse
+-
+Petite_Planche=Petite planche
+-
+Portail=Portail
+-
+TP_0=Téléporteur (entrée)
+-
+TP_1=Téléporteur (sortie)
+-
+Trampoline=Trampoline
+-
+Option_15=Masquer l'interface d'invocation
+-
+QJTFM_1=Ramener %1 fromages
+-
+QJTFM_2_1=Sauver %1 souris
+-
+QJTFM_2_2=Sauver %1 souris en mode difficile ou divin
+-
+QJTFM_2_3=Sauver %1 souris en mode divin
+-
+QJTFM_3=Tuer %1 souris en survivor
+-
+QJTFM_4=Finir %1 maps en mode racing
+-
+QJTFM_5=Finir %1 défilante
+-
+QJTFM_6=Acheter un accessoire
+-
+QJTFM_7=Ramener %1 fromages en chamane
+-
+QJTFM_8=Pêcher %1 éléments
+-
+QJTFM_9=Pêcher un fragment de relique
+-
+QJTFM_10=Récolter %1 bonbons Halloween
+-
+QJTFM_11=Jouer %1 fois à une machine à sous
+-
+QJTFM_12=Récolter %1 crânes de chat
+-
+QJTFM_13=Récolter %1 balais
+-
+QJTFM_14=Récolter %1 poignées de porte
+-
+QJTFM_15=Récolter %1 cadeaux de Noël
+-
+QJTFM_16=Échanger %1 cadeaux de Noël
+-
+QJTFM_17=Récolter %1 pièces de monnaie snowboard
+-
+QJTFM_18=Récolter %1 pièces de monnaie âme-sœur
+-
+QJTFM_19=Parcourir %1 mètres en snowboard
+-
+QJTFM_20=Ramasser %1 boules de neige
+-
+QJTFM_21=Faire un high five à %1 joueurs sur la carte astrofromagique
+-
+QJTFM_22=Ramasser %1 parts de galette des rois
+-
+QJTFM_23=Embrasser votre âme-sœur de la Saint-Valentin sur la carte événement %1 fois.
+-
+QJTFM_24=Récolter %1 fers à cheval
+-
+QJTFM_25=Récolter %1 chaudrons
+-
+QJTFM_26=Récolter %1 trèfles
+-
+QJTFM_60801=Terminer %1 quêtes journalières
+-
+QueteJournaliere=Quêtes journalières
+-
+RemplacerQuete=Remplacer quête ?
+-
+ChangerRaccourcisClavier=Modifier les raccourcis clavier
+-
+GestionnaireRaccourci=Gestionnaire de raccourcis clavier
+-
+RaccourciClavierPourAction=Raccourci pour l'action « %1 » : 
+-
+RaccourciNonReassignable=Le raccourci %1 ne peut pas être assigné à une nouvelle action.
+-
+RemettreRaccourcisParDefaut=Êtes-vous sûr(|e) de vouloir réinitialiser tous les raccourcis clavier ?
+-
+Action_ActiverCompetence1=Activer la 1ère compétence
+-
+Action_ActiverCompetence2=Activer la 2ème compétence
+-
+Action_ActiverCompetence3=Activer la 3ème compétence
+-
+Action_ActiverCompetence4=Activer la 4ème compétence
+-
+Action_ActiverCompetence5=Activer la 5ème compétence
+-
+Action_ActiverCompetence6=Activer la 6ème compétence
+-
+Action_ActiverCompetence7=Activer la 7ème compétence
+-
+Action_ActiverCompetence8=Activer la 8ème compétence
+-
+Action_AfficherCacherInterfaces=Afficher ou cacher toutes les interfaces
+-
+Action_Bas=Se déplacer vers le bas
+-
+Action_Droite=Se déplacer vers la droite
+-
+Action_Gauche=Se déplacer vers la gauche
+-
+Action_Haut=Se déplacer vers le haut
+-
+Action_InterfaceSmiley=Afficher l'interface de smileys
+-
+Action_InventaireSelection1=Sélectionner le 1er objet
+-
+Action_InventaireSelection2=Sélectionner le 2ème objet
+-
+Action_InventaireSelection3=Sélectionner le 3ème objet
+-
+Action_InventaireSelection4=Sélectionner le 4ème objet
+-
+Action_InventaireSelection5=Sélectionner le 5ème objet
+-
+Action_InventaireSelection6=Sélectionner le 6ème objet
+-
+Action_OuvrirCafe=Ouvrir le café
+-
+Action_PleinEcran=Mettre le jeu en plein écran
+-
+Action_Sprint=Courir
+-
+CategorieAction_CompetencesDM=Compétences
+-
+CategorieAction_Deplacement=Déplacement
+-
+CategorieAction_Divers=Divers
+-
+CategorieAction_Interfaces=Interfaces
+-
+CategorieAction_Inventaire=Inventaire
+-
+Stat_26=[Survivor] Parties jouées : %1
+-
+Stat_27=[Survivor] Nombre de fois chamane : %1
+-
+Stat_28=[Survivor] Souris tuées : %1
+-
+Stat_29=[Survivor] Parties survécues : %1
+-
+Stat_30=[Racing] Parties jouées : %1
+-
+Stat_31=[Racing] Parties terminées : %1
+-
+Stat_32=[Racing] Nombre de firsts : %1
+-
+Stat_33=[Racing] Nombre de podiums : %1
+-
+ActiverZoom=Zoomer le jeu dans la fenêtre.
+-
+ExplicationImageFondLogin=Vous pouvez personnaliser l'image de fond de la page de login qu'auront vos abonnés. Pour cela, veuillez entrer un lien d'une image de 800 x 600 pixels hébergée sur %1.
+-
+GererJoueursSalon=Gérer les joueurs du salon
+-
+IdentifiantOuUrlImage=URL de l'image ou son identifiant
+-
+LancerNouvellePartie=Lancer une nouvelle carte
+-
+MettreChamane=Mettre chamane à la prochaine partie
+-
+PanneauControle=Panneau de contrôle
+-
+Reduire=Réduire
+-
+StreamingURL=Donnez ce lien à vos abonnés pour qu'ils puissent vous rejoindre : %1
+-
+ToujoursChamane=Toujours être chamane.
+-
+TagChamane_0=Restez là !
+-
+TagChamane_1=Suivez-moi !
+-
+TagChamane_2=Allez là-bas !
+-
+TagChamane_3=En construction
+-
+TagChamane_4=Restez calme et faites confiance au Chaman
+-
+TagChamane_5=Soyez prêts !
+-
+TagChamane_6=Aucune idée de ce que je suis en train de faire
+-
+TIPI_0=Un membre du staff ne vous demandera JAMAIS votre mot de passe. Ne le donnez à personne !
+-
+TIPI_1=Les serveurs privés sont interdits. Les promouvoir en partageant des liens illégaux pourra vous mener à un bannissement définitif.
+-
+TIPI_2=Vendre des comptes est formellement interdit. Merci de garder votre propre compte pour vous. "Vendre" des fraises en échange d'autres items est également interdit.
+-
+TIPI_3=Ne cliquez pas sur les liens que des joueurs que vous ne connaissez pas vous envoient, ils pourraient vous mener vers des endroits dangereux !
+-
+TIPI_4=Les fraises gratuites n'existent pas. Ne faites pas confiance aux personnes qui vous promettent des fraises gratuites !
+-
+TIPI_5=Enregistrez toujours une adresse e-mail valide sur votre compte.
+-
+TIP_0=Exprime tes émotions aux autres souris grâce aux touches 0 à 9.
+-
+TIP_1=La chamane peut utiliser W et X pour faire pivoter un objet.
+-
+TIP_2=Les chamanes peuvent attacher des ballons et créer des souris volantes en appuyant sur C.
+-
+TIP_3=Soyez social ! Vous pouvez ajouter jusqu'à 500 joueurs dans votre liste d'amis.
+-
+TIP_4=Besoin d'intimité ? Utilise la commande /chat [ChatNom] pour parler dans une salle privée.
+-
+TIP_5=Signalez les mauvaises souris avec /report nom.
+-
+TIP_6=Vous voulez créer une map ? Tapez /editeur
+-
+TIP_7=Faites pleuvoir les fromages ! Tapez /facebook et gagnez 20 fromages pour remplir l’estomac de votre souris.
+-
+TIP_8=Trop de chuchos ? Tapez /silence pour discuter uniquement avec vos amis en privé. Tapez /silence* pour ne recevoir aucun chucho, et tapez de nouveau la commande pour les rouvrir.
+-
+TIP_9=OMG, les souris sont nues avec /nue !
+-
+TIP_10=Essayez d’atterrir sur les coins du sol pour accélérer !
+-
+TIP_11=Vous aimez le sucre ? Tapez /atelier801 dans le tchat pour débloquer un superbe chapeau gâteau !
+-
+TIP_12=Quand tu touches la lave, essaye de sauter le plus vite possible pour éviter d’être envoyé vers d’autres cieux !
+-
+TIP_13=Des souris ont été portées disparues. La dernière fois qu'elles ont été vues elles sautaient dans l'eau en portant un fromage.
+-
+TIP_14=Vous pouvez wall-jumper sur les murs, mais le problème c'est de comprendre comment on fait...
+-
+TIP_15=Transformice a eu 10 ans le 1er mai 2020 ! Pour obtenir le badge anniversaire, porte l'accessoire moustache, va au salon Village et assieds-toi sur le fauteuil rouge dans la cabane, puis tape la commande /anvilgod 73.
+-
+TIP_16=Les chamanes peuvent voler. Pour de vrai ! Gagne des niveaux pour obtenir de nouvelles compétences de chamane.
+-
+TIP_17=La chamane peut vouloir vous aider, ou non. Si vous voyez un boulet, c’est probablement non.
+-
+TIP_18=Vous aimez la vitesse ? Vous aimez vivre dangereusement ? Si les réponses sont oui, vous devriez tester /defilante !
+-
+TIP_19=Avez-vous déjà rêvé d'être un tigre ou un zèbre ? Ou prendre une forme de barbapapa ou de cocktail ? Vous pouvez être ce que vous voulez en portant une fourrure. Allez voir dans le magasin !
+-
+TIP_20=Tout le monde aime les titres extravagants. Vous pouvez choisir celui que vous voulez porter en tapant /titre.
+-
+TIP_21=Plein d’accessoires ultra mignons vous attendent dans le magasin. Cliquez sur le bouton orange avec la maison et choisissez "Magasin".
+-
+TIP_22=Vous avez trouvé l’âme-sœur ? Il est temps de se marier ! Cliquez sur "Mariage" dans la liste d’amis. Félicitations ! ;)
+-
+TIP_23=Vous voulez plus de fromages et un accessoire secret gratuit ? Ajoutez une adresse e-mail à votre compte en cliquant sur "Menu" puis "Email et mot de passe".
+-
+TIP_24=Transformice a une immense communauté ! Vous pouvez nous rejoindre sur Discord en cliquant sur la petite icône carrée Discord.
+-
+TIP_25=Saviez-vous que Transformice est disponible sur Steam ? Il y a un superbe badge à obtenir pour ceux qui jouent par Steam !
+-
+TIP_26=Tu cherches un modérateur en ligne ? Tape /mod dans le tchat pour voir tous les modérateurs connectés.
+-
+TIP_27=Tu peux utiliser la commande /watch pseudo pour observer une souris en particulier. Ainsi, tu pourras te démarquer de la foule ou tout simplement garder un œil sur quelqu'un.
+-
+TIP_28=Si vous avez besoin d'aide mais qu'aucun membre du staff ne peut vous aider, vous pouvez remplir le formulaire de contact à cette adresse : atelier801.com/contact.
+-
+TIP_29=Soyez gentilles avec les autres souris ! Ce n'est qu'un jeu !
+-
+TIP_30=Vous souhaitez vous démarquer en tant que chamane ? Customisez vos items de chamane dans le magasin !
+-
+TIP_31=Envie de relever des défis ? Essayez donc /bootcamp !
+-
+TIP_32=Vous pensez être la plus rapide des souris ? Prouvez-le en /racing !
+-
+TIP_33=Envie de revenir à l'essentiel ? Direction /room vanilla
+-
+TIP_34=La déesse chamane Elisah a doté toutes les chamanes de pouvoirs extraordinaires. Gagnez des niveaux pour en obtenir le plus possible !
+-
+TIP_35=Attraper le fromage et retourner dans le trou, ça ne peut pas être bien difficile... N'est-ce pas ?
+-
+TIP_36=Tu peux marquer que tu aimes ou que tu n'aimes pas le message d'un joueur sur le Café. Clique sur sa photo de profil puis les options s'ouvriront !
+-
+TIP_37=Vous pouvez obtenir des titres même en achetant des items dans le magasin !
+-
+TIP_38=Si tu vois un nom de salon orange, c'est qu'il y a la fête là-bas !
+-
+TIP_39=Lorsqu'Extinction.fr a fusionné avec Transformice, certains joueurs ont obtenu un + devant leur pseudo. Avoir un tel pseudonyme n'est désormais plus possible.
+-
+TIP_40=Une souris avec une astérisque devant son nom ? C'est une invitée !
+-
+TIP_41=Passe ton curseur sur les petites étoiles à côté du nom d'un salon dans la liste des salons pour voir quelles sont ses caractéristiques !
+-
+TIP_42=Vous pouvez consulter la fenêtre des règles du jeu pour comprendre pourquoi certains joueurs ont des noms en couleur ! Cliquez sur l'icône de maison puis Règles du jeu.
+-
+TIP_43=Envie d'inviter des amis dans ta maison de tribu ? Tapez /inv pseudo. Envie de les virer ? Tapez /invkick pseudo. 
+Note : Vous devez avoir les droits correspondants dans votre tribu pour faire cela.
+-
+TIP_44=Plus tu as de maps approuvées, moins chère est l'exportation de nouvelles maps !
+-
+TIP_45=Il y a 3 modes pour les chamanes : le mode normal, le mode difficile et le mode divin. Lequel êtes-vous ?
+-
+TIP_46=Jouez aux minijeux, ils sont fun et n'ont rien à voir avec le gameplay original ! Vous pouvez les trouver en tapant la commande /module ou en regardant la liste des salons, ils commencent par un #
+-
+TIP_47=Si vous voulez que votre map passe dans la rotation en salon, vous pouvez la proposer dans la section Soumission de cartes du forum, pour que la MapCrew la sélectionne.
+-
+TIP_48=Envie de tuer des souris et d'être récompensé pour ça ? Le mode survivor est fait pour vous ! Tapez /survivor et lancez-vous !
+-
+TIP_49=Vous pouvez voir quels membres de la MapCrew sont en ligne en utilisant la commande /mapcrew.
+-
+TIP_50=Envie de connaître le temps que vous avez passé sur Transformice ? Tapez /time
+-
+TIP_51=Lorsque vous atteignez le niveau chamane 20, vous débloquez deux nouveaux arbres de compétences.
+-
+TIP_52=Le jeu est lent sur votre ordinateur ? Essayez le mode minimaliste en cliquant sur les options dans l'onglet menu !
+-
+ConditionDebloquage_Kill=Tuer %1 souris en survivor
+-
+ConditionDebloquage_Survie=Survivre à %1 parties de survivor
+-
+T_0=Souris Grise
+-
+T_1=Disciple Chamane
+-
+T_2=Chaman(|e) Accompli(|e)
+-
+T_3=Chaman(|e)
+-
+T_4=Maître(|sse) Chaman(|e)
+-
+T_5=Souris Gourmande
+-
+T_6=Là ! Fromage !
+-
+T_7=Owi Fromage ^^
+-
+T_8=Fromaaaage *-*
+-
+T_9=Souris Rapide
+-
+T_10=Souris Agile
+-
+T_11=Souris Pirate
+-
+T_12=Souris Ninja
+-
+T_13=Chaman(|e) Inspiré(|e)
+-
+T_14=Champion(|ne) Chaman(|e)
+-
+T_15=Chaman(|e) Glorieu(x|se)
+-
+T_16=Duc(|hesse) Chaman(|e)
+-
+T_17=Prince(|sse) Chaman(|e)
+-
+T_18=(Empereur|Impératrice) Chaman(|e)
+-
+T_19=Chaman(|e) Légendaire
+-
+T_20=Chaman(|e) Immortel(|le)
+-
+T_21=Chaman(|e) Élu(|e)
+-
+T_22=Chaman(|e) Sacré(|e)
+-
+T_23=Oracle Chamane
+-
+T_24=Prophète Chamane
+-
+T_25=Chamanifique
+-
+T_26=Souris Gloutonne
+-
+T_27=Grapilleu(r|se)
+-
+T_28=Souris Dodue
+-
+T_29=Souris Ventrue
+-
+T_30=Souris Joufflue
+-
+T_31=Bouboule
+-
+T_32=Patapouffe
+-
+T_33=L(e|a) Rondouillard(|e)
+-
+T_34=L(e|a) Boursoufflé(|e)
+-
+T_35=Souris Militante
+-
+T_36=Souris Syndiquée
+-
+T_37=Souris en Grève
+-
+T_38=Initié(|e) du Fromage
+-
+T_39=Adepte du Fromage
+-
+T_40=Prêtre(|sse) du Fromage
+-
+T_41=L(e|a) Moissonneu(r|se)
+-
+T_42=Souris Fripponne
+-
+T_43=Pilleu(r|se)
+-
+T_44=Traqueu(r|se)
+-
+T_45=Écumeu(r|se)
+-
+T_46=L(e|a) Silencieu(x|se)
+-
+T_47=Souris Faucon
+-
+T_48=Souris Cobra
+-
+T_49=Spidersouris
+-
+T_50=Vif Argent
+-
+T_51=Souris Athlétique
+-
+T_52=Souris Hâtive
+-
+T_53=Le Missile
+-
+T_54=Sonic La Souris
+-
+T_55=Meilleur Ping
+-
+T_56=Kamikaze
+-
+T_57=Souris Guerrière
+-
+T_58=Mach 1
+-
+T_59=Chasse(ur|resse)
+-
+T_60=Prem's !
+-
+T_61=Sniper
+-
+T_62=Flash
+-
+T_63=Supermouse
+-
+T_64=Vitesse Lumière
+-
+T_65=Voyageu(r|se) Du Temps
+-
+T_66=Vent Rapide
+-
+T_67=E=MouseC²
+-
+T_68=La Sauteuse
+-
+T_69=L'Intouchable
+-
+T_70=Wall-Jumper
+-
+T_71=FOUDRE
+-
+T_72=Chercheu(r|se) De Fromage
+-
+T_73=Chevalier Fromage
+-
+T_74=Cheesegrubber
+-
+T_75=Grassouillet(|te)
+-
+T_76=Souris Robuste
+-
+T_77=Amoureu(x|se) Du Fromage
+-
+T_78=Camembert
+-
+T_79=Pont-L'Évêque
+-
+T_80=L'Attrape Fromage
+-
+T_81=It's Over 9000
+-
+T_82=Collectionneu(r|se)
+-
+T_83=Cheeseleader
+-
+T_84=Voleu(r|se) De Fromage
+-
+T_85=Fromag(er|ère)
+-
+T_86=Pizza Fromage
+-
+T_87=Ministre Du Fromage
+-
+T_88=Souris Prodigieuse
+-
+T_89=Prince(|sse) De Transformice
+-
+T_90=Fromalcoolique
+-
+T_91=The Cheesen One
+-
+T_92=Souris Matelot
+-
+T_93=MON FROMAGE !
+-
+T_94=Ancien(|ne) Chaman(|e)
+-
+T_95=Chaman(|e) Sans Peur
+-
+T_96=Tout(|e)-Puissant(|e) Chaman(|e)
+-
+T_97=Chaman(|e) Architecte
+-
+T_98=(Mondamoiseau|Mademoiselle)
+-
+T_99=(Sir|Lady) Chaman(|e)
+-
+T_100=Aimé(|e)
+-
+T_101=Magicien(|ne)
+-
+T_102=Héro(s|ïne) Des Souris
+-
+T_103=Ange Chamane
+-
+T_104=La Créatrice
+-
+T_105=Chaman(|e) Absolu(|e)
+-
+T_106=Chaman(|e) Miraculeu(x|se)
+-
+T_107=Libérat(eur|rice)
+-
+T_108=CDM
+-
+T_109=Chaman(|e) Fantôme
+-
+T_110=Esprit
+-
+T_111=Demi-(Dieu|Déesse) Chaman(|e)
+-
+T_112=Dernier Espoir
+-
+T_113=Rédempt(eur|rice)
+-
+T_114=Alpha & Omega
+-
+T_115=Jolie Souris
+-
+T_116=Souris Adorable
+-
+T_117=Souris Charmante
+-
+T_118=Souris Coquette
+-
+T_119=Souris Mignonne
+-
+T_120=Souris Frivole
+-
+T_121=Souris Snob
+-
+T_122=Souris à la Mode
+-
+T_123=Souris Actrice
+-
+T_124=Souris Fashion
+-
+T_125=Sexy
+-
+T_126=Superstar
+-
+T_127=Petit Flocon
+-
+T_128=Esprit de Noël
+-
+T_129=Petit Lutin
+-
+T_130=Papa Noël
+-
+T_200=(Dieu|Déesse) Chaman(|e)
+-
+T_201=<font color='#98E2EB'>Gardienne des Fromages</font>
+-
+T_202=Maître(|sse) du Vent
+-
+T_210=Aguicheu(r|se)
+-
+T_211=Tentat(eur|rice)
+-
+T_212=Latin Lover
+-
+T_213=Décorat(eur|rice)
+-
+T_214=Bâtisseu(r|se)
+-
+T_215=Fabricant(|e)
+-
+T_216=Technicien(|ne)
+-
+T_217=Mécanicien(|ne)
+-
+T_218=Spécialiste
+-
+T_219=Invent(eur|rice)
+-
+T_220=Ingénieur
+-
+T_221=L'Inventi(f|ve)
+-
+T_222=L'Ingénieu(x|se)
+-
+T_223=Virtuose
+-
+T_224=Sprinter
+-
+T_225=Chauve Souris
+-
+T_226=L'Invisible
+-
+T_227=L'Instoppable
+-
+T_228=¡Arriba! ¡Arriba!
+-
+T_229=La Torpille
+-
+T_230=Speedy Gorgonzola
+-
+T_231=Dynamite
+-
+T_232=Vitesse Suprême
+-
+T_233=Tornade
+-
+T_234=Om Nom Nom
+-
+T_235=*-*
+-
+T_236=Accro au Fromage
+-
+T_237=Cheesus
+-
+T_238=(Roi|Reine) du Fromage
+-
+T_240=Cookies
+-
+T_241=Gâteau de Noël
+-
+T_242=Barbe Blanche
+-
+T_243=Généreu(x|se)
+-
+T_244=L'Enneigé(|e)
+-
+T_245=Tempête de Neige
+-
+T_246=Dauphin(|e)
+-
+T_247=Foxy
+-
+T_248=(Mister|Miss) Transformice
+-
+T_249=Omelettovore
+-
+T_250=Mon Petit Sucre
+-
+T_251=Fiancé(|e)
+-
+T_252=Souris Lilloise
+-
+T_253=Tonnerre de Brest
+-
+T_254=Chocovore
+-
+T_255=Chocolapin
+-
+T_256=Débutant(|e)
+-
+T_257=Néophyte
+-
+T_258=Soldat
+-
+T_259=Funambule
+-
+T_260=Artiste Solitaire
+-
+T_261=Caporal
+-
+T_262=Souris Précise
+-
+T_263=Bootcampeur
+-
+T_264=Sergent
+-
+T_265=Glisseuse
+-
+T_266=Souris Expérimentée
+-
+T_267=Lieutenant
+-
+T_268=Longjumper
+-
+T_269=Souris Incroyable
+-
+T_270=Accro du Bootcamp
+-
+T_271=Capitaine
+-
+T_272=Souris Adroite
+-
+T_273=Maniaque
+-
+T_274=Commandant
+-
+T_275=Artiste Fromag(er|ère)
+-
+T_276=Acrobate
+-
+T_277=Colonel
+-
+T_278=Souris Rusée
+-
+T_279=Tarzan
+-
+T_280=Général
+-
+T_281=Légende Vivante
+-
+T_282=Cascadeu(r|se)
+-
+T_283=Pro
+-
+T_284=Chuck Souris
+-
+T_285=(Roi|Reine) du Bootcamp
+-
+T_286=Maître(|sse) de la Gravité
+-
+T_287=Vampire
+-
+T_288=Boule de Neige
+-
+T_289=J'ai Froid
+-
+T_290=Marron Grillé
+-
+T_291=Chaussette
+-
+T_292=Souris Sapin
+-
+T_293=Mangeu(r|se) de Cookies
+-
+T_294=I Cheese You
+-
+T_295=Poule
+-
+T_296=Explorat(eur|rice)
+-
+T_297=Sardine
+-
+T_298=Pêcheu(r|se)
+-
+T_299=Adorat(eur|rice)
+-
+T_300=Frankenmaus
+-
+T_301=Bonbon *-*
+-
+T_302=Jus de Citrouille
+-
+T_303=Un bonbon ou un sort
+-
+T_304=Poltergeist
+-
+T_305=Halloween 2012
+-
+T_306=Halloween 2013
+-
+T_307=Von Drekkemaus
+-
+T_308=Sucre d'Orge
+-
+T_309=Guirlande
+-
+T_310=Papaille Noel
+-
+T_311=Elfe(|tte)
+-
+T_312=Ange des Neiges
+-
+T_313=Jeune Marié(|e)
+-
+T_314=Pomme d'Amour
+-
+T_315=Cœur Brisé
+-
+T_316=Lune de Miel
+-
+T_317=Carnaval 2014
+-
+T_318=Churros
+-
+T_319=Fêtard(|e)
+-
+T_320=Cocorico
+-
+T_321=Cacao
+-
+T_322=Chasseu(r|se) d'œufs
+-
+T_323=Gamin(|e)
+-
+T_324=Débrouillard(|e)
+-
+T_325=Scientifique
+-
+T_326=Ami(|e) des Souris
+-
+T_327=Professeur
+-
+T_328=Designe(r|use)
+-
+T_329=Mystérieu(x|se)
+-
+T_330=Shamazing
+-
+T_331=Détecteur de Fromage
+-
+T_332=Cortex
+-
+T_333=Majestueu(x|se)
+-
+T_334=Divinité
+-
+T_335=What the Fish
+-
+T_336=Fromagique
+-
+T_337=Yeeehaaaa!
+-
+T_338=Meilleur(|e) Dresseu(r|se)
+-
+T_339=À l'Abordage !
+-
+T_340=herp derp
+-
+T_341=Capitaine Nemouse
+-
+T_342=Indiana Mouse
+-
+T_343=Casper
+-
+T_344=Tarte au Potiron
+-
+T_345=Ghostbuster
+-
+T_346=Zombie
+-
+T_347=Tueu(r|se) de Vampires
+-
+T_348=Chair De Poule
+-
+T_349=Bonbovore
+-
+T_350=Hivernal(|e)
+-
+T_351=Pain d'épices
+-
+T_352=Souris Polaire
+-
+T_353=Grosse Dinde
+-
+T_354=Sauveu(r|se) de Noël
+-
+T_355=Angry Souris
+-
+T_356=(Duc|Duchesse) Caramel
+-
+T_357=Pâtissi(er|ère) du Roi
+-
+T_358=Tronche de Cake
+-
+T_359=Baron(|ne) Bonbon
+-
+T_360=Élève modèle
+-
+T_361=Dora l'Exploratrice
+-
+T_362=Souris Archéologue
+-
+T_363=Allan Quatermouse
+-
+T_364=Patriotique
+-
+T_365=Sans-culotte
+-
+T_366=Cancre
+-
+T_367=Premi(er|ère) de la classe
+-
+T_368=Souris de bibliothèque
+-
+T_369=Académicien(|ne)
+-
+T_370=Namaste
+-
+T_371=Voldemouse
+-
+T_372=Scooby-Doo
+-
+T_373=L(e|a) Maudit(|e)
+-
+T_374=Milky Mouse
+-
+T_375=Tartiflette
+-
+T_376=Bûcheron(|ne)
+-
+T_377=Fromologue
+-
+T_378=Galette
+-
+T_379=Pilote
+-
+T_380=Free Hugs
+-
+T_381=Marmotte
+-
+T_382=Fleur de Lotus
+-
+T_383=Inspect(eur|rice) Souris
+-
+T_384=Amoureu(x|se) Secr(et|ète)
+-
+T_385=Arlequin
+-
+T_386=Grenouille
+-
+T_387=Protect(eur|rice)
+-
+T_388=Barmouse
+-
+T_389=Ratatouille
+-
+T_390=Héliaste
+-
+T_391=Archonte
+-
+T_392=Zeptowatt
+-
+T_393=Clochette
+-
+T_394=Souris Préhistorique
+-
+T_395=Tyrannosouris
+-
+T_396=Souris Déterminée
+-
+T_397=Vieille Souris
+-
+T_398=Piston
+-
+T_399=Philosophe
+-
+T_400=Cadet(|te)
+-
+T_401=Shinobi
+-
+T_402=Souris-chan
+-
+T_403=Boucanier
+-
+T_404=Petit Sushi
+-
+T_405=Étoile de mer
+-
+T_406=Fermi(er|ère)
+-
+T_407=Marathonien(|ne)
+-
+T_408=Souris des Sables
+-
+T_409=Toutânkhamouse
+-
+T_410=Première année
+-
+T_411=Trublion
+-
+T_412=Souris-garou
+-
+T_413=Pac-mouse
+-
+T_414=Souris voyageuse
+-
+T_415=Raclette
+-
+T_416=Frangipane
+-
+T_417=Dragonnet
+-
+T_418=Petit singe
+-
+T_419=Pâte à crêpe
+-
+T_420=Souris Astucieuse
+-
+T_421=Maître(|sse) des Artefacts
+-
+T_422=Capitaine Coco
+-
+T_423=Souris Turing
+-
+T_424=Contremaître
+-
+T_425=Sorci(er|ère)
+-
+T_426=Châtaigne
+-
+T_427=Transformiste
+-
+T_428=Ensorcelé(|e)
+-
+T_429=(Roi|Reine) des Neiges
+-
+T_430=Glaçon
+-
+T_431=Ouvri(er|ère) hivernal(|e)
+-
+T_432=Cupidon
+-
+T_433=Ronfleu(r|se)
+-
+T_435=Souris Celtique
+-
+T_436=Leprechaun
+-
+T_437=Souris Moaï
+-
+T_438=Pot-au-feu
+-
+T_439=Souris des Cavernes
+-
+T_440=<font color='#FEB1FC '>Fromadmin</font>
+-
+T_442=<font color='#FEB1FC '>Sourigami</font>
+-
+T_444=<font color='#FEB1FC '>La Belette</font>
+-
+T_445=<font color='#FEB1FC '>El Pinolero</font>
+-
+T_446=<font color='#FEB1FC '>Dehset Admin</font>
+-
+T_447=<font color='#FEB1FC '>Kikoo Admin</font>
+-
+T_448=<font color='#FEB1FC '>Queijadinha</font>
+-
+T_449=<font color='#FEB1FC '>La Goulue</font>
+-
+T_450=<font color='#FEB1FC '>Souris Électrique</font>
+-
+T_451=<font color='#FEB1FC '>Gold Saint</font>
+-
+T_452=<font color='#FEB1FC '>Le Bourrin</font>
+-
+T_453=<font color='#FEB1FC '>Crazy Cat Lady</font>
+-
+T_454=<font color='#FEB1FC '>Fit Mouse</font>
+-
+T_460=Pardonné(|e)
+-
+T_461=Amat(eur|rice) de pizzas
+-
+T_462=Crypto
+-
+T_463=YOLO
+-
+T_464=Esquiveu(r|se)
+-
+T_465=I Will Survive!
+-
+T_466=La Dernière Souris
+-
+T_467=Mouse Grylls
+-
+T_468=Pas aujourd'hui !
+-
+T_469=Survivaliste
+-
+T_470=Surfeur de Boulets
+-
+T_471=Super Meat Mouse
+-
+T_472=La Souris Qui A Survécu
+-
+T_473=Can't Meep This
+-
+T_474=Souris Rambo
+-
+T_475=L'Impitoyable
+-
+T_476=Strike !
+-
+T_477=Wrecking Ball
+-
+T_478=Pierogi
+-
+T_479=Snowboardeu(r|se)
+-
+T_480=Petit Renne
+-
+T_481=Main Verte
+-
+Titre_En_Cours=Titre en cours
+-
+Titres_Débloqués=Titres débloqués
+-
+communaute.1.nom=Internationale
+-
+communaute.2.nom=Française
+-
+communaute.3.nom=Russe
+-
+communaute.4.nom=Brésilienne
+-
+communaute.5.nom=Espagnole
+-
+communaute.6.nom=Taïwanaise
+-
+communaute.7.nom=Turque
+-
+communaute.8.nom=Scandinave
+-
+communaute.9.nom=Polonaise
+-
+communaute.10.nom=Hongroise
+-
+communaute.11.nom=Néerlandaise
+-
+communaute.12.nom=Roumaine
+-
+communaute.13.nom=Indonésienne
+-
+communaute.14.nom=Allemande
+-
+communaute.15.nom=Anglaise
+-
+communaute.16.nom=Arabe
+-
+communaute.17.nom=Philippine
+-
+communaute.18.nom=Lituanienne
+-
+communaute.19.nom=Japonaise
+-
+communaute.20.nom=Chinoise
+-
+communaute.21.nom=Finlandaise
+-
+communaute.22.nom=Tchèque
+-
+communaute.23.nom=Croate
+-
+communaute.24.nom=Slovaque
+-
+communaute.25.nom=Bulgare
+-
+communaute.26.nom=Lettonne
+-
+communaute.27.nom=Israelienne
+-
+communaute.28.nom=Italienne
+-
+communaute.29.nom=Estonienne
+-
+communaute.30.nom=Azerbaïdjan
+-
+communaute.31.nom=Portugaise
+-
+droit_tribu.1.description=Chef
+-
+droit_tribu.1.nom=Chef
+-
+droit_tribu.2.description=Peut changer le message d'accueil
+-
+droit_tribu.2.nom=Message d'accueil
+-
+droit_tribu.3.description=Peut éditer les rangs
+-
+droit_tribu.3.nom=Editer les rangs
+-
+droit_tribu.4.description=Peut changer le rang des membres
+-
+droit_tribu.4.nom=Affecter rangs
+-
+droit_tribu.5.description=Peut inviter de nouveaux membres
+-
+droit_tribu.5.nom=Inviter
+-
+droit_tribu.6.description=Peut exclure des membres
+-
+droit_tribu.6.nom=Exclure membres
+-
+droit_tribu.7.description=Peut jouer une musique
+-
+droit_tribu.7.nom=Musique
+-
+droit_tribu.8.description=Peut changer la carte de la maison de tribu
+-
+droit_tribu.8.nom=Changement de carte de tribu Transformice
+-
+droit_tribu.9.description=Peut charger une carte (/np @code)
+-
+droit_tribu.9.nom=Chargement de carte Transformice
+-
+droit_tribu.10.description=Peut gérer le forum
+-
+droit_tribu.10.nom=Gérer le forum
+-
+TG_0=Bobonne
+-
+TG_1=Cantinière
+-
+TG_2=Soldat
+-
+TG_3=Trésorière
+-
+TG_4=Recruteuse
+-
+TG_5=Chasseresse
+-
+TG_6=Initiée
+-
+TG_7=Apprentie Chamane
+-
+TG_8=Chamane de la tribu
+-
+TG_9=Chef Spirituel
+-
+bouton.envoyerMessage=Envoyer message
+-
+erreur.tribulle2.joueurDejaMarie=Le joueur %1 est déjà marié.
+-
+erreur.tribulle2.joueurInconnu=Joueur inconnu
+-
+erreur.tribulle2.joueurNonConnecte=Le joueur %1 n'est pas connecté.
+-
+erreur.tribulle2.limiteAmisAtteinte=Vous ne pouvez pas avoir plus de joueurs dans vos amis.
+-
+erreur.tribulle2.limiteAtteinte=Limite atteinte.
+-
+erreur.tribulle2.limiteIgnoresAtteinte=Vous ne pouvez pas avoir plus de joueurs ignorés.
+-
+erreur.tribulle2.nomIndisponible=Le nom %1 n'est pas disponible.
+-
+erreur.tribulle2.nomInvalide=Le nom %1 est invalide.
+-
+erreur.tribulle.0=Succès
+-
+erreur.tribulle.1=Le joueur est déjà dans une tribu.
+-
+erreur.tribulle.2=Le joueur n'est pas connecté.
+-
+erreur.tribulle.3=Le nom est invalide.
+-
+erreur.tribulle.4=Le nom n'est pas disponible.
+-
+erreur.tribulle.5=Le joueur est déjà votre ami.
+-
+erreur.tribulle.6=Le joueur n'est pas votre ami.
+-
+erreur.tribulle.7=Auteur invalide.
+-
+erreur.tribulle.8=Le joueur est déjà dans votre liste noire.
+-
+erreur.tribulle.9=Le joueur n'est pas dans votre liste noire.
+-
+erreur.tribulle.10=ID invalide.
+-
+erreur.tribulle.11=Erreur interne.
+-
+erreur.tribulle.12=Destinataire invalide.
+-
+erreur.tribulle.13=Canal invalide.
+-
+erreur.tribulle.14=Canal interdit.
+-
+erreur.tribulle.15=Vous êtes déjà présent dans ce canal.
+-
+erreur.tribulle.16=Vous n'êtes pas dans une tribu.
+-
+erreur.tribulle.17=Vous ne disposez pas des droits suffisants.
+-
+erreur.tribulle.18=Nombre maximum de joueur atteint.
+-
+erreur.tribulle.19=Le rang n'a pas été modifié.
+-
+erreur.tribulle.20=Interdit.
+-
+erreur.tribulle.21=Tribu invalide.
+-
+erreur.tribulle.22=Pas assez de %1 !
+-
+erreur.tribulle.23=%1 refuse les chuchotements
+-
+erreur.tribulle.24=Aucun résultat.
+-
+erreur.tribulle.29=Vous êtes déjà marié.
+-
+erreur.tribulle.30=Vous devez attendre une heure avant de pouvoir vous remarier.
+-
+erreur.tribulle.31=Le joueur est déjà marié.
+-
+erreur.tribulle.32=Le joueur est en cours de divorce (durée : une heure).
+-
+erreur.tribulle.33=Demande expirée.
+-
+jeu.description.bouboum=Affronte tes amis sur Bouboum. Sois le plus rapide et le plus malin pour éviter les bombes et te débarrasser de tes adversaires. Bombes et bonus seront tes armes, choisis bien. À la fin, il n’en restera qu’un !
+-
+jeu.description.deadmaze=Dead Maze est un jeu massivement multijoueur en 2D isométrique prenant place au sein d'un monde contemporain détruit, envahi par les zombies.
+-
+jeu.description.fortoresse=À l'assaut ! La forteresse est assiégée. Arme-toi et pars la défendre avec tes alliés. Module l'environnement selon tes besoins, construis des murs défensifs en pixels et détruis ceux de tes ennemis.
+-
+jeu.description.nekodancer=Viens remuer tes moustaches sur Nekodancer ! Tous les chatons sont sur le catfloor. Bouge les pattes en rythme pour amasser les perrrfects avec tes amis sur tes chansons préférées.
+-
+jeu.description.runforcheese=Tu es la toute puissante souris chamane. Récolte un maximum de fromages pour nourrir les souris affamées dans ce jeu de course sans fin original.
+-
+jeu.description.transformice=Rejoins les autres souris pour récolter un maximum de fromages sur Transformice. Joue avec des joueurs du monde entier, tchatte en direct avec tes amis et personnalise ta souris. 
+-
+popup.dejaDemande=%1 fait déjà l'objet d'une invitation, mais n'a pas encore répondu.
+-
+text.rangTribu=Rang
+-
+texte.dateEntreeTribu=Date entrée tribu : %1
+-
+texte.dateEntreeTribuSimple=Date entrée tribu
+-
+texte.infoSanction.heures.avatar=Vous n'avez plus le droit de changer d'avatar pendant %1 heure(s).
+-
+texte.infoSanction.heures.muteforum=Vous n'avez plus le droit de poster pendant %1 heure(s).
+-
+texte.infoSanction.heures.mutemessage=Vous n'avez plus le droit d'envoyer de messages privés pendant %1 heure(s).
+-
+texte.infoSanction.heures.profile=Vous n'avez plus le droit d'éditer votre profil pendant %1 heure(s).
+-
+texte.infoSanction.heures.report=Vous n'avez plus le droit de signaler pendant %1 heure(s).
+-
+texte.infoSanction.permanente.avatar=Vous n'avez plus le droit de changer d'avatar.
+-
+texte.infoSanction.permanente.muteforum=Vous n'avez plus le droit de poster.
+-
+texte.infoSanction.permanente.mutemessage=Vous n'avez plus le droit d'envoyer de messages privés.
+-
+texte.infoSanction.permanente.profile=Vous n'avez plus le droit d'éditer votre profile.
+-
+texte.infoSanction.permanente.report=Vous n'avez plus le droit de signaler.
+-
+texte.infoSanction.terminee.avatar=Vous pouvez de nouveau changer d'avatar.
+-
+texte.infoSanction.terminee.muteforum=Vous pouvez de nouveau poster.
+-
+texte.infoSanction.terminee.mutemessage=Vous pouvez de nouveau envoyer des messages privés.
+-
+texte.infoSanction.terminee.profile=Vous pouvez de nouveau éditer votre profil.
+-
+texte.infoSanction.terminee.report=Vous pouvez de nouveau signaler.
+-
+texte.messagerie.nouveauMessage=Vous avez un nouveau message de %1.
+-
+texte.messagerie.nouveauxMessages=Vous avez %1 nouveaux messages.
+-
+texte.resultat.auteurInvalide=Utilisateur inconnu, veuillez vous reconnecter.
+-
+texte.resultat.authentificationInvalide=Identifiant ou mot de passe invalide.
+-
+texte.resultat.authentificationRefusee=Connexion refusée car vous êtes banni.
+-
+texte.resultat.deconnecteDuServeur=Déconnecté du serveur.
+-
+texte.resultat.delaiAttenteDepasse=Le délai d'attente de la requête est dépassé.
+-
+texte.resultat.delaiEntreMessagesInsuffisant=Vous devez attendre %1 secondes entre deux messages.
+-
+texte.resultat.delaiEntrePostsInsuffisant=Vous devez attendre %1 secondes entre deux posts.
+-
+texte.resultat.delaiEntreRecherchesInsuffisant=Vous devez attendre un peu avant de pouvoir faire une nouvelle recherche.
+-
+texte.resultat.delaiReauthentification=Vous devez attendre %1 secondes avant de pouvoir vous reconnecter.
+-
+texte.resultat.doublePost=Merci d'attendre quelques secondes avant d'envoyer une nouvelle requête.
+-
+texte.resultat.droitsInsuffisants=Vous n'avez pas les droits suffisants pour faire cette action.
+-
+texte.resultat.echecCodeCertification=Le code de certification que vous avez saisi est invalide.
+-
+texte.resultat.echecDefinirMailIdentiquePrecedent=Le mail que vous avez saisi est le même que celui que vous avez déjà enregistré.
+-
+texte.resultat.echecVerificationCaptcha=Le captcha que vous avez saisi est invalide.
+-
+texte.resultat.erreurInterne=Erreur interne.
+-
+texte.resultat.formatFichierInvalide=Format du fichier invalide
+-
+texte.resultat.imageTropGrosse=L'image ne doit pas dépasser %1 Ko.
+-
+texte.resultat.inactivite=La page est chargée depuis trop longtemps, veuillez recommencer.
+-
+texte.resultat.interdit=Interdit.
+-
+texte.resultat.mailInvalide=Mail invalide.
+-
+texte.resultat.maxFavorisAtteint=Le nombre maximum de favoris a été atteint : %1.
+-
+texte.resultat.maxMembresConversationAtteint=Le nombre maximum de participant à la discussion a été atteint : %1.
+-
+texte.resultat.maxProfondeurSectionAtteint=La profondeur maximum de section a été atteinte.
+-
+texte.resultat.maxSectionsAtteint=Le nombre maximum de sections du forum a été atteint : %1.
+-
+texte.resultat.messageTropCourt=Le message doit contenir au moins %1 caractère(s).
+-
+texte.resultat.messageTropLong=Le message ne doit pas contenir plus de %1 caractères.
+-
+texte.resultat.objetTropCourt=L'objet doit contenir au moins %1 caractères.
+-
+texte.resultat.objetTropLong=L'objet ne doit pas contenir plus de %1 caractères.
+-
+texte.resultat.pasDeDestinataireValide=Le ou les joueurs sont invalides, vous ignorent ou sont dans votre liste noire.
+-
+texte.resultat.rechercheDesactivee=La recherche est temporairement désactivée.
+-
+texte.resultat.rechercheTropCourte=La recherche doit contenir un minimum de %1 caractères.
+-
+texte.resultat.rechercheTropLongue=La recherche ne peut contenir plus de %1 caractères.
+-
+texte.resultat.serveurNeRepondsPas=Le serveur ne répond pas.
+-
+texte.resultat.succes=Succès !
+-
+texte.resultat.succesDemandeDefinirMail=Votre demande d'association de mail à votre compte a bien été prise en compte. Vous allez recevoir un mail de validation.
+-
+texte.resultat.tempsJeuInsuffisant=Temps de jeu insuffisant (deux heures minimum).
+-
+texte.resultat.timeoutRequete=La requête a expiré.
+-
+texte.resultat.titreTropCourt=Le titre doit contenir au moins %1 caractères.
+-
+texte.resultat.titreTropLong=Le sujet ne doit pas contenir plus de %1 caractères.
+-
+texte.resultat.tribuSanctionnee=Vous ne pouvez pas faire cela car votre tribu est sanctionnée.
+-
+texte.resultat.utilisateurInexistant=Joueur inexistant.
+-
+tribu.chef=Chef spirituel
+-
+tribu.memb=Membre
+-
+tribu.nouv=Nouveau membre
+-
+{trad#TG_0}=Bobonne
+-
+{trad#TG_1}=Cantinière
+-
+{trad#TG_2}=Soldat
+-
+{trad#TG_3}=Trésorière
+-
+{trad#TG_4}=Recruteuse
+-
+{trad#TG_5}=Chasseresse
+-
+{trad#TG_6}=Initiée
+-
+{trad#TG_7}=Apprentie Chamane
+-
+{trad#TG_8}=Chamane de la tribu
+-
+{trad#TG_9}=Chef Spirituel
+-
+{trad#tribu.chef}=Chef spirituel
+-
+{trad#tribu.memb}=Membre
+-
+{trad#tribu.nouv}=Nouveau membre
+-
+titre.1.nom=Admin
+-
+titre.2.nom=Mapcrew
+-
+titre.3.nom=Modsent
+-
+titre.4.nom=Arbitre
+-
+titre.5.nom=Sentinelle
+-
+titre.6.nom=Modérateur
+-
+type_service.1.nom=Aucun
+-
+type_service.2.nom=Tribulle
+-
+type_service.3.nom=Standalone
+-
+type_service.4.nom=Transformice
+-
+type_service.5.nom=Celousco
+-
+type_service.6.nom=Fortoresse
+-
+type_service.7.nom=Bouboum
+-
+type_service.8.nom=Aaaah
+-
+type_service.9.nom=Forum
+-
+type_service.10.nom=Outil
+-
+type_service.11.nom=Ancien forum
+-
+type_service.12.nom=Extinction
+-
+type_service.13.nom=General
+-
+type_service.14.nom=Orwell
+-
+type_service.15.nom=Nekodancer
+-
+type_service.16.nom=Run for Cheese
+-
+type_service.17.nom=Dead Maze
+-
+type_service.18.nom=Modules
+-
+type_service.19.nom=Jeux
+-
+type_service.20.nom=Surble
+-
+type_service.21.nom=Antarès
+-
+type_service.22.nom=Transformice Adventures
+-
+chat.amis.signaleAjoutAmi=%1 a été ajouté à votre liste d'amis.
+-
+chat.amis.signaleAjoutListeNoire=%1 a été ajouté à la liste des joueurs ignorés.
+-
+chat.amis.signaleAuteurDivorce=Vous avez divorcé de %1.
+-
+chat.amis.signaleConnexionAmi=%1 vient de se connecter.
+-
+chat.amis.signaleConnexionAmis=<BL>%1 amis viennent de se connecter.
+-
+chat.amis.signaleDeconnexionAmi=%1 vient de se déconnecter.
+-
+chat.amis.signaleDeconnexionAmis=<BL>%1 amis se sont déconnectés.
+-
+chat.amis.signaleDivorce=%1 a mis fin à votre mariage.
+-
+chat.amis.signaleMarieAvec=Vous êtes désormais marié(e) avec %1 !
+-
+chat.amis.signaleRetireAmi=%1 a été retiré de vos amis.
+-
+chat.amis.signaleRetraitListeNoire=%1 a été retiré de la liste des joueurs ignorés.
+-
+chat.message.antiFlood=Vous avez envoyé trop de messages. Attendez quelques secondes avant d'en envoyer un nouveau.
+-
+chat.message.canalDejaPresent=Vous êtes déjà présent dans ce canal de discussion.
+-
+chat.message.canalInterdit=Canal interdit
+-
+chat.message.canalInvalide=Canal invalide
+-
+chat.message.canalQuitte=Vous avez quitté le canal.
+-
+chat.message.canalRejoins=Canal rejoint
+-
+chat.message.chatPlein=Ce chat est plein. Il faudra essayer à nouveau dans un moment.
+-
+chat.message.compteTropRecentPourChat=Vous ne pouvez pas parler dans ce chat pour le moment car vous avez joué moins de %1 heures.
+-
+chat.message.compteTropRecentPourChuchotement=Votre compte ayant moins de %1 heures de jeu, vous n'avez pas encore le droit de chuchoter aux joueurs qui ne vous ont pas dans leur liste d'amis.
+-
+chat.message.erreurListeNoire=Ce joueur est dans votre liste noire.
+-
+chat.message.erreurMute=Vous n'avez pas le droit de parler.
+-
+chat.message.joueurInexistant=Joueur non trouvé
+-
+chat.message.joueurNonConnecte=Joueur non trouvé
+-
+chat.message.mute=Vous n'avez pas le droit de parler pour le moment.
+-
+chat.message.nomInvalide=Le nom du chat contient des caractères non autorisés.
+-
+chat.message.rejoindreCanal=Vous venez de rejoindre le canal [%1], tapez la commande /qui pour afficher les joueurs présents.
+-
+chat.message.rejoindreCanalTribu=Bienvenue dans votre Tribu ! Utilisez la commande /t pour parler dans ce canal. Vous pouvez aussi taper /t* ou /tc pour ouvrir le canal tribu dans un onglet séparé.
+-
+chat.tribu.signaleChangementCodeMaisonTFM=%1 a changé le code de maison Transformice en : @%2.
+-
+chat.tribu.signaleChangementMessageJour=%1 a changé le message d'accueil :
+-
+chat.tribu.signaleChangementRang=%1 a reçu le rang %2.
+-
+chat.tribu.signaleConnexionMembre=%1 vient de se connecter.
+-
+chat.tribu.signaleConnexionMembres=%1 membres viennent de se connecter.
+-
+chat.tribu.signaleDeconnexionMembre=%1 vient de se déconnecter.
+-
+chat.tribu.signaleDeconnexionMembres=%1 membres se sont déconnectés.
+-
+chat.tribu.signaleDepartMembre=%1 a quitté la tribu.
+-
+chat.tribu.signaleDissolutionTribu=La tribu a été dissoute.
+-
+chat.tribu.signaleExclusion=%1 a exclu %2 de la tribu.
+-
+chat.tribu.signaleNouveauMembre=%1 a rejoint la tribu.
+-
+historique.tribu.changementCodeMaisonTFM=%1 a changé le code de la maison de tribu : %2
+-
+historique.tribu.creation=%1 a créé la tribu %2 !
+-
+historique.tribu.dissolutionTribu=%1 a dissout la tribu.
+-
+historique.tribu.membreChangeDeRang=%1 a changé le rang de %2 vers %3.
+-
+historique.tribu.membreExclu=%1 a exclu %2 de la tribu.
+-
+historique.tribu.membreInvite=%1 a rejoint la tribu grâce à %2.
+-
+historique.tribu.membreParti=%1 a quitté la tribu.
+-
+historique.tribu.messageDuJourChange=%1 a changé le message d'accueil : %2
+-
+historique.tribu.messageDuJourChange2=%1 a changé le message d'accueil.
+-
+historique.tribu.nouveauMembre=%1 a rejoint la tribu.
+-
+interface.amis.amiDeconnecte=<G>%1 (déconnecté)
+-
+interface.amis.bouton.ajouterAmi=Ajouter ami
+-
+interface.amis.bouton.ajouterIgnore=Ignorer un joueur
+-
+interface.amis.bouton.amis=Amis
+-
+interface.amis.bouton.demanderEnMariage=Mariage
+-
+interface.amis.bouton.listeNoire=Ignorés
+-
+interface.amis.messageDemandeMariage=Qui souhaitez-vous demander en mariage ?
+-
+interface.amis.texte.aucunAmi=Aucun ami pour le moment :'(
+-
+interface.amis.texte.aucunIgnore=Aucun joueur ignoré
+-
+interface.amis.titre=Liste d'amis
+-
+interface.tribu.bouton.accueil=Accueil
+-
+interface.tribu.bouton.ajouterRang=Nouveau rang
+-
+interface.tribu.bouton.changerCodeMaisonTFM=Changer le code
+-
+interface.tribu.bouton.changerMessageJour=Changer le message
+-
+interface.tribu.bouton.changerRang=Changer le rang
+-
+interface.tribu.bouton.descendre=Descendre
+-
+interface.tribu.bouton.designerChef=Désigner Chef
+-
+interface.tribu.bouton.dissoudreTribu=Dissoudre la tribu
+-
+interface.tribu.bouton.entrerMaisonTFM=Entrer dans la maison de tribu
+-
+interface.tribu.bouton.exclure=Exclure
+-
+interface.tribu.bouton.historique=Historique
+-
+interface.tribu.bouton.inviter=Recruter
+-
+interface.tribu.bouton.membresConnectes=Membres déconnectés
+-
+interface.tribu.bouton.messagePrive=Chuchoter
+-
+interface.tribu.bouton.monter=Monter
+-
+interface.tribu.bouton.quitterTribu=Quitter tribu
+-
+interface.tribu.bouton.rangs=Rangs
+-
+interface.tribu.bouton.rejoindre=Rejoindre
+-
+interface.tribu.bouton.renommer=Renommer
+-
+interface.tribu.bouton.supprimer=Supprimer
+-
+interface.tribu.bouton.trierParNom=Trier par nom
+-
+interface.tribu.bouton.trierParRang=Trier par rang
+-
+interface.tribu.derniere.connexion=Dernière connexion
+-
+interface.tribu.etiquette.codeMaisonTFM=Code maison de tribu
+-
+interface.tribu.etiquette.membres=Membres
+-
+interface.tribu.etiquette.messageJour=Message d'accueil
+-
+interface.tribu.titre.membres=Membres
+-
+listeNoire.ajoutImpossible=Vous ne pouvez pas ajouter ce joueur dans votre liste noire.
+-
+menu.contextuel.annulerDemandeMariage=Annuler la demande en mariage
+-
+menu.contextuel.joueur.ajouterAmi=Ajouter ami
+-
+menu.contextuel.joueur.chuchoter=Chuchoter
+-
+menu.contextuel.joueur.chuchoterOnglet=Chuchoter (onglet)
+-
+menu.contextuel.joueur.ignorer=Ignorer
+-
+menu.contextuel.joueur.inviterTribu=Inviter
+-
+menu.contextuel.joueur.moderation=Modération
+-
+menu.contextuel.joueur.profil=Profil
+-
+menu.contextuel.joueur.retireIgnore=Retirer de votre liste noire
+-
+menu.contextuel.joueur.retirerAmi=Retirer de votre liste d'ami
+-
+menu.contextuel.joueur.signaler=Signaler
+-
+menu.contextuel.joueur.tribu=Tribu
+-
+popup.amis.ajoutImpossible=Vous ne pouvez pas ajouter ce joueur en ami.
+-
+popup.amis.demandeMariageEnvoye=Votre demande en mariage a été envoyée à %1.
+-
+popup.amis.divorcer.contenu=Êtes-vous sûr de vouloir divorcer de  %1 ?
+-
+popup.amis.divorcer.titre=Divorcer
+-
+popup.amis.erreurListeAmis=Erreur liste d'amis
+-
+popup.amis.ignorerJoueur.contenu=Êtes-vous sûr de vouloir ignorer %1 ?
+-
+popup.amis.ignorerJoueur.titre=Ignorer joueur
+-
+popup.amis.resultatAjoutAmi=Résultat ajouter ami
+-
+popup.amis.resultatDemandeDivorce.titre=Demande divorce
+-
+popup.amis.resultatDemandeEnMariage.titre=Demande en mariage
+-
+popup.amis.resultatRepondDemandeEnMariage.titre=Résultat réponse demande en mariage
+-
+popup.amis.resultatRetireAmi=Résultat retirer ami
+-
+popup.amis.signaleDemandeEnMariage.contenu=Vous avez reçu une demande en mariage de la part de %1 !
+-
+popup.amis.signaleDemandeEnMariage.titre=Demande en mariage
+-
+popup.amis.supprimerAmi.contenu=Êtes-vous sûr de vouloir retirer %1 de vos amis ?
+-
+popup.amis.supprimerAmi.titre=Supprimer ami
+-
+popup.ignores.resultatAjoutListeNoire.titre=Résultat ajout aux ignorés
+-
+popup.ignores.resultatRetireListeNoire.titre=Résultat retrait des ignorés
+-
+popup.mariage.demandeEnCours=Une demande en mariage est déjà en cours.
+-
+popup.mariage.demandeImpossible=Vous ne pouvez pas demander ce joueur en mariage.
+-
+popup.tribu.affecterRang.titre=Affecter rang
+-
+popup.tribu.ajouterRang.titre=Nouveau rang
+-
+popup.tribu.changerCodeMaison.contenu=Nouveau code
+-
+popup.tribu.changerCodeMaison.titre=Code maison de tribu
+-
+popup.tribu.changerMessageJour.titre=Changer le message
+-
+popup.tribu.choisirNouveauRang=Veuillez choisir le nouveau rang de %1.
+-
+popup.tribu.creation.information=Attention : la création de tribu coûte %1 %2 !
+-
+popup.tribu.creation.titre=Création de tribu
+-
+popup.tribu.designerChefSpirituel.etiquette=Désigner %1 comme Chef Spirituel ?
+-
+popup.tribu.designerChefSpirituel.titre=Désigner le Chef Spirituel
+-
+popup.tribu.dissolution.titre=Dissolution de tribu
+-
+popup.tribu.dissoudre.etiquette=Êtes-vous sûr de vouloir dissoudre la tribu ?
+-
+popup.tribu.dissoudre.titre=Dissoudre la tribu
+-
+popup.tribu.erreurInformationsTribu.titre=Erreur informations tribu
+-
+popup.tribu.erreurIntiverMembre.titre=Erreur invitation joueur
+-
+popup.tribu.erreurListeHistorique.titre=Erreur historique
+-
+popup.tribu.erreurListeNoire.titre=Erreur liste d'ignorés
+-
+popup.tribu.erreurMembresTribu.titre=Erreur membres tribu
+-
+popup.tribu.erreurRepondInvitationTribu.titre=Erreur réponse invitation
+-
+popup.tribu.exclureMembre.etiquette=Exclure %1 ?
+-
+popup.tribu.exclureMembre.titre=Exclure le membre
+-
+popup.tribu.exclusion.contenu=Vous avez été exclu de la tribu.
+-
+popup.tribu.inviter.titre=Inviter joueur
+-
+popup.tribu.messageTropLong=Le message est trop long.
+-
+popup.tribu.monnaieInsuffisante=Vous n'avez pas assez de %1.
+-
+popup.tribu.pleine=La tribu est pleine.
+-
+popup.tribu.plusieursChefs=Une tribu avec plusieurs chefs ne peut être dissoute.
+-
+popup.tribu.quitter.etiquette=Êtes-vous sûr de vouloir quitter la tribu ?
+-
+popup.tribu.quitter.message.chef=Vous devez d'abord désigner un autre chef avant de pouvoir quitter la tribu.
+-
+popup.tribu.quitter.titre=Quitter tribu
+-
+popup.tribu.renommerRang.titre=Renommer le rang %1
+-
+popup.tribu.resultatAffecterRang.titre=Résultat affectation rang
+-
+popup.tribu.resultatAjouterDroitRang.titre=Résultat ajout d'un droit
+-
+popup.tribu.resultatAjouterRang.titre=Résultat ajout d'un rang
+-
+popup.tribu.resultatChangerCodeMaisonTFM.titre=Résultat changement du code de maison
+-
+popup.tribu.resultatChangerMessageJour.titre=Résultat changement du message
+-
+popup.tribu.resultatCreerTribu.titre=Résultat création tribu
+-
+popup.tribu.resultatDesignerChefSpirituel.titre=Résultat désignation du Chef Spirituel
+-
+popup.tribu.resultatDissoudreTribu.titre=Résultat dissolution tribu
+-
+popup.tribu.resultatExclureMembre.titre=Résultat exclusion
+-
+popup.tribu.resultatInverserOrdreRangs.titre=Résultat inversion des rangs
+-
+popup.tribu.resultatInviterMembre.titre=Résultat invitation de %1
+-
+popup.tribu.resultatRenommerRang.titre=Résultat renommage d'un rang
+-
+popup.tribu.resultatSupprimerDroitRang.titre=Résultat retrait d'un droit
+-
+popup.tribu.resultatSupprimerRang.titre=Résultat retrait d'un rang
+-
+popup.tribu.signaleInvitationTribu.contenu=%1 vous invite à rejoindre la tribu "%2".
+-
+popup.tribu.signaleInvitationTribu.titre=Invitation tribu
+-
+popup.tribu.supprimerRang.etiquette=Supprimer le rang %1 ? Les membres qui ont ce rang seront rétrogradés.
+-
+popup.tribu.supprimerRang.titre=Supprimer rang
+-
+texte.demandeEnMariage.0=%1 a accepté votre demande en mariage !
+-
+texte.demandeEnMariage.1=%1 a refusé votre demande en mariage.
+-
+texte.demandeEnMariage.2=%1 a refusé votre demande en mariage.
+-
+texte.invitation.tribu.0=%1 a accepté de rejoindre la tribu.
+-
+texte.invitation.tribu.1=%1 a refusé de rejoindre la tribu.
+-
+texte.invitation.tribu.2=%1 a refusé de rejoindre la tribu.
+-
+date_ans=an(|s)
+-
+date_mois=mois
+-
+date_jours=jour(|s)
+-
+date_heures=heure(|s)
+-
+date_minutes=minute(|s)
+-
+date_secondes=seconde(|s)
+-
+ValiderTexte=Valider le texte
+-
+T_482=Falotier
+-
+T_483=Barde
+-
+T_484=Neptune
+-
+Garder=Garder
+-
+T_485=Autodidacte
+-
+T_486=Procrastinat(eur|rice)
+-
+T_487=Mention bien
+-
+AfficherManquantUniquement=Afficher uniquement les textes manquants ou périmé
+-
+Historique=Historique
+-
+Limite_Fromage=Vous ne pouvez pas récupérer plus de %1 consommables fromages par jour.
+-
+ClefAcces=Clef d'accès
+-
+E_SolHerbe2=Herbe jaune
+-
+E_SolHerbe3=Herbe rose
+-
+E_SolAcide=Acide
+-
+Stat_42=[Défilante] Parties jouées : %1
+-
+Stat_43=[Défilante] Parties terminées : %1
+-
+Stat_44=[Défilante] Points ramassés : %1
+-
+T_488=Ver de terre
+-
+T_489=Citrouille-lanterne
+-
+Divers=Divers
+-
+Selectionner=Sélectionner
+-
+Objets=Objets
+-
+GainMacaron=Vous avez gagné un nouveau cartouche !
+-
+T_490=Perdu(|e) dans le temps
+-
+GetSteam=Attention !
+
+Vous jouez à %1 depuis votre navigateur, mais bientôt, ce ne sera plus possible. Téléchargez et installez le jeu sur Steam afin de pouvoir continuer à jouer !
+-
+MDP_Definition=Créer un mot de passe
+-
+GetSteam2=Vous devez créer un mot de passe pour continuer à jouer à %1. Vous pourrez ensuite utiliser votre pseudo %2 et votre mot de passe pour vous connecter.
+-
+GetSteam3=Vous pouvez maintenant relancer le jeu et vous connecter avec votre pseudo %1 et votre nouveau mot de passe.
+-
+T_492=Houx
+-
+T_491=Marron glacé
+-
+GetSteam4=Requis pour ouvrir vos cadeaux.
+-
+Exécuter=Exécuter
+-
+Inventaire_AttenteEchange=%1 souhaite faire un échange avec vous.
+-
+T_493=Muse du Carnaval
+-
+Option_17=Afficher mon pseudo sur Discord
+-
+Option_18=Afficher mon salon sur Discord
+-
+T_494=Cœur brioché
+-
+ReglesDuJeu=Please read the rules carefully. Not respecting them will result in sanctions applied by the moderation team. The more you break the rules, the longer and harsher the sanctions will be and you can end up losing your account. You can recognise a staff member by looking at their name and profile: <R>Admin#0001<N>, <J>Moderator#0010<N>, <VP>Sentinel#0015<N>, <BV>MapCrew#0020<N>.
+ 
+If you see a player breaking the rules, you can report them by writing <V>/report <BL>Name#tag<N>. Alternatively, you can click on the player's name and <V>Report<N>. A small window with report options will pop up - choose an option and then <V>Validate<N>. If you select <BL>Other<N>, please provide details.
+ 
+All reports are recorded and moderators check them and apply sanctions as appropriate. If a player that you reported is sanctioned, you may receive karma points. Karma points show us whose reports are accurate, so the more you have, the better it is!
+ 
+See below a list of things that are against the rules and will be sanctioned, but bear in mind that moderators may take actions as they see fit in situations that may not be covered here. Keep in mind that evading your sanction will result in more severe sanctions.
+ 
+<J><b>A. Chat and Cafe:</b><N>
+ 
+1. Spam, flood, caps lock abuse, and symbols that tend to glitch in the chat and can be used to crash and / or break the game client
+2. Speaking another language than the language of the community
+3. Advertising
+4. Sharing dangerous links
+5. Misinformation
+6. Sharing other people's personal information without their permission
+7. Discussions and links that are not within PG-13
+8. Insults, bad language, vulgarity
+9. Harassment, threats, encouraging self-harm or suicide
+10. Promotion of illegal acts
+11. Racism; homophobia; xenophobia; sexism; insults or denigration of a religion, ethnicity, or minority 
+12. Provoking players to break the rules
+ 
+<J><b>B. Cheating:</b><N>
+ 
+1. Glitch abuse
+2. Using any external program to gain advantages
+3. VPN farming
+4. Asking for cheat programs, APK or pirated servers
+5. Sharing cheat programs, APK or pirated servers
+6. Encouraging cheating
+ 
+<J><b>C. Accounts:</b><N>
+ 
+1. Phishing or account theft
+2. Pretending to be a staff member
+3. Inappropriate names
+4. Buying or selling accounts, selling fraises or Japan Expo codes
+5. Abusing the exchange or gifting systems for external trades
+6. Public (compromised) accounts
+ 
+<J><b>D. Maps:</b><N>
+ 
+1. Maps made to intentionally cause game or gameplay issues
+2. Inappropriate maps
+3. Copies of other player's maps
+ 
+<J><b>E. Miscellaneous:</b><N>
+ 
+1. Inappropriate avatar
+2. Inappropriate tribe name
+3. Inappropriate room names
+4. Anvil god totem, offensive totem or totem that causes technical or connectivity issues
+5. Drawing consumables used inappropriately
+6. Roomkick abuse
+7. Using bots that are not approved by staff
+8. Leaking or sharing private information relevant to the game
+ 
+Trolling and favouritism are part of the game and, as a general rule, they will not be sanctioned, but if these are used abusively, moderators can intervene and apply sanctions. Whispers are only moderated in severe cases, so if you don't want to receive messages from a player, use the <V>/ignore <BL>Name#tag<N> command. Private rooms will only be moderated in severe cases or if a player is reported.
+ 
+<R>If you want to read more about the rules, you can do so here:<N> <a href="https://atelier801.com/topic?f=5&t=930371" target="_blank">https://atelier801.com/topic?f=5&t=930371</a>
+<R>If you want to know why you have been sanctioned, you can find more information here:<N> <a href="https://atelier801.com/topic?f=5&t=800337" target="_blank">https://atelier801.com/topic?f=5&t=800337</a>
+<R>Alternatively, you can contact a staff member on Transformice Discord server:<N> <a href="https://discord.gg/transformice" target="_blank">https://discord.gg/transformice</a>
+-
+ReglesDuJeuTitre=Règles du jeu
+-
+CréerPartie=Créer une partie
+-
+RotationCartes=Rotation des cartes
+-
+SalonInternational=Salon international
+-
+SalonPrivé=Salon privé
+-
+SalonSansComp=Sans compétences de chamane
+-
+SalonSansConso=Sans consommable physique
+-
+SalonSansAventure=Sans carte aventure
+-
+SalonAvecCollision=Avec collision entre souris
+-
+SalonAvecModeAie=Avec dégâts de chute
+-
+SalonDuréePartie=Durée des parties %1
+-
+SalonPoidsSouris=Poids des souris %1
+-
+T_495=Petite Gouttelette
+-
+D_title=What's this?
+-
+D_available=Available translations
+-
+D_cmd_community=List of members per community (if available)
+-
+D_cmd_team=Information about the team
+-
+D_cmd_list=List of all members
+-
+D_cmd_detail=Information on how to use this command
+-
+D_cmd_previous=Details of previous administrators of Transformice
+-
+D_no_player=No players found.
+-
+D_help_delphilante=Hello, 
+
+My name is <:P4:753332837507268793> **[Delphilante](https://atelier801.com/profile?pr=Santa%230010)** and I'm a lovely Discord bot. My duty is to provide information on both Discord and <:P9:753345370406387812> **[Transformice](https://www.transformice.com/)** features. Got any suggestions or feedback? Please contact my creator, Santa#0010, through forum PM or Discord ping.
+
+If translations are available, use the following parameter:
+• Two-lettered community codes; or
+• Community flags.
+-
+D_verify=Système de vérification
+-
+D_verify_how=Comment vérifier votre compte
+-
+D_desc_verify=Nous vous recommandons de vous connecter sur la page internet (https://atelier801.com/). Votre compte Atelier801 est également votre compte Transformice, Transformice Adventures, Bouboum, Nekodancer, Fortoresse ou bien, Deadmaze. 
+
+Si vous rencontrez des problèmes avec le processus de validation, merci de contacter un membre du staff FR.
+
+• Ouvrez [l'outil de vérification] (https://staff.atelier801.com/discord) avec votre navigateur.
+• Cliquez sur le drapeau de votre communauté. Si votre drapeau n'est pas disponible, cliquez sur le drapeau EN :flag_gb:.
+• Connectez-vous avec votre compte Discord.
+• Entrez votre pseudo et tag sur Transformice.
+• Ouvrez le message privé que vous avez reçu sur votre messagerie Atelier801.(https://atelier801.com/conversations) et cliquez sur l'URL.
+• Votre compte est maintenant vérifié !
+-
+D_desc_admin=Administrators are official full-time employees of <:a80:820765464082907136> **[Atelier 801](https://atelier801.com/index)**. Admins are not to be confused with other staff such as Moderators or Sentinels, who are the ones to be contacted for most in-game or forum issues respectively.
+
+**How to find an Administrator?**
+• All Administrators on Discord have the `Admin` role.
+• Members of the administration team also have the `#0001` tag in-game and red name.
+-
+D_desc_mod=<:P9:753345370406387812> **[Transformice](https://www.transformice.com/)** Moderators (also known as mods) are volunteers who ensure that the :bookmark_tabs: **[Game Rules](https://atelier801.com/topic?f=5&t=930371)** are respected and punish the players who break them.
+
+They have certain **privileges** compared to regular users including the ability to ban or mute players, the ability to change the map or give out warnings.
+
+Each nationality’s server has its **own** set of moderators who enforce the rules on those servers.
+
+**How to find a Moderator?**
+• All Moderators on Discord have the `Modo ﹟₀₀₁₀` role.
+• Moderators also have the `#0010` tag in-game and yellow name.
+-
+D_desc_sent=<:P9:753345370406387812> **[Transformice](https://www.transformice.com/)** Sentinels, or sents for short, are volunteers who ensure the Forum Rules are respected. They have special privileges, such as removing forum posts, closing and moving threads.
+
+Is a Sentinel also a Moderator? Then the color and tag of the Moderator will override the colour and tag of Sentinel, meaning their name would be yellow and the tag will be `#0010`.
+
+**How to find a Sentinel?**
+• All Sentinels on Discord have the `Senti ﹟₀₀₁₅` role.
+• Sentinels also have the `#0015` tag in-game. Their name is only green on the forum.
+-
+D_desc_mc=The <:P8:753345356116525116> **[Map Crew](https://atelier801.com/topic?f=6&t=365714)** is a dedicated team of players whose purpose is to check the overall quality of maps, and, most importantly, to give feedback to the map-making community. Or as Map Crew would say: \"The Map Crew is... a map crew\".
+
+Members of the Map Crew periodically review maps posted in the **[Map Submission](https://atelier801.com/section?f=6&s=102)** subforum.
+
+**How to find a Map Crew?**
+• All Map Crews on Discord have the `Map Crew﹟₀₀₂₀` role.
+• Members of the Map Crew also have the `#0020` tag in-game and blue name.
+-
+D_desc_mt=The **[Module Team](https://atelier801.com/topic?f=6&t=781139&p=1#tab_2_message_1)** is a group of developers who maintain the in-game Modules (ranging from minigames such as #parkour and #batata, to Lua events that will eventually appear in every room). These modules are developed by using the **[Module API](https://atelier801.com/topic?f=5&t=451587)** and the programming language Lua.
+
+They are also providing support to players who need to use addImage resources by uploading their images to the game servers.  **[Learn more](https://atelier801.com/topic?f=5&t=691642&p=42#m823)**.
+
+**How to find a Module Team member?**
+• You can find a list of public members in the **[Module FAQ](https://atelier801.com/topic?f=6&t=781139&p=1#tab_2_message_1)**.
+•  Whisper the in-game bot D_shades#0780 with the command `,moduleteam`.
+
+Applications for this team are **[open](https://atelier801.com/topic?f=5&t=691642)**!
+-
+D_desc_fc=Announced in October 2015, FunCorp is an official team of volunteers whose goal is to add more **fun** in pre-existing areas of the game.
+
+Members with a FunCorp role can change names, colors and size of players in the room. They also have the ability to run Lua. From time to time, they will host several activities, such as `Different Survivor`, `Click War`, `Troll Night` and `The Floor is ...`.
+
+**How to find a Funcorp room?**
+• In-game, public rooms will be orange in room lists.
+• People with the `@Party!` role on Discord will receive a ping whenever a FunCorp party starts.
+-
+D_desc_tag=In March 2018, <:a801:820765464082907136> **[Atelier 801](https://atelier801.com/index)** implemented a function in <:P9:753345370406387812> **[Transformice](https://www.transformice.com/)** to allow us to create account names that were previously in use, by using the tag system. Anyone who created the account prior this system being implemented and did not have a name change, will have the `#0000` tag.
+
+The following tags are protected and cannot be used by regular players:
+• `#0001` Administrators
+• `#0010` Moderators
+• `#0015` Sentinels
+• `#0020` Map Crew
+• `#0095` Previous staff
+
+If your account has a `#0000` tag and you wish to change your username, your tag will be changed. There is no method to reverse this, and given tags cannot be re-assigned. Once changed, your new tag will stay the same in future name changes.
+
+You will also see some names that have a "+". When Extinction.fr merged with Transformice, some players got a „+” before their name! Getting such a nickname is not possible anymore.
+-
+D_desc_cp=The community platform is a series of functionalities in game that allow you to communicate with other players across different <:a801:820765464082907136> **[Atelier 801](https://atelier801.com/index)** games. It offers two main features: a universal account and the ability to chat with friends across all games. This platform was released on 10 September 2013.
+
+Due to unforeseen issues, the server may **crash** and disable the tribe and friend lists. In this case, please ping a staff member for a reboot.
+-
+D_steam_download=How to download
+-
+D_desc_steam=The game <:P9:753345370406387812> **[Transformice](https://www.transformice.com/)** is available on <:steam:822370214661718047> **[Steam](https://store.steampowered.com/app/335240/Transformice/)** for both Windows and Mac users. You can also download the .exe standalone on the [main](https://www.transformice.com/Transformice.exe) website.
+-
+O_h_profile=Displays the profile of a Transformice player.
+-
+O_h_rounds=Total rounds played.
+-
+O_help_oracle=Hello, 
+
+Nice to meet you, it's <:P4:753332837507268793> **[Oracle](https://atelier801.com/profile?pr=Santa%230010)** here to assist you. I am connected to the <:P9:753345370406387812> **[Transformice](https://www.transformice.com/)**'s API. Got any suggestions or feedback? Please contact my creator, Santa#0010, through forum PM or Discord ping.
+
+Output of commands are translated using the in-game translation tool, use the following parameter:
+• Two-lettered community codes; or
+• Community flags.
+
+Also, important to know there is a daily reboot at 10 AM (Paris, France), which will make the commands temporarily unavailable.
+-
+D_desc_fs=Created in August 2016, the [Fashion Squad](https://atelier801.com/topic?f=6&t=850204) team is responsible for creating the outfits available in the shop every week.
+
+The outfits can be purchased only with fraises, which in turn are cheaper than buying each item separately. By decision of the Administrators, the minimum price in the purchases of the outfits are 100 fraises.
+-
+D_desc_disc=Discorderators are ex-staff members who now volunteer to help out moderating Transformice Discord server. They have no powers in-game or on the forums. For any issues regarding Discord, you can ping a member with the Discorderator role. For issues with the game or forum, please contact a Moderator or a Sentinel respectively.
+-
+CafeRules=<D>Beware, the messages reported here might contain problematic content, such as violence, gore or pornography. Viewer discretion is advised. By accessing this section, you agree to help enforcing the rules of the Café :</D>
+
+<O>CAFÉ RULES</O>
+
+  - Any form of violence against another person is strictly prohibited. This includes, but is not limited to: insults, harrassement, racism, xenophobia, transphobia, and any form of attack towards another person or a group of people.
+
+  - Any inappropriate content, including but not limited to: sexual talk, pornography or gore is stritcly prohibited and will lead to severe sanctions.
+
+  - Any religious or political content is forbidden.
+-
+D_desc_contact=The contact form is the only way to officially reach the administrators of Atelier 801. Moderators or Sentinels do not read or deal with contact forms, only administrators do.
+
+To contact Atelier801, you can submit a contact form [here](https://atelier801.com/contact). If you do not get a reply within two weeks, please contact a staff member privately for an update.
+
+All tickets must be written in English. Try to be as thorough as possible.
+-
+T_496=Piglet
+-
+T_497=Checkpoint!
+-
+T_498=Press M
+-
+T_499=Foul Play
+-
+T_500=(King|Queen) of Thrones
+-
+T_501=UNO!
+-
+T_502=Camper
+-
+T_503=Headshot
+-
+T_504=Deathmatch
+-
+D_desc_contact_payment=This category can be selected if something went wrong with your payment and you have lost money without receiving fraises.
+
+If you're sure you correctly sent the phone message and did not receive your code, you can directly contact [Allopass](https://www.mobiyo.com/#new_contact).
+
+This category has two split groups; Allopass/Mobile transactions and PayPal transactions. Make sure you pick the correct transaction method when submitting this contact form.
+-
+D_desc_contact_password=Remember to input both your username and tag when attempting to connect. If you have a valid e-mail address linked to your account, you can change your password yourself on the [Atelier 801](https://atelier801.com/index) website.
+
+If you've lost your password and cannot change it yourself, you can select this category. To get your password changed, you must prove that you're the legitimate, original owner of the account. If there is an e-mail address linked to your account, but you cannot use it, use the E-mail change category instead.
+
+**Reminder:** Staff members cannot share any private information with you, so you will have to rely on your own memory when answering the questions. Based on the situation, you may also be asked for additional information.
+-
+D_desc_contact_feedback=If you'd like to give constructive feedback about any of Atelier 801's products, you can select this category. For staff related feedback, please contact a staff member directly or check `/contact staff` for available forum threads.
+
+Atelier 801 appreciates any feedback you may have. It's encouraged to word your feedback in a constructive manner. Atelier 801 will try to respond accordingly.
+-
+D_desc_contact_mail=If you have access to the e-mail currently linked to your account, you can change your e-mail yourself in your [account settings](https://atelier801.com/account).
+
+If you have forgotten the e-mail currently linked to, you no longer have access to the e-mail linked to, and/or someone else stole your password and linked their e-mail to your account, you can select this category.
+
+To get your e-mail changed through the contact form, you must prove that you're the legitimate, original owner of the account. If everything goes well, your e-mail will be changed and you can use that e-mail address to change your password.
+
+**Reminder:** Staff members cannot share any private information with you, so you will have to rely on your own memory when answering the questions. Based on the situation, you may also be asked for additional information.
+-
+D_desc_contact_staff=For staff related feedback or ban appeals, you can visit the Staff Contact thread of your community. If your community does not have such a thread, then contact a staff member of your community. Players from communities without staff can use the international (EN) version.
+-
+D_desc_contact_compromised=If someone is asking you for your password, contact a staff member immediately. If you think your account has already been compromised, please use the [contact form](https://atelier801.com/contact) and select either Lost Password or E-mail change.
+
+To retrieve your account through the contact form, you must prove that you're the legitimate, original owner of the account. 
+
+**Reminder:** Staff members cannot share any private information with you, so you will have to rely on your own memory when answering the questions. Based on the situation, you may also be asked for additional information.
+-
+D_desc_contact_other=You've picked the correct category if the matter you want to contact Atelier 801 about does not fit any of the other categories. Please describe in as much detail as possible how Atelier 801 can help you.
+-
+D_desc_contact_business=If you have any business-related offers or ideas for Atelier 801, this is the correct category. The contact form will be forwarded directly to the Atelier 801 co-founders.
+-
+T_505=Botaniste
+-
+succes.tooltip.4=Gagner 3 graines multicolores en une seule map
+-
+QuoiDeNeuf=Quoi de neuf ?
+-
+MasquerLangueVide=Masquer les entrées vides
+-
+T_506=Sirène
+-
+T_507=Amiral
+-
+Version_661=Version 1.661
+
+• Les notes de version s'afficherons sur le café à partir de maintenant.
+• Ajout de la touche de raccourcie (g) pour lancer la commande /mort en bootcamp.
+• Début des soldes d'automne.
+-
+T_508=Ne m'oublie pas
+-
+T_509=Nosferatu
+-
+T_510=Squelette
+-
+T_511=+1
+-
+T_512=Je vole !
+-
+T_513=Juste à temps
+-
+T_514=COINS!
+-
+T_515=Chute Libre
+-
+T_516=Attrapez-les tous
+-
+T_517=(Roi|Reine) du Defilante
+-
+T_518=Aérodynamique
+-
+T_519=Je vais VROUMMM
+-
+T_520=Super Souris Bros
+-
+T_521=NYOOM
+-
+T_522=GOTTA GO FAST
+-
+T_523=Mouse Goes Brr
+-
+T_524=Formule 801
+-
+T_525=Nitro
+-
+T_526=300.000 km/s
+-
+T_527=Pouet pouet !
+-
+T_528=Bip, bip !
+-
+T_529=(Dieu|Déesse) de la Vitesse
+-
+T_530=Flash MiceQueen
+-
+café.afficherTousMessage=Afficher tous les messages de %1
+-
+T_531=Joyeux Noël
+-
+T_532=Perce-Neige
+-
+T_533=Igloo
+-
+T_534=<font color='#FEB1FC '>Typo Queen</font>
+-
+CatInvTFM_10=Monnaies
+-
+CatInvTFM_20=Aventure
+-
+CatInvTFM_30=Lançables
+-
+CatInvTFM_40=Arts
+-
+CatInvTFM_50=Costumes et familiers
+-
+CatInvTFM_100=Divers
+-
+T_535=Magnat
+-
+T_536=Brise-Cœur
+-
+T_537=Veux-tu m'époisser ?
+-
+Badge_219=The Unknown
+-
+Badge_221=Day of the Dead
+-
+Badge_257=Chaostmas
+-
+Badge_293=Time Travel
+-
+Badge_338=Christmas Chimney
+-
+Badge_345=To cupid or not to cupid?
+-
+C_SourisSauvéesSansComp=Souris sauvées sans compétence
+-
+ModeSansComp=Désactiver les compétences
+-
+T_538=Artisan(|e)
+-
+T_539=Voyageur
+-
+Badge_357=Archipel du Crâne de Lapin
+-
+CatPicto_100=Transformice
+-
+CatPicto_300=Maison
+-
+CatPicto_400=Automne
+-
+CatPicto_500=Hiver
+-
+CatPicto_900=St Valentin
+-
+CatPicto_150=Mer
+-
+CatPicto_600=Printemps
+-
+CatPicto_1000=Divers
+-
+NbSourisMax=Nombre joueurs maximum %1
+-
+TitreClassement=Panthéon du Fromage, Saison %1
+-
+Prems=Prems
+-
+TempsRestantClassement=Fin de la saison dans %1 mois %2 jours.
+-
+TempsRestantClassementJour=Fin de la saison dans %1 jours.
+-
+MenuClassement=Panthéon du Fromage
+-
+T_540=Sourisaurus
+-
+T_541=Volcanique
+-
+AccepterRegles=J'accepte les règles
+-
+BtnRèglesConduite=Règles de conduite
+-
+BtnCGU=Conditions d'utilisation
+-
+BtnPolitiqueConfidentialité=Politique de confidentialité
+-
+AcceptationRequise=Vous devez accepter les règles
+-
+T_542=Mousequetaire
+-
+T_543=Forgeron(|ne)
+-
+T_544=Voyant(|e)
+-
+Badge_370=Nobles Quest
+-
+T_545=Tournesol
+-
+T_546=Vigneron(|ne)
+-
+T_547=Triton
+-
+T_548=L'infini
+-
+T_549=Là-haut
+-
+T_550=Squeak!
+-
+T_551=Âme perdue
+-
+T_552=Scream Cheese
+-
+T_553=Do-Ré-Mi
+-
+T_554=Aurore boréale
+-
+T_555=Souris des neiges
+-
+T_556=Chocolat chaud
+-
+ALaUne=À la une
+-
+AfficherUniquement=Afficher uniquement
+-
+NonPossede=Non possédé
+-
+T_557=Bonne Année !
+-
+Badge_386=Bounce 2022
+-
+Badge_390=Nightmares Hunt 2022
+-
+Badge_397=Panda Claus 2022
+-
+Badge_398=Panda Claus 2022
+-
+Badge_404=Hoppy Chinese New Year 2023
+-
+T_558=Divorcé(|e)
+-
+Trier=Trier
+-
+Trier_MoinsCher=Moins cher
+-
+Trier_PlusCher=Plus cher
+-
+T_559=Bumblebrie
+-
+Tatouage=Tatouage
+-
+Emoji=Émojis
+-
+Mon_Compte=Mon compte
+-
+Option_19=Inverser la touche des confettis et des emojis
+-
+T_560=Parti(|e) pêcher
+-
+T_561=Capitaine Hameçonné(|e)
+-
+DelaiConsoPremierJoueur=Vous devez attendre qu'un joueur finisse cette carte avant d'utiliser cet objet.
+-
+DelaiConso=Vous devez attendre %1 secondes avant d'utiliser cet objet.
+-
+ConsoInterdit=Vous ne pouvez pas utiliser ce consommable sur cette carte.
+-
+E_SolMiel=Miel
+-
+T_562=(Rat malin|Souris maligne)
+-
+T_563=Guerri(er|ère) du stylo rouge
+-
+T_564=Gribouilleu(r|se)
+-
+T_565=Momysterieu(x|se)
+-
+café.règles=<D>Beware, the messages reported here might contain problematic content, such as violence, gore or pornography. Viewer discretion is advised. By accessing this section, you agree to help enforcing the rules of the Café :
+
+<O>CAFÉ RULES</O>
+  - Any form of violence against another person is strictly prohibited. This includes, but is not limited to: insults, harrassement, racism, xenophobia, transphobia, and any form of attack towards another person or a group of people.
+  - Any inappropriate content, including but not limited to: sexual talk, pornography or gore is stritcly prohibited and will lead to severe sanctions.
+  - Any religious or political content is forbidden.
+-
+T_566=Étoile du matin
+-
+Badge_69=Astrologique
+-
+Badge_71=Épiphanie
+-
+Badge_73=Montgolfière
+-
+Badge_129=Calin
+-
+Badge_130=Marmotte
+-
+Badge_131=Dragon
+-
+Badge_132=Saint Valentin
+-
+Badge_133=Carnaval
+-
+Badge_134=Pluie
+-
+Badge_139=Armageddon
+-
+Badge_142=Fête de la Saint-Patrick
+-
+Badge_144=Cuisine
+-
+Badge_158=Pêche
+-
+Badge_161=Potager
+-
+Badge_163=Potager
+-
+Badge_169=Rentrée des classes
+-
+Badge_170=Halloween
+-
+Badge_174=Noël
+-
+Badge_181=Élisah
+-
+Badge_184=Pêche
+-
+Badge_188=Sorcier
+-
+Badge_190=Halloween
+-
+Badge_193=Noël
+-
+Badge_198=Armageddon
+-
+Badge_182=Saint Valentin
+-
+Badge_202=Fête de la Saint-Patrick
+-
+Badge_209=Pêche
+-
+Badge_218=Halloween
+-
+Badge_219=Halloween
+-
+Badge_221=Fête des morts
+-
+Badge_225=Noël
+-
+Badge_230=Saint Valentin
+-
+Badge_240=Potager
+-
+Badge_249=Halloween
+-
+Badge_255=Noël
+-
+Badge_257=Chaostmas
+-
+Badge_261=Saint Valentin
+-
+Badge_264=Fête de la Saint-Patrick
+-
+Badge_267=Pâques
+-
+Badge_272=Calin
+-
+Badge_276=Pêche
+-
+Badge_281=Rentrée des classes
+-
+Badge_290=Halloween
+-
+Badge_293=Voyage Temporel
+-
+Badge_297=Noël
+-
+Badge_303=Saint Valentin
+-
+Badge_310=Pluie
+-
+Badge_317=Serre de Fleur
+-
+Badge_324=Pêche
+-
+Badge_334=Halloween
+-
+Badge_338=Noël
+-
+Badge_341=Noël
+-
+Badge_345=To Cupid or Not Cupid?
+-
+Badge_356=Fête de la Saint-Patrick
+-
+Badge_357=Rabbit's Skull Archipelago
+-
+Badge_364=Voyage Temporel
+-
+Badge_366=Voyage Temporel
+-
+Badge_370=Nobles Quest
+-
+Badge_373=Potager
+-
+Badge_374=Potager
+-
+Badge_386=Bounce
+-
+Badge_390=Nightmares Hunt
+-
+Badge_391=Halloween
+-
+Badge_397=Panda Claus
+-
+Badge_398=Panda Claus
+-
+Badge_399=Noël
+-
+Badge_404=Hoppy Chinese New Year
+-
+Badge_406=Saint Valentin
+-
+Badge_410=Rabbit's Tail Archipelago
+-
+Badge_418=Fleur's Greenhouse
+-
+Badge_423=Pêche
+-
+Badge_432=Rentrée des classes
+-
+Badge_435=Halloween
+-
+Badge_438=Halloween
+-
+Badge_442=Noël
+-
+T_567=Bzzzzzz
+-
+Favoris=Favoris
+-
+T_568=Hmm...
+-
+T_569=Confettis
+-
+Badge_482=Halloween 2024
+-
+T_601=Souris Arctique
+-
+T_570=Casseur de sieste
+-
+Art by=Art par %
+-
+EquiperMagasin=Porter
+-
+T_598=Souris Gênante
+-
+T_571=Ombre
+-
+T_572=Chef de cuisine
+-
+T_573=Gardien(|ne)
+-
+validationAvatar=Votre avatar a été modifié.
+-
+T_574=Paquerette
+-
+Desert1=Désert 1
+-
+Desert2=Désert 2
+-
+T_575=Boulette Végé
+-
+T_576=Problème de Talent
+-
+T_577=Stp Meurs Pas
+-
+T_578=Ne Pas Déranger
+-
+T_579=Le G.O.A.T.
+-
+T_580=Croyez en Moi
+-
+T_581=Regarde Maman, Sans Talents !
+-
+T_582=24/7
+-
+T_583=Instable
+-
+T_584=Catastrophe Naturelle
+-
+T_585=Comptez Pas Sur Moi
+-
+T_586=Du Gâteau
+-
+T_587=Sans Peur
+-
+T_588=Retour aux Bases
+-
+T_589=Souris Avec un Titre
+-
+T_590=360°
+-
+T_591=Perdu Mes Talents
+-
+T_592=Maître du Rien
+-
+T_593=Zéro à Héros
+-
+T_594=Phobique des Talents
+-
+T_595=Lentement mais Sûrement
+-
+T_596=Charpentier
+-
+T_597=Alchimiste
+-
+MDP_ChangementEnCours=Changement en cours...
+-
+T_599=Abomination
+-
+RecupMDPErreur=Informations erronées.
+-
+RecupMDPEntrerCode=Entrez le code reçu par email pour choisir un nouveau mot de passe.
+-
+RecupMDPEntrerInfos=Entrez votre pseudo et votre email pour récupérer votre mot de passe.
+-
+Validation_Email_Demande=Entrez votre adresse email pour recevoir un code de validation.
+-
+Validation_Email_Titre=Validation d'adresse email
+-
+T_600=Flip the Halls
+-
+Badge_487=Chimney 2024
+-
+T_602=Serveu(r|se)
+-
+E_SolGalaxie=Galaxie
+-
+editeur.cible=Nom du sol cible
+-
+editeur.vitesseBonusEntrée=Vitesse bonus en entrée
+-
+editeur.vitesseBonusSortie=Vitesse bonus en sortie
+-
+editeur.inversionGalaxie=Inverser le point de sortie
+-
+editeur.ajouterVitesseSol=Ajouter la vitesse du sol d'entrée
+-
+T_603=Éthéré(|e)
+-
+Badge_509=Trip to Wonderland 2025
+-
+Ocean=Océan
+-
+T_604=Capitaine Sardine
+-
+T_605=Dame du Lac
+-
+T_606=(Explorateur|Exploratrice) de Galaxie
+-
+LimiteFirstJour=Vous ne pouvez pas gagner plus de first pour le moment.
+-
+T_607=Astrofromagique
+-
+tfmnews_50=110,http://transformice.com/images/x_transformice/news/souris.png
+À partir du 2 octobre 2025 !
+
+Bonjour à tous,
+
+Comme certains d’entre vous l’ont peut-être remarqué, nous avons apporté plusieurs changements au cours des derniers mois concernant comment les statistiques sont comptabilisées, aussi bien dans les salons privés (@) que publiques.
+Afin de préserver l’esprit de compétition et le sentiment de véritable accomplissement dans le jeu, que nous estimons avoir été fortement affectés ces derniers mois, nous allons introduire quelques nouvelles modifications à partir d’aujourd’hui.
+Ces changements sont fondés sur une combinaison de retours de la communauté et de l’équipe de modération, ainsi que sur nos propres observations de la situation.
+
+En août, nous avons ajouté certaines limitations au nombre de firsts pouvant être obtenus dans les salons non officiels sur une période donnée.
+Pour renforcer l’aspect compétitif du Panthéon du Fromage, nous avons également mis à jour la façon dont les statistiques sont comptées.
+Désormais, vous ne pourrez augmenter votre classement PdF uniquement que dans des salons publiques, non modifiés.
+Cela signifie que les statistiques ne seront plus prises en compte pour le PdF si elles sont obtenues dans des salons privés, protégés par mot de passe ou personnalisés.
+Cette règle s’applique à toutes les catégories du PdF.
+
+L’utilisation de comptes alternatifs pour remplir de petits salons, pendant que vous jouez sur un autre compte dans un salon différent ne sera plus autorisée — ce comportement sera désormais sanctionné.
+
+Avec ces changements, nous espérons (re)créer un environnement de jeu aussi équitable que possible pour tous les joueurs, encourager une compétition plus saine, et faire en sorte que les accomplissements retrouvent leur valeur de récompense liée à la compétence et aux efforts, plutôt qu’à une simple accumulation de temps de jeu.
+Nous pensons également que cela encouragera davantage les joueurs à se rassembler dans les salons publiques et à favoriser les interactions sociales entre les joueurs.
+
+Si vous avez des retours concernant ces changements, n’hésitez pas à nous en faire part !
+Nous resterons attentifs à vos commentaires et à l’évolution de la situation, et procéderons, si nécessaire, à d’autres ajustements.
+Bonne saison d’Halloween !
+-
+Banniere=Bannière
+-
+T_608=Bouhou
+-
+T_609=Dame Blanche
+-
+T_611=Mains froides
+-
+tfmnews_51=110,http://transformice.com/images/x_transformice/news/souris3.jpg
+📣 Squeaky Clean Update for the New Season!
+From the 1st of December 2025
+
+<b>Shared accounts will be disqualified from the Hall of Cheese starting with the new season.</b> This isn’t about being cheesy, it’s about making the game better – more fair, more fun, more skill-based, and way less <i>“who left the account nibbling 24/7”</i>.
+
+This is part of our ongoing efforts to improve gameplay: encourage real effort, honest stats, and better competition. Think of it as giving the leaderboards a winter polish, so only the <i>grate-est</i> players rise to the top ❄️🧽
+
+We want the Hall of Cheese to celebrate the players who truly bring the gouda vibes, sharp strategy, and LEGIT <i>cheddar-tier</i> dedication.
+
+Thanks for helping us build a community where the only thing shared is memes… not passwords 🐁💛
+
+Stay sharp, stay fair, and don’t forget: big cheese comes from small honest bites!
+-
+T_610=Stalactite
+-
+tfmnews_52=110,http://transformice.com/images/x_transformice/news/souris.png
+Healthy gaming! Part 2
+
+From the 16th of January 2026
+
+Happy New Year, everymice! Further to the recent updates, and following your continued feedback as well as our monitoring, we come bearing some new updates:
+
+→ Anti-AFKs will no longer be allowed. These tools are used to work around system limitations, and from now on they’ll be treated the same way as other cheats.
+
+→ Firsts farming will also no longer be allowed. This refers to situations where a small group gathers in a room to rotate first place while other accounts simply sit idle. That kind of setup doesn’t align with the spirit of the game, and we want to keep things fair for everyone.
+
+We’ll keep listening to your feedback, so please keep sharing your thoughts! Stay cosy, stay warm, and happy mid-winter! ❄️
+-
+tfmnews_53=60,http://transformice.com/images/x_transformice/news/souris.jpg
+🚨Scam Warning🚨
+3rd of February 2026
+
+We have been made aware of a scam message circulating on Discord from a user attempting to impersonate a game admin. This user shared a fake link claiming to promote a special event, but the link leads to a phishing/scam website.
+
+The moderation team is doing their best protect you in game as well, but it is important to stay vigilant.
+
+→ Do not click on suspicious or unexpected links
+→ Do not enter your login details on external websites
+→ Staff members will never ask for your password or personal information
+
+💠Only purchase Fraises through official sources (game, forum, Steam)
+
+🔍 How to figure out if it's real or not?
+→ Spelling: scam messages often contain typos or grammar mistakes.
+→ Username: is the name similar to a staff member's name? Check the tag as well.
+→ Account creation date: the more recent the account is, the more suspicious their message is.
+→ History: have you interacted with this account before? Is it the person that you expect them to be?
+→ The link: in the case that was brought to our attention, the link domain was not the typical atelier801.com, but it had some extra words that should not have been there.
+→ Tone of the message: is there a sense of urgency, or is the message hinting at exclusivity? Things like "check this now", "get this while it's still here", "hurry up!" etc. This often leads to impulsivity and inattentiveness and encourages you to click on the link before checking it out properly.
+
+If you see similar messages, or have any doubts about a certain message, report them to the moderation team immediately.
+
+Stay safe and thank you for helping keep the community secure 💙
+-
+tfmnews_54=110,http://transformice.com/images/x_transformice/news/mapcrew_whatsnew.jpg
+Official Map Submission on Discord
+From the 17th of February 2026
+
+We are incredibly excited to announce that our transition is officially finished! Moving forward, all map-making operations have been fully migrated from the forums to our <BV><a href='https://discord.gg/GgQWrCEhTq'>Official Map Crew Discord Server</a><N>.
+
+This is now your go-to place for FAQs, map submissions, map reports, latest permed maps, public party reviews, direct contact with team members, and plenty more to explore!
+
+While the forums have been a great home for us, they haven't been as reliable lately for the kind of real-time interaction we need. To keep our map community closer and more connected than ever, we've made the move to Discord. It's been quite a journey migrating everything over, but we are officially settled in and ready for the next chapter! Effective immediately, this server is the central hub for everything: Map Submissions, Map Reports, Map-Making Contests and FAQs.
+
+~ MapCrew
+-
+T_612=Géomancien(|ne)
+-
+T_613=En Construction
+-
+T_614=Corsaire
+-
+T_615=Aquamouse
+-
+T_616=Fashionista
+-
+T_621=Fondue
+-
+Outils_Compo=Outils
+-
+T_617=Chouchou
+-
+T_618=Derni(er|ière) de la Classe
+-
+T_619=Exorciste
+-
+T_620=Creepypasta
+-
+texte.jusqua=Jusqu'à %1
+-

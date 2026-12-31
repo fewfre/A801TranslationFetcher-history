@@ -1,0 +1,2954 @@
+Confirmation=Confirmation
+-
+Defaite=Défaite
+-
+EmailOuPseudo=Email ou Pseudo
+-
+Non=Non
+-
+Oui=Oui
+-
+Victoire=Victoire
+-
+achat.acheterQuelquechose=Acheter %1
+-
+achat.pourQuelquechose=pour %1
+-
+bouton.afficher=Afficher
+-
+bouton.ajouter=Ajouter
+-
+bouton.annuler=Annuler
+-
+bouton.changerAvatar=Changer avatar
+-
+bouton.charger=Charger
+-
+bouton.connexion=Connexion
+-
+bouton.connexionInvite=Jouer en invité
+-
+bouton.deconnexion=Déconnexion
+-
+bouton.editer=Editer
+-
+bouton.enregistrer=Enregistrer
+-
+bouton.fermer=Fermer
+-
+bouton.ignorer=Ignorer
+-
+bouton.inviter=Inviter
+-
+bouton.jouer=Jouer
+-
+bouton.masquer=Masquer
+-
+bouton.nouveau=Nouveau
+-
+bouton.ok=Ok
+-
+bouton.quitter=Quitter
+-
+bouton.rechercher=Rechercher
+-
+bouton.refaire=Refaire
+-
+bouton.repondre=Répondre
+-
+bouton.restaurer=Restaurer
+-
+bouton.retirer=Retirer
+-
+bouton.retirerAvatar=Retirer avatar
+-
+bouton.rouvrir=Rouvrir
+-
+bouton.seConnecter=Se connecter
+-
+bouton.signaler=Signaler
+-
+bouton.supprimer=Supprimer
+-
+bouton.tester=Tester
+-
+bouton.valider=Valider
+-
+bouton.voir=Voir
+-
+chat.doucement=Doucement, merci.
+-
+connexion.essaiReconnexion=Essayer de se reconnecter
+-
+connexion.impossible=Impossible d'établir une connexion avec le serveur.
+-
+connexion.interrompue=La connexion avec le serveur vient d'être interrompue.
+-
+langue.allemand=Allemand
+-
+langue.anglais=Anglais
+-
+langue.arabe=Arabe
+-
+langue.azeri=Azéri
+-
+langue.bresilien=Portugais (brésilien)
+-
+langue.bulgare=Bulgare
+-
+langue.chinois=Chinois
+-
+langue.chinoisSimplifie=Chinois simplifié
+-
+langue.croate=Croate
+-
+langue.danois=Danois
+-
+langue.espagnol=Espagnol
+-
+langue.estonien=Estonien
+-
+langue.finnois=Finnois
+-
+langue.francais=Français
+-
+langue.hebreu=Hébreu
+-
+langue.hongrois=Hongrois
+-
+langue.indonesien=Indonésien
+-
+langue.italien=Italien
+-
+langue.japonais=Japonais
+-
+langue.letton=Letton
+-
+langue.lituanien=Lituanien
+-
+langue.neerlandais=Néerlandais
+-
+langue.norvegien=Norvégien
+-
+langue.philippin=Philippin
+-
+langue.polonais=Polonais
+-
+langue.portugais=Portugais
+-
+langue.roumain=Roumain
+-
+langue.russe=Russe
+-
+langue.scandinave=Scandinave
+-
+langue.slovaque=Slovaque
+-
+langue.suedois=Suédois
+-
+langue.tcheque=Tchèque
+-
+langue.turc=Turc
+-
+popup.titre.information=Information
+-
+serveur=Serveur
+-
+serveur.extinctionMin=Le serveur va redémarrer dans %1 minutes.
+-
+serveur.extinctionSec=Le serveur va redémarrer dans %1 secondes.
+-
+terms.conditions.use=Conditions Générales d'Utilisation
+-
+text.error=Erreur
+-
+text.general=Général
+-
+text.langue=Langue
+-
+texte.acheter=Acheter
+-
+texte.acheterFraises=Acheter des fraises
+-
+texte.action=Action
+-
+texte.activer=Activer
+-
+texte.anniversaire=Date de naissance
+-
+texte.cleBeta=Clé beta
+-
+texte.communaute=Communauté
+-
+texte.confirmation=Confirmation
+-
+texte.date=Date
+-
+texte.dateCreationTribu=Date de création
+-
+texte.dateInscription=Date d'inscription
+-
+texte.deconnexion=Déconnexion
+-
+texte.desactiver=Désactiver
+-
+texte.description=Description
+-
+texte.erreurDetaillee=Erreur : %1
+-
+texte.erreurInterneDetaillee=Erreur interne : %1
+-
+texte.etat=Etat
+-
+texte.exclure=Exclure
+-
+texte.fille=Féminin
+-
+texte.garcon=Masculin
+-
+texte.genre=Genre
+-
+texte.genreInconnu=Aucun
+-
+texte.icone=Icone
+-
+texte.id=Identifiant
+-
+texte.inconnu=Inconnu
+-
+texte.indisponible=Indisponible
+-
+texte.joueur=Joueur
+-
+texte.localisation=Localisation
+-
+texte.login=Identifiant
+-
+texte.magasin=Magasin
+-
+texte.marieA=Marié(e) à
+-
+texte.menu=Menu
+-
+texte.message=Message
+-
+texte.messageConfirmation=Êtes-vous sûr ?
+-
+texte.nom=Nom
+-
+texte.options=Options
+-
+texte.presentation=Présentation
+-
+texte.profil=Profil
+-
+texte.question=Question
+-
+texte.raison=Raison
+-
+texte.recherche=Recherche
+-
+texte.recrutement=Recrutement
+-
+texte.reinitialiserFiltres=Réinitialiser les filtres
+-
+texte.renommer=Renommer
+-
+texte.repondre=Répondre
+-
+texte.role.admin=Admin
+-
+texte.role.arbitre=Arbitre
+-
+texte.role.brigadier=Brigadier
+-
+texte.role.mapCrew=Map Crew
+-
+texte.role.moderateurPrive=Modérateur privé
+-
+texte.role.moderateurPublic=Modérateur public
+-
+texte.role.modeur=Modeur
+-
+texte.role.sentinelle=Sentinelle
+-
+texte.source=Source
+-
+texte.titreSujet=Titre
+-
+texte.tribu=Tribu
+-
+texte.url=URL
+-
+texte.utilisateur=Utilisateur
+-
+texte.version.valeur=Version %1
+-
+texte.vide=Vide
+-
+Citer=Citer
+-
+texte.supprimerMessage=Supprimer ce message
+-
+texte.supprimerTousMessages=Supprimer tous les messages de %1
+-
+SeConnecterAvec=Se connecter avec
+-
+SeConnecterAvecTFM=Se connecter avec un compte Atelier801
+-
+AuthSurGoogleRequise=Veuillez vous connecter à votre compte Google et recharger cette page pour poursuivre l'authentification.
+-
+ConnexionAssociationCompte=Veuillez vous identifier afin d'associer ce compte %1 à votre compte Atelier 801.
+-
+ErreurAssociationCompte=Une erreur est survenue lors de l'association avec votre compte %1.
+-
+ErreurAuthGoogle=Une erreur est survenue avec les services d'authentification Google.
+Veuillez réessayer.
+-
+Facebook=Facebook
+-
+FormatPseudo=Votre pseudo doit commencer par une lettre, ne peut contenir que des caractères alphanumériques, et jusqu'à trois tirets bas non consécutifs.
+-
+Google=Google
+-
+MDP_8caract=Votre mot de passe doit contenir au moins 8 caractères.
+-
+MDP_Chiffre=Votre mot de passe doit contenir au moins une lettre et un chiffre.
+-
+MDP_Contient_Pseudo=Votre mot de passe ne doit pas contenir votre pseudo.
+-
+MDP_Desactive=Mot de passe désactivé.
+-
+MDP_Dif_Pseudo=Votre mot de passe ne doit pas être identique à votre pseudo.
+-
+MDP_Identique=Vos deux mots de passe doivent être identiques.
+-
+NavigateurIncompatibleAuthGoogle=Votre navigateur web est incompatible avec les services d'authentification Google.
+
+Veuillez mettre à jour votre navigateur web afin de vous connecter avec Google.
+-
+Pseudo_3caract=Votre pseudo doit contenir au moins 3 caractères.
+-
+Pseudo_Invalide=Ce pseudo n'est pas valide, choisissez-en un autre.
+-
+Pseudo_Utilisé=Ce pseudo est déjà utilisé, choisissez-en un autre.
+-
+QuestionAssocierCompte=Voulez-vous associer ce compte %1 à un compte Atelier 801 existant ?
+-
+Saisir_Pseudo=Veuillez saisir le pseudo que vous souhaitez utiliser en jeu.
+-
+SeConnecterAvecFacebook=Se connecter avec Facebook
+-
+SeConnecterAvecGoogle=Se connecter avec Google
+-
+pseudo_premiere_lettre=Votre pseudo doit commencer par une lettre.
+-
+texte_interface.1292.valeur=Votre pseudo ne doit pas contenir de propos inappropriés (insultes, racisme etc) sous peine de sanctions.
+-
+authentification.erreur.1=Déjà connecté
+-
+authentification.erreur.2=Identifiant ou mot de passe invalide.
+-
+authentification.erreur.5=Vous avez créé un compte récemment. Merci de patienter et de réessayer ultérieurement.
+-
+authentification.erreur.7=Vous avez mal recopié le texte sur l'image. Nous devons vérifier que vous n'êtes pas un robot.
+-
+authentification.erreur.8=Clé beta invalide
+-
+authentification.erreur.10=Cette adresse email est déjà utilisée.
+-
+authentification.erreur.14=Connexion en invité impossible
+-
+AdresseEmail=Adresse email
+-
+Aide=Aide
+-
+Attention=Attention !
+-
+CaptchaCopier=Recopiez le texte
+-
+Changement_MDP_ok=Votre mot de passe a été modifié !
+-
+Créer_Un_Compte=Créer un compte
+-
+GenreFeminin=Femme
+-
+GenreMasculin=Homme
+-
+Mot_De_Passe=Mot de passe
+-
+Pseudo=Pseudo
+-
+Recup_MDP=Mot de passe oublié
+-
+TelechargerJeu=Télécharger le jeu
+-
+Mois_0=janvier
+-
+Mois_1=février
+-
+Mois_2=mars
+-
+Mois_3=avril
+-
+Mois_4=mai
+-
+Mois_5=juin
+-
+Mois_6=juillet
+-
+Mois_7=août
+-
+Mois_8=septembre
+-
+Mois_9=octobre
+-
+Mois_10=novembre
+-
+Mois_11=décembre
+-
+Apparence=Apparence
+-
+Bas=Bas
+-
+Chien=Chien
+-
+DimiSec=s
+-
+Ensemble=Ensemble
+-
+Equipement=Équipement
+-
+Haut=Haut
+-
+Manger=Manger
+-
+Moyen=Moyen
+-
+Perime=Périmé
+-
+Progression=Progression
+-
+Qualite=Qualité
+-
+Recette=Recette
+-
+Renommee=Renommée
+-
+Vendre=Vendre
+-
+Vetement=Vêtement
+-
+adore=J'adore !
+-
+bof=Bof
+-
+dommage=Dommage !
+-
+super=Super !
+-
+text.email=Mail
+-
+text.filter=Filtre
+-
+text.gameRules=Règles du jeu
+-
+text.tutorial=Tutoriel
+-
+text.value=Valeur
+-
+aventuresSucces=Aventures
+-
+nbAventuresSucces=%1 aventures
+-
+nbBadges=%1 badges
+-
+nbPointsSucces=%1 points
+-
+nbTitres=%1 titres
+-
+pointsSucces=Points d'aventure
+-
+succes.tooltip.1=Faire un câlin à un membre de l'équipe adverse en moins de 45 secondes
+-
+succes.tooltip.2=Faire un câlin à un membre de l'équipe adverse ayant le même familier
+-
+succes.tooltip.3=Faire un câlin à un membre de l'équipe adverse ayant le même signe astrofromagique
+-
+Nv=Nv. %1
+-
+Jouer=Jouer
+-
+Jouer_Invite=Jouer en invité
+-
+NomSalon=Nom du salon
+-
+ListeSalons=Liste des salons
+-
+PlusTard=Plus tard
+-
+dialogue.1=Hey, j'ai une super blague, tu veux la connaître ?
+
+_P_
+
+Bon ben je me lance !
+
+_P_
+
+Le maître à Toto :
+- Toto, épelle-moi le mot "souris".
+- S, o, u, r, i.
+- Et à la fin ?
+- Ah oui, il y a une queue !
+
+_P_
+
+Pas mal hein ?
+Non ?
+Mais....
+Moi je la trouve super drôle pourtant....
+Vraiment ?
+Bon ok je sors...
+-
+dialogue.2=Je suis une souris qui parle beaucoup beaucoup, mais rassurez vous, je ne suis là que pour du debug et je ne viendrai pas vous embêter sur la version du jeu, alors merci de ne pas écouter aux portes, c'est mal, vos parents auraient dû vous apprendre ça, rahlala de nos jours les jeunes je vous jure, il n'y a plus aucun respect !
+-
+dialogue.3=Bienvenue à toi ! Que puis-je faire pour toi ? Est-ce que tu as la main verte?
+
+Si tu n’es pas sûr(|e) qu’une plante est comestible, n’hésite surtout pas !_P_Je ne voudrais pas que tu tombes malade...
+-
+dialogue.4=Bien choisir les fleurs à moudre et les plantes à mélanger est très important. Un peu plus et mon médicament devenait toxique…_P_Cynthia m’a crié dessus comme jamais, mais mon mélange aurait pu rendre quelqu’un malade… c’est dur d’être botaniste.
+-
+dialogue.5=Tu veux en savoir plus sur les plantes toi aussi ? Elles sont fascinantes. Si tu t’y connais, tu peux faire pousser n’importe quelle plante. Il faut juste suffisamment d’eau et le bon engrais.
+-
+dialogue.6=Que fais-je ? N’est-ce pas évident ? J’attends que quelque chose se passe. Je suis journaliste !_P_À mes yeux une info peut prendre plusieurs formes, en particulier quand l’on s’y attend pas._P_C’est avec des infos fraîches et qui sortent de l’ordinaire qu’on fait les meilleurs articles !
+-
+dialogue.7=Que je ne t’attrape pas en train de grignoter quelque chose tombé par terre. Ou le bout de ta queue finira au menu du jour._P_Et ne mélange pas tout ce que tu trouves. Qui sait quelle mixture tu pourrais nous concocter...
+-
+dialogue.8=Est-ce que t’as parlé à Ember? C’est une forgeronne fantastique. Tu peux voir la passion qui brûle en elle juste à ses yeux !_P_Ça m’a donné envie d’être comme elle. Je travaille ardemment pour forger les meilleurs outils possibles !
+-
+dialogue.9=Approchez, n’ayez pas peur! Tu as l’air affamé, laisses-toi tenter par quelque fruits!_P_Ou peut être serais-tu plus intéressé(|e) par un nouveau look? Un tout nouveau chapeau te ferait le plus grand bien.
+-
+dialogue.10=As-tu déjà entendu parler des magasins Pebbler?_P_On a sué sang et eau pour monter notre magasin et exporter nos produits partout dans les plaines._P_Notre rêve depuis tout petit est de vendre partout dans le monde !
+-
+dialogue.11=Comment préférez-vous votre fromage (monsieur|madame) ? En tranches ou fondu ? Nous avons également plusieurs sortes de jus et de vins._P_Le menu du jour est le sauté de noisettes du chef Gustave, avec un verre de vin de myrtille. Savoureux si je puis dire.
+-
+dialogue.12=Salut cousin! Pourquoi qu’t’es là l’ami, hein ?_P_Si t’sais pas quoi faire d’tes pattes, on aurait b’en besoin d’un coup d’main à la ferme!
+-
+dialogue.13=Avis de recherche
+
+Un étrange scarabée extrêmement agressif à été repéré au sud des Plaines Muscarpones, à la bordure des marais. Une récompense de 3000 fromages est offerte à qui réussira à le calmer._P_ En raison de la dangerosité de la situation, il est recommandé d'être très prudent. Seuls les shamans et souris bénies sont autorisées à pénétrer le secteur.
+
+- La garde de la Capitale.
+-
+dialogue.14=Ça fait longtemps depuis ma dernière aventure. Mais l’odeur de l’aventure est de retour ! Ne le sens-tu pas ?_P_Sous peu, il sera temps pour moi d’explorer ce qu’il reste du monde.
+-
+dialogue.15=Cet endroit est parfait tu ne trouves pas ? Le vent porte le parfum des fleurs et embaume le jardin tout entier !
+
+-
+dialogue.16=Salut (mec|petite souris). T’as un peu de temps ? Je pense que ces scarabées manigancent quelque chose. Je ne sais pas quoi, mais j’ai bien trop peur d’aller vérifier.
+-
+dialogue.17=La journée est enfin finie… Je donnerais tout pour un verre de fromage fondu. C’est l’heure d’aller à la taverne.
+-
+dialogue.18=Le village est plutôt paisible… d’ordinaire. Mais ils sont en train de reconstruire l’Ancienne Capitale et il y a des gens en train de courir partout._P_Fort déplaisant. Comment puis-je savourer mon vin dans ces conditions ?
+-
+dialogue.19=On m’a demandé d’escorter des ouvriers jusqu’à la ville voisine. C’est pourquoi j’ai acheter ce bouclier à Ember. Mais… Je me demande si j’aurais pas mieux fait de prendre une deuxième épée.
+-
+dialogue.20=Rah.. je sais pas quoi faire.. ça a l’air cool d’être journaliste mais… j’aimerais aider les gens donc je ferais peut être mieux de devenir botaniste… pourquoi est-ce qu’il faut choisir ?
+-
+dialogue.21=Hier c’était journaliste, maintenant botaniste, et la semaine dernière c’était aventurier. Mon petit-fils n’arrête pas de changer d’idée…_P_Si toi aussi tu veux changer de voie, tu ferais mieux d’aller voir ce jeune forgeron à la fourrure blanche.
+-
+dialogue.22=J’suis désolé mais j’peux pas te laisser passer. L’Ancienne Capitale est encore en travaux, on veut éviter que les civils se baladent sur les lieux.
+-
+dialogue.23=Il y a beaucoup de monde qui va et vient aujourd’hui._P_Fais attention si tu sors du village, j’ai vu pas mal de souris revenir de l’extérieur la queue entre les jambes.
+-
+dialogue.24=T’es (un aventurier|une aventurière) toi aussi ? Trop cool ! Tu seras (mon rival|ma rivale), mais n’espère pas que j’vais te faire des cadeaux !_P_Depuis tout petit je veux découvrir des endroits inexplorés, comme Indiana !
+-
+dialogue.25=Mes plantes ne vont pas très bien en ce moment. Je devrais demander à dame Cynthia s’il lui reste du fertilisant pour ces pauvres petits.
+-
+dialogue.26=Mon professeur m’a dit que j’avais de l’avenir si je continuais. Mais je sais pas.._P_J’arrive toujours pas à faire de saut mural, et mes boulets atterrissent toujours à côté de la cible. 
+-
+dialogue.27=L’école est fermée pour encore quelques semaines, la plupart des professeurs donnent un coup de patte à la Capitale.
+-
+dialogue.28=Bonjour !
+-
+dialogue.29=Je viens juste de rentrer au village et d’apprendre pour l’Ancienne Capitale. Je devrais me remettre en route et colporter la nouvelle aux villages voisins.
+-
+dialogue.30=Cette fontaine a toujours été là, aussi loin que je me souvienne. De temps à autre, les gens y déposent des fleurs.
+-
+dialogue.31=Il y a un vieux monsieur toujours en train de pêcher dans la rivière. Mais je n’ai jamais vu le moindre poisson là dedans...
+-
+dialogue.32=J’ai vu une bouteille descendre la rivière l’autre jour, je crois qu’il y avait une sorte de papier dedans._P_J’aurais dû la récupérer, je me demande ce que c’était.
+-
+dialogue.33=Hé, tu cherches un peu d’action ? Tu devrais jeter un coup d’oeil au tableau d’affichage. Les gens dans le besoin y laissent leurs demandes.
+-
+dialogue.34=T’es (nouveau|nouvelle) dans le coin ? Si t’es perdu, essaye de repérer les logos bleus des enseignes.
+-
+dialogue.35=À chaque fois que papa revient des travaux, il est couvert de blessures. Je suis venu acheter des grains de riz pour préparer un repas qui l’aidera !
+-
+dialogue.36=J’attends qu’ils remplissent ma charrette pour pouvoir aller livrer les autres magasins.
+-
+dialogue.37=Je suis censé aller au magasin pour acheter des ingrédients avant l’heure de pointe… mais je prends ma pause avant.
+-
+dialogue.38=Ma soeur devrait déjà être là… Elle est de Ruissefeuille. C’est pas très loin d’ici, j’me demande pourquoi elle est en retard...
+-
+dialogue.39=Ce gars à côté de la cheminée vient ici tous les jours. Il ne fait que raconter des histoires farfelues… Il voit des complots absolument partout...
+-
+dialogue.40=Je fais des réserves de nourriture pour ma famille. Aria a annoncé que l’hiver allait être rude et long.
+-
+dialogue.41=Un bon chef choisit ses ingrédients avec attention. La viande par exemple, c’est très bon pour les souris les plus robustes._P_Et il n’y a rien de mieux qu’une bonne boisson si t’as besoin de quelque chose de revigorant avant de retourner au travail!
+-
+dialogue.42=Coucouu ! Je suis Elise, enchantée ! Je suis la propriétaire de cette écurie, n’hésite pas à demander à mon ami Scarf si tu as besoin d’aide avec tes familiers !
+-
+dialogue.43=T’envisages d’aller dehors équipé(|e) comme ça, (mon grand|ma grande) ? Hm…_P_File-moi ton arme que j’y jette un coup d’oeil ! 
+-
+dialogue.44=Salut l’ami(|e). Désolé mais tu peux pas aller par là. Les gars sont un peu occupés à reconstruire l’Ancienne Capitale.
+-
+dialogue.45=Salut cousin ! Où c'est qu'tu vas ? J'peux te ramener au Village Souris si tu veux !
+-
+dialogue.46=Hmm.. j’espère q-que tout ira b-bien..
+-
+dialogue.47=Il y a une plume jaune accrochée au manche de la hache, elle doit appartenir à l’un des bûcherons disparus._P_On dirait qu’il y a eu un combat par ici.
+-
+dialogue.48=Ce sont les affaires d’un bûcheron. On dirait qu’il s’est reposé ici mais il n’est plus là.
+-
+dialogue.49=Mon p’tit pote adore ce village, pas toi ? Oublies pas de nous aider sur Kickstarter avant le 7 Juin, si tu peux bien sûr !_P_Je te trouverais un p’tit pote comme le mien, promis !
+-
+dialogue.50=Mon frère Kicks et moi sommes des voyageurs, nous faisons une petite halte ici._P_On propose des accessoires et des peluches contre des provisions.
+-
+dialogue.51=Avis de recherche
+
+Un étrange scarabée extrêmement agressif à été repéré au sud des Plaines Muscarpones, à la bordure des marais. Une récompense de 3000 fromages est offerte à qui réussira à le calmer._P_En raison de la dangerosité de la situation, il est recommandé d'être très prudent. Seuls les shamans et souris bénies par Elisah sont autorisés à pénétrer le secteur.
+
+- La garde de la Capitale
+-
+ConfirmationSortirDonjon=Vous n'aurez aucune récompense si vous quittez le donjon maintenant. Êtes-vous sûr ?
+-
+DifficulteDonjon1=Normal
+-
+DonjonAccepterInvitation=Accepter
+-
+DonjonAnnonceAcceptationInvitation=%1 a rejoint le groupe.
+-
+DonjonAnnonceDepartGroupe=%1 a quitté le groupe.
+-
+DonjonAnnonceExpirationInvitation=L'invitation envoyée à %1 pour rejoindre le groupe a expiré.
+-
+DonjonAnnonceInvitationJoueur=%1 a invité %2 à rejoindre le groupe.
+-
+DonjonAnnonceRefusInvitation=%1 a décliné l'invitation à rejoindre le groupe.
+-
+DonjonArretRechercheAnnulationJoueur=Lancement du donjon annulé par %1.
+-
+DonjonArretRechercheDecoJoueur=%1 s'est déconnecté.
+-
+DonjonArretRechercheJoueurPasPret=Certains joueurs n'étaient pas prêts durant la préparation.
+-
+DonjonBloquerInvitation=Bloquer
+-
+DonjonChanger=Modifier
+-
+DonjonCompetences=Compétences
+-
+DonjonCompteAReboursDebut=Début de la partie dans %1 secondes…
+-
+DonjonContinuer=Reprendre
+-
+DonjonDebutRechercheJoueurs=%1 a démarré la recherche de joueurs.
+-
+DonjonDemarrer=Démarrer donjon
+-
+DonjonDepassementTailleMaxGroupe=Limite d'invitations de groupe atteinte.
+-
+DonjonDissolutionGroupe=%1 a dissous le groupe.
+-
+DonjonDons=Dons
+-
+DonjonEquipements=Équipements
+-
+DonjonEtape=Étape
+-
+DonjonEtape=Étape
+-
+DonjonExpirationInvitation=L'invitation à rejoindre le groupe de %1 a expiré.
+-
+DonjonInvitationRecue=%1 vous a invité à rejoindre son groupe pour démarrer un donjon.
+-
+DonjonInvitationRecueTitre=Invitation de groupe reçue
+-
+DonjonInviterJoueur=Inviter joueur
+-
+DonjonJoueurDejaDansUnDonjon=Le joueur %1 est déjà dans un donjon.
+-
+DonjonJoueurDejaDansUnGroupe=Le joueur %1 est déjà dans un groupe.
+-
+DonjonJoueurInviteInexistant=Le joueur %1 n'existe pas.
+-
+DonjonJoueurPasPretExclu=Vous avez été exclu du groupe pour inactivité.
+-
+DonjonNombreJoueursPrets=%1/%2 joueurs prêts
+-
+DonjonPartieVaCommencer=La partie va commencer…
+-
+DonjonPerdu=Donjon perdu
+-
+DonjonPlusieursResultats=Plusieurs joueurs correspondent :
+-
+DonjonQuitterGroupe=Quitter le groupe
+-
+DonjonQuitterRechercheJoueurs=Quitter la recherche
+-
+DonjonRechercheJoueursEnCours=Recherche de joueurs en cours
+-
+DonjonRecommencerZero=Depuis le début
+-
+DonjonRefuserInvitation=Refuser
+-
+DonjonRetourRechercheAnnulationJoueur=Retour à la recherche de joueurs : un autre joueur a annulé le lancement du donjon.
+-
+DonjonRetourRechercheDecoJoueur=Retour à la recherche de joueurs : un joueur s'est déconnecté.
+-
+DonjonRetourRechercheJoueurPasPret=Retour à la recherche de joueurs : certains joueurs n'étaient pas prêts durant la préparation.
+-
+DonjonSelectionner=Sélectionner donjon
+-
+DonjonSortir=Sortir du donjon
+-
+DonjonStatutJoueurCreateur=Créateur
+-
+DonjonStatutJoueurIntegre=Membre
+-
+DonjonStatutJoueurInvite=Invitation en attente
+-
+DonjonTermine=Donjon terminé
+-
+DonjonTextePopupRaid=Vous arrivez à la dernière étape de cette aventure. Les prochains combats s'annoncent périlleux, vous ne pouvez y aller qu'accompagné de 3 autres souris. Oserez-vous vous y aventurer, ou préférez-vous reprendre votre progression à zéro ?
+-
+DonjonTextePopupSauvegarde=Vous êtes actuellement à l'étape %1 de la progression en donjon. Souhaitez-vous reprendre votre progression, ou repartir à zéro ?
+-
+DonjonTitreDissolutionGroupe=Groupe dissous
+-
+DonjonTitreDonjonAnnule=Lancement du donjon annulé
+-
+DonjonTitreEchecInvitation=Échec de l'invitation
+-
+DonjonTitrePopupSauvegarde=Avancement en cours
+-
+DonjonTrouverJoueurs=Trouver des joueurs
+-
+DonjonValidationPret=Prêt
+-
+DonjonVisualiserSauvegarde=Visualiser l'avancement
+-
+DonjonVousEtesPret=Vous êtes prêt
+-
+DonjonVousNEtesPasPret=Vous n'êtes pas prêt
+-
+Donjon_donjondemo1=Clairière bruissante
+-
+Donjon_donjondemo2=Village de Ruissefeuille
+-
+FermetureZoneCombat=Fermeture de la zone de combat dans %1 secondes
+-
+Sortir=Sortir
+-
+don.1201.description=Les dégâts sont augmentés s'ils sont mitigés.
+-
+don.1201.nom=Perce armure
+-
+don.1202.description=Tous les 3 coups, la cible est étourdie.
+-
+don.1202.nom=Assommer
+-
+don.1301.description=Les flèches traversent un ennemi supplémentaire.
+-
+don.1301.nom=Tir puissant
+-
+don.11000.description=Les ingrédients améliorant l'attaque apparaissent moins souvent.
+-
+don.11000.nom=Cuisine végétarienne
+-
+don.11001.description=Les ingrédients prodiguant des soins apparaissent moins souvent.
+-
+don.11001.nom=Cuisine carnivore
+-
+don.11002.description=Les ingrédients améliorant la défense apparaissent moins souvent.
+-
+don.11002.nom=Cuisine exotique
+-
+don.12000.description=Permet de récolter des témoignages de mort.
+-
+don.12000.nom=Témoignage mort
+-
+don.1401.description=Augmente le nombre d'utilisations maximum.
+-
+don.1401.nom=Grand carquois
+-
+don.1402.description=Augmente la vitesse de récupération.
+-
+don.1402.nom=Carquois sans fond
+-
+don.1403.description=Les flèches traversent les ennemis.
+-
+don.1403.nom=Tir perçant
+-
+don.1404.description=Les flèches étourdissent les ennemis.
+-
+don.1404.nom=Tir critique
+-
+don.1405.description=Les flèches rebondissent sur les ennemis proches.
+-
+don.1405.nom=Angle mort
+-
+don.1406.description=Les dégâts des flèches sont augmentés mais la vitesse de tir est réduite.
+-
+don.1406.nom=Tir de précision
+-
+don.1407.description=Augmente la vitesse de tir.
+-
+don.1407.nom=Rafale
+-
+don.1408.description=Les dégâts des flèches sont augmentés mais sont infligés sur la durée.
+-
+don.1408.nom=Flèche empoisonnée
+-
+don.1409.description=Les flèches peuvent toucher plusieurs cibles mais les dégâts sont réduits.
+-
+don.1409.nom=Flèche enflammée
+-
+don.1701.description=Augmente le nombre d'utilisations maximum.
+-
+don.1701.nom=Économie d'échelle
+-
+don.1702.description=Augmente la vitesse de récupération.
+-
+don.1702.nom=Ravitaillement
+-
+don.1704.description=Soigne deux alliés en même temps.
+-
+don.1704.nom=Triage
+-
+don.1705.description=Les soins excédentaires sont convertis en bouclier.
+-
+don.1705.nom=Vaccination
+-
+don.1706.description=Les soins de la dernière utilisation sont augmentée.
+-
+don.1706.nom=Chirurgie
+-
+don.1707.description=Augmente les soins prodigués au soigneur.
+-
+don.1707.nom=Stérilisation
+-
+don.1708.description=Les soins sur la durée infligent des dégâts au monstre le plus proche.
+-
+don.1708.nom=Désinfectant
+-
+don.1709.description=Réduit les dégâts subis par la cible pendant les soins.
+-
+don.1709.nom=Vitamine
+-
+don.1710.description=Augmente la durée des soins périodiques.
+-
+don.1710.nom=Effet placebo
+-
+don.10000.description=Les ennemis touchés subissent des dégâts physiques supplémentaires en plus d'être immobilisés pendant 5 secondes.
+-
+don.10000.nom=Ronces
+-
+don.10001.description=Ne soigne plus les alliés mais les dégâts sont augmentés.
+-
+don.10001.nom=Toxine améliorée
+-
+don.10002.description=N'inflige plus de dégâts aux ennemis mais les soins sont augmentés.
+-
+don.10002.nom=Huile essentielle
+-
+don.10003.description=Augmente les dégâts des alliés pendant la durée de l'effet.
+-
+don.10003.nom=Substance interdite
+-
+don.10004.description=La durée des effets est augmentée.
+-
+don.10004.nom=Distillation avancée
+-
+don.10005.description=Invoque une feuille vivante pouvant attaquer les ennemis.
+-
+don.10005.nom=Nature déchaînée
+-
+don.10006.description=La fiole rebondit, explosant une fois supplémentaire.
+-
+don.10006.nom=Essence élastique
+-
+don.10201.description=Les plantes poussent toutes seules lorsqu'elle sont proches d'une autre plante.
+-
+don.10201.nom=Permaculture
+-
+don.10202.description=Une abeille vient défendre vos plantes quand elles sont attaquées.
+-
+don.10202.nom=Apiculture
+-
+don.10203.description=Les dégâts de votre chardon sont augmentés mais il peut vous attaquer.
+-
+don.10203.nom=Carduus ferox
+-
+don.10204.description=Votre chardon peut attaquer plusieurs ennemis en même temps.
+-
+don.10204.nom=Carduus multa
+-
+don.10205.description=Votre chardon empoisonne et ralentit les ennemis touchés.
+-
+don.10205.nom=Carduus venenum
+-
+don.10206.description=Vous ne pouvez planter plus que des ronces, mais elles sont plus résistantes.
+-
+don.10206.nom=Jachère
+-
+don.10207.description=Vos ronces infligent périodiquement des dégâts de poison aux ennemis proches.
+-
+don.10207.nom=Sous-bois marécageux
+-
+don.10208.description=Quand une plante est détruite, une ronce apparaît à la place.
+-
+don.10208.nom=Mauvaise herbe
+-
+don.10209.description=Votre muguet soigne les autres plantes proches automatiquement.
+-
+don.10209.nom=Pollinisation
+-
+don.10210.description=Votre muguet a une chance de se multiplier tout seul.
+-
+don.10210.nom=Bouture sauvage
+-
+don.10211.description=Les soins de votre muguet sont augmentés et les soins excédentaires sont convertis en bouclier.
+-
+don.10211.nom=Muguet rose
+-
+texte_interface.315.valeur=Carduus multa
+-
+don.1501.description=Augmente le nombre d'utilisations.
+-
+don.1501.nom=Aspect de la tortue
+-
+don.1502.description=Augmente la vitesse de récupération.
+-
+don.1502.nom=Aspect du scarabée
+-
+don.1503.description=Retourne une partie des dégâts bloqués.
+-
+don.1503.nom=Aspect du hérisson
+-
+don.1504.description=Bloquer une attaque ajoute parfois une utilisation à votre seconde arme.
+-
+don.1504.nom=Aspect du renard
+-
+don.1505.description=Une partie des dégâts bloqués sont convertis en soin.
+-
+don.1505.nom=Aspect du requin
+-
+don.1506.description=Une partie des dégâts bloqués sont convertis en bouclier.
+-
+don.1506.nom=Aspect de l'ours
+-
+don.1507.description=Donne 30% de chances de bloquer une attaque, sans consommer de charge, même si le bouclier n'est pas levé.
+-
+don.1507.nom=Aspect du serpent
+-
+don.1508.description=Une partie des dégâts bloqués sont ajoutés à votre prochaine attaque.
+-
+don.1508.nom=Aspect du chat
+-
+don.1509.description=Augmente le rayon de protection des alliés.
+-
+don.1509.nom=Aspect du corbeau
+-
+don.11003.description=Augmente la puissance des recettes améliorant l'attaque.
+-
+don.11003.nom=Barbecue
+-
+don.11004.description=Augmente la puissance des recettes améliorant la défense.
+-
+don.11004.nom=Double friture
+-
+don.11005.description=Augmente la puissance des recettes prodiguant des soins.
+-
+don.11005.nom=Mirepoix
+-
+don.11006.description=Augmente le rayon des effets du chaudron.
+-
+don.11006.nom=Chef saucier
+-
+don.11007.description=Votre chaudron vous suit !
+-
+don.11007.nom=Fidèle chaudron
+-
+don.11008.description=Le chaudron inflige des dégâts de feu aux ennemis proches quand vous y ajoutez un ingrédient.
+-
+don.11008.nom=Friture au fromage
+-
+don.11009.description=Les effets de soin infligent aussi des dégâts aux ennemis.
+-
+don.11009.nom=Julienne de fromage
+-
+don.11011.description=Vous faire attaquer en portant votre chaudron augmente la durée de ses effets.
+-
+don.11011.nom=Manique chauffante
+-
+don.11200.description=Avant de se refermer, le piège attire les ennemis proches.
+-
+don.11200.nom=Piège magnétique
+-
+don.11201.description=Après l'activation du piège, les ennemis subissent des dégâts lorsqu'ils se déplacent.
+-
+don.11201.nom=Traumatisme
+-
+don.11202.description=Les dégâts des pièges sont drastiquement augmentés lorsqu'ils touchent une cible ayant été touchée par un autre piège moins de 2 secondes plus tôt.
+-
+don.11202.nom=Piège à dragon
+-
+don.11203.description=Si le piège reste armé pendant plus de deux secondes, ses dégâts sont augmentés.
+-
+don.11203.nom=Détente rouillée
+-
+don.11204.description=Le piège se déclenche manuellement et les dégâts sont augmentés.
+-
+don.11204.nom=Mise à feu manuelle
+-
+don.11205.description=Le rayon d'effet et les dégâts du piège sont augmentés.
+-
+don.11205.nom=Piège à ours
+-
+don.11206.description=Le piège n'affecte plus qu'une cible mais ses dégâts sont fortement augmentés.
+-
+don.11206.nom=Piège rasoir
+-
+don.11207.description=Après l'activation, le piège brûle le sol et les ennemis s'y trouvant.
+-
+don.11207.nom=Piège incendiaire
+-
+don.11209.description=Après l'activation du piège, une enclume tombe du ciel sur les ennemis.
+-
+don.11209.nom=Piège totémique
+-
+texte_interface.179.valeur=Le piège se déclenche manuellement et les dégâts sont augmentés.
+-
+don.1101.description=Tous les dégâts de poison sont infligés instantanément.
+-
+don.1101.nom=Poison virulent
+-
+don.1102.description=Les dégâts initiaux sont réduits, mais les dégâts du poison sont augmentés.
+-
+don.1102.nom=Poison d'agonie
+-
+don.1103.description=Augmente le nombre d'utilisations maximum.
+-
+don.1103.nom=Lame aiguisée
+-
+don.1104.description=Attaquer dans le dos augmente les dégâts.
+-
+don.1104.nom=Contrat
+-
+don.1105.description=Les dégâts de la première utilisation sont augmentés.
+-
+don.1105.nom=Point faible
+-
+don.1106.description=Les dégâts de poison sont augmentés et deviennent des dégâts de foudre.
+-
+don.1106.nom=Paratonnerre
+-
+don.1107.description=La dernière occurrence de poison infligée par la dague est fortement augmentée.
+-
+don.1107.nom=Bonne nuit
+-
+don.1108.description=Le poison de la dague peut se cumuler plusieurs fois.
+-
+don.1108.nom=Poison rampant
+-
+don.10101.description=Étourdit les ennemis proches.
+-
+don.10101.nom=Poudre aveuglante
+-
+don.10102.description=Applique les effets aux alliés proches.
+-
+don.10102.nom=Poudre chromatique
+-
+don.10103.description=Les dégâts ne sont plus augmentés mais les effets de soins le sont fortement.
+-
+don.10103.nom=Poudre miraculeuse
+-
+don.10104.description=Le bonus de dégâts est augmenté.
+-
+don.10104.nom=Poudre de contrebande
+-
+don.10105.description=Quand l'effet prend fin une explosion se déclenche au point d'origine de la disparition.
+-
+don.10105.nom=Poudre instable
+-
+don.10106.description=Déclenche l’apparition d'une tornade infligeant des dégâts aux ennemis au moment de la disparition.
+-
+don.10106.nom=Tornade
+-
+don.10108.description=Les dégâts infligés aux ennemis pendant la durée de l'effet vous soignent.
+-
+don.10108.nom=Poudre vampirique
+-
+don.10109.description=Invoque un leurre qui n'attaque pas, mais qui peut être pris pour cible par vos adversaires.
+-
+don.10109.nom=Leurre
+-
+don.10110.description=Augmente votre vitesse de récupération d'utilisation d'objet pendant la durée de l'effet.
+-
+don.10110.nom=Poudre énergétique
+-
+don.10111.description=Augmente votre vitesse de déplacement pendant la durée de l'effet.
+-
+don.10111.nom=Poudre vivace
+-
+don.10112.description=Invoque une feuille vivante pouvant attaquer les ennemis.
+-
+don.10112.nom=Poudre fertilisante
+-
+don.13000.description=Réduit le temps de récupération de Tour de Cartes lorsque deux cartes différentes sont jouées à la suite.
+-
+don.13000.nom=Tricheur
+-
+don.13001.description=Les alliés touchés par l'as de cœur renvoient la prochaine attaque reçue.
+-
+don.13001.nom=Manche longue
+-
+don.13002.description=L'as de cœur prodigue un bouclier supplémentaire.
+-
+don.13002.nom=Beau parleur
+-
+don.13003.description=Augmente le rayon d'effet de l'as de cœur.
+-
+don.13003.nom=Bonimenteur
+-
+don.13004.description=Les dégâts infligés à un ennemi immobilisé par l'as de carreau sont augmentés.
+-
+don.13004.nom=Friponnerie
+-
+don.13005.description=Augmente le nombre d'ennemis touchés par l'as de carreau.
+-
+don.13005.nom=Arnaque
+-
+don.13006.description=L'as de carreau étourdit les ennemis au lieu de les immobiliser.
+-
+don.13006.nom=Chantage
+-
+don.13007.description=Les dégâts de l'as de trèfle sont fortement augmentés mais pendant une courte durée vous êtes étourdi et subissez des dégâts augmentés.
+-
+don.13007.nom=Bluff
+-
+don.13008.description=L'as de trèfle inflige des dégâts augmentés aux ennemis ralentis et fortement augmentés aux ennemis étourdis.
+-
+don.13008.nom=Coup bas
+-
+don.13009.description=Les dégâts de l'as de trèfle sont augmentés mais infligés sur la durée sous forme de poison.
+-
+don.13009.nom=Langue de vipère
+-
+don.13010.description=Un as de pique supplémentaire est lancé sur chaque ennemi proche.
+-
+don.13010.nom=La promesse
+-
+don.13011.description=L'as de pique revient vers le Fripon après quelques instants.
+-
+don.13011.nom=Le tour
+-
+don.13012.description=Le premier ennemi touché par votre as de pique est ralenti, le deuxième est étourdi et le troisième explose.
+-
+don.13012.nom=Le prestige
+-
+don.14000.description=Les reportages "Foudre" frappent tous les ennemis à proximité.
+-
+don.14000.nom=Scandale d'état
+-
+don.14001.description=Les améliorations d'armes affectent les alliées proches.
+-
+don.14001.nom=Photographe de guerre
+-
+don.14002.description=Réduit le délai de récupération.
+-
+don.14002.nom=Pigiste
+-
+don.14003.description=Les effets de poison infligent leurs dégâts instantanément.
+-
+don.14003.nom=Chroniqueur
+-
+don.14004.description=Vous et votre familier infligez des dégâts de glace supplémentaire.
+-
+don.14004.nom=Documentaire animalier
+-
+don.14005.description=Les soins appliquent un bouclier supplémentaire.
+-
+don.14005.nom=Article de fond
+-
+don.14006.description=Les ennemis empoisonnés par vos reportages subissent plus de dégâts.
+-
+don.14006.nom=Propagande
+-
+don.14007.description=Augmente la fréquence d'apparition des témoignages.
+-
+don.14007.nom=Agence de presse
+-
+don.14500.description=Augmente le rayon des interviews.
+-
+don.14500.nom=Rubrique
+-
+don.14501.description=Augmente la durée des interviews.
+-
+don.14501.nom=Conférence de presse
+-
+don.14502.description=Votre familier peut déclencher des interviews.
+-
+don.14502.nom=Stagiaire
+-
+don.14503.description=Les ennemis proches sont attirés sur les interviews.
+-
+don.14503.nom=Tabloïd
+-
+don.14504.description=Les ennemis présents dans une interview lors de son activation sont gelés.
+-
+don.14504.nom=Diffamation
+-
+don.14505.description=Réduit le délai de récupération.
+-
+don.14505.nom=Petites annonces
+-
+don.14506.description=Interview déclenche un témoignage proche supplémentaire.
+-
+don.14506.nom=Première page
+-
+don.14507.description=Déclenche une explosion de feu à l'activation d'une interview.
+-
+don.14507.nom=Scoop
+-
+don.14508.description=Fait tomber la foudre quand une interview est déclenchée.
+-
+don.14508.nom=Investigation
+-
+don.1001.description=Augmente le nombre d'ennemis touchés à chaque attaque.
+-
+don.1001.nom=Attaque circulaire
+-
+don.1002.description=Augmente les dégâts sur les cibles supplémentaires.
+-
+don.1002.nom=Entaille
+-
+don.1003.description=Ne touche plus d'ennemis supplémentaires mais augmente les dégâts infligés.
+-
+don.1003.nom=Botte secrète
+-
+don.1004.description=Ralentit la cible principale.
+-
+don.1004.nom=Duelliste
+-
+don.1005.description=Les attaques consécutives infligent de plus en plus de dégâts.
+-
+don.1005.nom=Enchaînement
+-
+don.1006.description=Donne une chance de parer les attaques reçues.
+-
+don.1006.nom=Parade
+-
+don.1007.description=Les dégâts sont augmentés contre le dernier ennemi vous ayant attaqué.
+-
+don.1007.nom=Riposte
+-
+don.1008.description=Ne pas attaquer pendant un certain temps augmente les dégâts de la prochaine attaque.
+-
+don.1008.nom=Balestra
+-
+AideKS=Nous travaillons dur pour que Transformice Adventures soit le plus amusant possible. Vous pouvez nous aider à rendre ça possible en nous soutenant sur Kickstarter. Aidez-nous et recevez des objets collectors à la sortie du jeu, pour Transformice ET Transformice Adventures !
+-
+AideKS.aimer=Aimez-vous Transformice Adventures ?
+-
+bouton.AideKS=Soutenir Transformice Adventures sur Kickstarter
+-
+donsElisah=Dons d'Élisah
+-
+ecurie=Écurie
+-
+ecurie.invoquerFamilier=Invoquer
+-
+ecurie.rappelerFamilier=Rappeler
+-
+flyer.countdown=La démo se termine dans : %1 jours
+-
+flyer.texte=Nous avons besoin de votre aide !
+Participez au Kickstarter afin de soutenir le jeu, et faire partie de la bêta fermée !
+-
+profil.armeNonEquipable=Cette arme ne peut pas être équipée.
+-
+profil.familiers=Familiers : 
+-
+profil.niveau=Niveau : 
+-
+profil.titreEnCours=Titre en cours : 
+-
+ui.aucun=Aucun
+-
+ui.choisir=Choisir
+-
+ui.competenceActive=Active
+-
+ui.competences=Compétences
+-
+ui.dons=Dons
+-
+ui.equipements=Équipements
+-
+ui.metierActif=Métier actuel
+-
+ui.metierPrincipal=Métier principal
+-
+ui.metierSecondaire=Métier secondaire
+-
+ui.metiers=Métiers
+-
+ui.modifier=Modifier
+-
+ui.nonDisponible=Non disponible
+-
+comp.desc.1006=Concoctez avec soin et lancez un élixir à base de plantes. En atterrissant, il explose, soignant les alliés proches sur la durée et empoisonnant les ennemis. 
+-
+comp.desc.1007=Pris la main dans le sac ? Disparaissez dans un nuage de fumée, et pouf ! Votre prochaine attaque sera plus efficace, mais interrompra votre invisibilité.
+-
+comp.desc.1009=Utilisez votre chaudron pour ramasser des ingrédients lâchés par les ennemis et votre chaudron pourra faire des dommages, vous soigner, ou améliorer votre défense, selon la recette !
+Une fois la recette terminée, cliquez pour nettoyer votre chaudron et vous soigner, vous et votre familier.
+-
+comp.desc.1010=Mettez la table ! Lancez instantanément une nappe de pique-nique dissimulant un piège. Lorsqu'un ennemi marche dessus, le piège se referme, infligeant des dégâts et immobilisant tout les ennemis à proximité.
+Les ennemis piégés ont de grandes chances de faire tomber des ingrédients supplémentaires.
+-
+comp.desc.1011=La plume est plus forte que l'épée ! Récoltez et stockez un Témoignage proche de vous.
+Après en avoir récupéré deux, vous permet de lancer un Reportage aux effets variés dépendant des Témoignages utilisés.
+-
+comp.desc.1012=Piochez une carte dans votre deck rempli d'as !
+- As de trèfle : Renforce votre prochaine attaque physique.
+- As de carreau : Lance une carte qui immobilise et étourdit la première cible touchée.
+- As de pique : Lance une carte transperçante, infligeant des dégâts en ligne.
+- Ace de coeur : Soigne les alliés dans la zone ciblée.
+-
+comp.desc.1013=Utilisez le pouvoir de la nature et faites pousser une plante alliée à vos pieds !
+
+- Ronces : Encaisse les attaques ennemies. A partir du niveau 2, renvoie une partie des dégâts reçus.
+- Muguet : Soigne les alliés blessés à proximité.
+- Chardon : Attaque les ennemis à proximité.
+
+En restant à côté d'elles, vos plantes peuvent grandir jusqu'à deux fois.
+-
+comp.desc.1014=Journalisme de terrain ! Active un Témoignage au sol, déclenchant une zone d'effet dépendant du type du Témoignage.
+-
+comp.nom.1006=Élixir
+-
+comp.nom.1007=Disparition
+-
+comp.nom.1009=Chaudron
+-
+comp.nom.1010=Piège à pique-nique
+-
+comp.nom.1011=Reportage
+-
+comp.nom.1012=Tour de carte
+-
+comp.nom.1013=Main Verte
+-
+comp.nom.1014=Interview
+-
+metier.desc.1=Les botanistes sont les spécialistes des plantes ! Ils peuvent jeter des fioles qui infligeront des dégâts aux ennemis et soigneront les alliés. Leur compétence Main Verte leur permet de faire apparaître des plantes qui les aident en combat.
+-
+metier.desc.2=Les cuisiniers ont plus d'un tour dans leur chaudron ! Ils peuvent récolter des ingrédients aux alentours afin de concocter des préparations pouvant soigner ou infliger des dégâts aux ennemis, selon la recette.
+Leur piège à pique-nique est également très efficace pour ralentir les ennemis.
+-
+metier.desc.3=Les journalistes sont toujours au cœur de l'action ! Sur le terrain, ces colporteurs d'informations utilisent les témoignages recueillis auprès des alliés et ennemis pour mettre au point toutes sortes de reportages !
+-
+metier.desc.4=Les manches pleines de cartes, les "Fripons" sont des artistes de rue trompeurs. Arnaqueurs, ils sévissent dans les rues de Kürbisses-Nacht. 
+Ces prestidigitateurs font preuve de ruse, alliant jets de cartes et bombes fumigènes pour berner leurs proies avant de disparaître !
+-
+metier.nom.1=Botaniste
+-
+metier.nom.2=Cuisinier
+-
+metier.nom.3=Journaliste
+-
+metier.nom.4=Fripon
+-
+metier.nouveau=Nouveau métier
+-
+obj_araignée=Éliminez l'araignée.
+-
+obj_clique_droit=Cliquez sur le bouton droit de la souris pour utiliser votre bandage et vous soigner.
+-
+obj_clique_gauche=Cliquez sur le bouton gauche de la souris pour utiliser votre arme et attaquer un ennemi.
+-
+obj_compétence=Appuyez sur les touches 1 ou 2 pour utiliser une compétence.
+-
+obj_continuez=Continuez votre progression.
+-
+obj_donjon=Cliquez sur le panneau pour lancer un donjon. Vous pouvez lancer un donjon en solo, inviter des amis ou trouver des compagnons automatiquement. Vous gagnerez de fabuleuses récompenses à chaque donjon terminé !
+-
+obj_déplacement=Utilisez les touches fléchées de votre clavier pour vous déplacer.
+-
+obj_metier=Parlez à Mura pour changer de métier. Vous pourrez apprendre un métier secondaire à partir du niveau 10. N'hésitez pas à tester des combinaisons, le changement de métier est gratuit !
+-
+obj_papaille=Parlez avec Papaille.
+-
+obj_soins=Soignez le familier à terre pour le remettre sur pieds. Utilisez votre bandage ou votre Élixir.
+-
+option.afficherPseudo=Afficher son pseudo
+-
+option.divers=Divers
+-
+option.effetEau=Effets d'eau
+-
+option.effetLumiere=Effets de lumière
+-
+option.effets=Effets visuels
+-
+option.optimAuto=Optimisations automatiques
+-
+option.pleinEcran=Mode plein écran
+-
+SlotEquipement1=Tête
+-
+SlotEquipement2=Cou
+-
+SlotEquipement3=Corps
+-
+SlotEquipement4=Lunettes
+-
+SlotEquipement5=Bouche
+-
+SlotEquipement6=Oreilles
+-
+SlotEquipement7=Fourrure
+-
+SlotEquipement8=Queue
+-
+SlotEquipement9=Gants
+-
+SlotEquipement10=Coiffure
+-
+SlotEquipement21=Main Droite
+-
+SlotEquipement22=Main Gauche
+-
+talent.type.0=Armes
+-
+talent.type.1=Compétences
+-
+talent.type.2=Souris
+-
+talents=Talents
+-
+talents.obtenir=Obtenir pour %1 points de talent
+-
+talents.palierNonDisponibleDemo=Ce palier n'est pas disponible dans la démo.
+-
+talents.pointsRestant=Vous avez %1 points de talent à dépenser.
+-
+talent.19.description=Augmente la vitesse de tir.
+-
+talent.19.nom=Archer
+-
+talent.20.description=Plus la cible touchée est éloignée, plus les dégâts sont augmentés.
+-
+talent.20.nom=Tir droit
+-
+talent.21.description=Si la cible touchée est trop proche, elle est repoussée.
+-
+talent.21.nom=Tir à bout portant
+-
+talent.22.description=Tirer sur un ennemi isolé augmente les dégâts infligés.
+-
+talent.22.nom=Voie du tireur d'élite
+-
+talent.23.description=Votre familier vous rapporte parfois vos flèches.
+-
+talent.23.nom=Dressage : Ramasseur
+-
+talent.24.description=Augmente les dégâts de l'arc mais réduit la vitesse de tir.
+-
+talent.24.nom=Tir concentré
+-
+talent.arbre.4=Arc
+-
+talent.25.description=Augmente les soins personnels.
+-
+talent.25.nom=Infirmier
+-
+talent.26.description=Augmente les soins initiaux des bandages.
+-
+talent.26.nom=Premiers soins
+-
+talent.27.description=Augmente les soins périodiques des bandages.
+-
+talent.27.nom=Traitement
+-
+talent.28.description=Augmente la vitesse de récupération des charges.
+-
+talent.28.nom=Voix du secouriste
+-
+talent.29.description=Les bandages soignent un allié supplémentaire.
+-
+talent.29.nom=Thérapie de groupe
+-
+talent.30.description=Votre familier peut soigner les alliés blessés.
+-
+talent.30.nom=Dressage : Sauveteur
+-
+talent.arbre.5=Bandage
+-
+talent.43.description=Augmente le rayon de l'Élixir.
+-
+talent.43.nom=Médecins sans limites
+-
+talent.44.description=Réduit temporairement les dégâts des ennemis touchés par l'Élixir.
+-
+talent.44.nom=Décoction anesthésiante
+-
+talent.45.description=Ralentit temporairement les ennemis touchés par l'Élixir.
+-
+talent.45.nom=Décoction hypodermique
+-
+talent.46.description=Augmente les dégâts périodiques de l'Élixir.
+-
+talent.46.nom=Alchimiste accompli
+-
+talent.47.description=Réduit les dégâts élémentaires subis par les alliés sous l'effet de votre Élixir.
+-
+talent.47.nom=Médicament antipyrétique
+-
+talent.48.description=Les alliés sous l'effet de votre Élixir ne peuvent pas être ralentis.
+-
+talent.48.nom=Médicament stimulant
+-
+talent.49.description=Vos plantes poussent plus vite si elles sont près de votre familier.
+-
+talent.49.nom=Dressage : Jardinier
+-
+talent.50.description=Le muguet est planté en priorité. Améliore les soins prodigués par le muguet.
+-
+talent.50.nom=Culture pharmaceutique
+-
+talent.51.description=La ronce pousse plus rapidement.
+-
+talent.51.nom=Engrais épineuse
+-
+talent.52.description=Augmente les points de vie de vos plantes.
+-
+talent.52.nom=Herboriste
+-
+talent.53.description=Le chardon est planté en priorité. Améliore la portée d'attaque du chardon.
+-
+talent.53.nom=Culture sauvage
+-
+talent.54.description=Le muguet vous soigne en plus de soigner sa cible.
+-
+talent.54.nom=Engrais médicinal
+-
+talent.arbre.23=Botaniste - Élixir
+-
+talent.arbre.24=Botaniste - Main Verte
+-
+talent.13.description=Augmente le nombre d'utilisations maximum.
+-
+talent.13.nom=Protecteur
+-
+talent.14.description=Les attaques bloquées infligent des dégâts à l'attaquant.
+-
+talent.14.nom=Parade de riposte
+-
+talent.15.description=Après avoir paré une attaque, les dégâts subis sont réduits temporairement.
+-
+talent.15.nom=Parade imposante
+-
+talent.16.description=Augmente la vitesse de récupération des charges.
+-
+talent.16.nom=Voie de la sentinelle
+-
+talent.17.description=Votre familier peut également parer des attaques.
+-
+talent.17.nom=Dressage : Garde
+-
+talent.18.description=Augmente la puissance des soins reçus.
+-
+talent.18.nom=Parade galvanisante
+-
+talent.arbre.3=Bouclier
+-
+talent.31.description=Augmente la durée d'effet des recettes.
+-
+talent.31.nom=Saucier
+-
+talent.32.description=Votre chaudron peut être attaqué par les ennemis.
+-
+talent.32.nom=Sauce parfumée
+-
+talent.33.description=Votre familier peut ajouter des ingrédients à votre chaudron.
+-
+talent.33.nom=Dressage : Commis
+-
+talent.34.description=Réduit les dégâts subis lorsque vous portez votre chaudron.
+-
+talent.34.nom=Serveur
+-
+talent.35.description=Augmente les soins prodigués par le chaudron.
+-
+talent.35.nom=Sauce rafraîchissante
+-
+talent.36.description=Augmente les dégâts infligés par le chaudron.
+-
+talent.36.nom=Sauce épicée
+-
+talent.37.description=Réduit la durée d'armement du piège une fois posé.
+-
+talent.37.nom=Trappeur
+-
+talent.38.description=Augmente la durée d'étourdissement du piège.
+-
+talent.38.nom=Piège cinglant
+-
+talent.39.description=Augmente les dégâts du piège.
+-
+talent.39.nom=Piège acéré
+-
+talent.40.description=Les dégâts du piège augmentent progressivement tant qu'il n'a pas été déclenché.
+-
+talent.40.nom=Pisteur
+-
+talent.41.description=Votre familier peut réactiver un piège déclenché.
+-
+talent.41.nom=Dressage : Chasseur
+-
+talent.42.description=Ralentit les ennemis touchés par le piège.
+-
+talent.42.nom=Piège collant
+-
+talent.arbre.21=Cuisinier - Chaudron
+-
+talent.arbre.22=Cuisinier - Piège à pique-nique
+-
+talent.7.description=Augmente le nombre d'utilisations maximum.
+-
+talent.7.nom=Vicieux
+-
+talent.8.description=Augmente les dégâts de poison infligé par la dague.
+-
+talent.8.nom=Croc traître
+-
+talent.9.description=Augmente les dégâts initiaux de la dague.
+-
+talent.9.nom=Croc impactant
+-
+talent.10.description=Augmente la vitesse de récupération des charges.
+-
+talent.10.nom=Voie du prédateur
+-
+talent.11.description=Les dégâts initiaux infligés aux ennemis non empoisonnés sont augmentés.
+-
+talent.11.nom=Croc féroce
+-
+talent.12.description=Les dégâts sont augmentés contre les cibles ayant moins de 50% de vie restante.
+-
+talent.12.nom=Croc impitoyable
+-
+talent.arbre.2=Dague
+-
+talent.1.description=Augmente le nombre d'utilisations maximum.
+-
+talent.1.nom=Épéiste
+-
+talent.2.description=Augmente la portée de votre épée.
+-
+talent.2.nom=Longue lame
+-
+talent.3.description=Augmente le nombre d'ennemis touchés par attaque.
+-
+talent.3.nom=Lame épaisse
+-
+talent.4.description=Augmente la vitesse de récupération des charges.
+-
+talent.4.nom=Voie du guerrier
+-
+talent.5.description=Augmente temporairement les dégâts de l'épée après avoir touché au moins 3 ennemis simultanément.
+-
+talent.5.nom=Lame assoifée
+-
+talent.6.description=Toucher une seule cible donne une chance de ne pas consommer de charge.
+-
+talent.6.nom=Lame précise
+-
+talent.arbre.1=Épée
+-
+talent.79.description=Plus votre familier est blessé, plus sa résistance aux dégâts augmente.
+-
+talent.79.nom=Don't Stop Me Now
+-
+talent.80.description=Augmente les soins reçus par votre familier.
+-
+talent.80.nom=Bon Samaritain
+-
+talent.81.description=Augmente la vitesse d'attaque de votre familier.
+-
+talent.81.nom=Flash
+-
+talent.82.description=Lorsque vous êtes à terre, votre familier essaye de vous relever.
+-
+talent.82.nom=Meilleur ami des souris
+-
+talent.83.description=Augmente les dégâts de votre familier.
+-
+talent.83.nom=Déchaîné 
+-
+talent.84.description=Augmente les points de vie maximum de votre familier.
+-
+talent.84.nom=Infaillible
+-
+talent.arbre.29=Familier
+-
+talent.67.description=Réduit le délai de récupération de Tour de carte.
+-
+talent.67.nom=Croupier
+-
+talent.68.description=Augmente la puissance de l'as de pique. Il inflige désormais des dégâts de feu.
+-
+talent.68.nom=Pique de feu
+-
+talent.69.description=Gel les ennemis touchés par l'as de carreau et augmente la durée d'étourdissement.
+-
+talent.69.nom=Carreau de glace
+-
+talent.70.description=Augmente les soins de votre as de cœur sur vous et votre familier.
+-
+talent.70.nom=Dame de cœur
+-
+talent.71.description=Après avoir lancé Tour de carte, augmente les dégâts de la prochaine attaque de votre familier.
+-
+talent.71.nom=Dressage : Lapin blanc
+-
+talent.72.description=Diminue le bonus de dégâts de l'as de trèfle mais confère un bouclier à l'activation.
+-
+talent.72.nom=Valet de trèfle
+-
+talent.73.description=Disparition annule les effets limitant vos déplacements.
+-
+talent.73.nom=Art de l'évasion
+-
+talent.74.description=Disparition rend des points de vie à l'activation.
+-
+talent.74.nom=Entracte
+-
+talent.75.description=Améliore le bonus de dégâts conféré par Disparition.
+-
+talent.75.nom=Acrobatie
+-
+talent.76.description=Étourdit le premier ennemi touché lorsque vous êtes invisible.
+-
+talent.76.nom=Prestation éblouissante
+-
+talent.77.description=Votre familier disparaît avec vous et attaque votre première cible.
+-
+talent.77.nom=Dressage : Cirque
+-
+talent.78.description=Disparition se déclenche automatiquement lorsque vous subissez trop de dégâts.
+-
+talent.78.nom=Tirer sa révérence
+-
+talent.arbre.27=Fripon - Tour de carte
+-
+talent.arbre.28=Fripon - Disparition
+-
+talent.55.description=Activer un témoignage vous soigne par la même occasion.
+-
+talent.55.nom=Érudit
+-
+talent.56.description=Augmente les soins prodigués par vos reportages.
+-
+talent.56.nom=Chronique apaisante
+-
+talent.57.description=Augmente les dégâts élémentaires infligés par vos reportages.
+-
+talent.57.nom=Chronique diversifiée
+-
+talent.58.description=Lorsque votre familier est à terre, il génère régulièrement des témoignage de soins.
+-
+talent.58.nom=Chronique commémorative
+-
+talent.59.description=Votre familier fait parfois apparaître un témoignage aléatoire.
+-
+talent.59.nom=Faux témoignage
+-
+talent.60.description=Activer un témoignage de soin vous confère un bouclier temporaire.
+-
+talent.60.nom=Chronique préventive
+-
+talent.61.description=Augmente le rayon des interviews.
+-
+talent.61.nom=Informateur
+-
+talent.62.description=Activer un témoignage de soin réduit le délai de récupération d'Interview.
+-
+talent.62.nom=Investigation sanitaire
+-
+talent.63.description=Activer un témoignage de dégâts élémentaires réduit le délai de récupération d'Interview.
+-
+talent.63.nom=Investigation dangereuse
+-
+talent.64.description=Les soins de vos interview sont fortement augmentés sur les alliés à terre.
+-
+talent.64.nom=Investigation d'urgence
+-
+talent.65.description=Augmente l'attaque du familier s'il se trouve dans la zone d'effet d'une interview.
+-
+talent.65.nom=Dressage : Témoin
+-
+talent.66.description=Réduit les dégâts subis lorsque vous êtes dans la zone d'effet d'une interview.
+-
+talent.66.nom=Immunité journalistique
+-
+talent.arbre.25=Journaliste - Reportage
+-
+talent.arbre.26=Journaliste - Interview
+-
+titre.0=Aucun titre
+-
+titre.1=Garde
+-
+titre.2=Palefrenier
+-
+titre.3=Tableau d'affichage
+-
+titre.4=Aventurier
+-
+titre.5=Explorateur
+-
+titre.6=Combattant
+-
+titre.7=Casse-cou
+-
+titre.8=Villageois
+-
+titre.9=Souris des plaines
+-
+titre.10=Volontaire
+-
+titre.11=Novice
+-
+titre.12=Bon(|ne) samaritain(|e)
+-
+titre.13=Souriceau
+-
+titre.14=Métiers
+-
+editeur.modeCollisionActive=Mode collision : activé
+-
+editeur.modeCollisionDesactive=Mode collision : désactivé
+-
+statequipement.1=Bonus d'attaque : %1%
+-
+statequipement.2=Bonus d'attaque des compétences : %1%
+-
+statequipement.3=Bonus d'attaque des armes : %1%
+-
+statequipement.4=Bonus de soins : %1%
+-
+statequipement.5=Bonus de dégâts : %1%
+-
+statequipement.6=Bonus de points de vie : %1%
+-
+statequipement.7=Dégâts de feu : %1
+-
+statequipement.8=Dégâts de glace : %1
+-
+statequipement.9=Dégâts de foudre : %1
+-
+statequipement.10=Bonus de résistance : %1%
+-
+statequipement.11=Bonus de points de vie du familier : %1%
+-
+statequipement.12=Bonus de dégâts du familier : %1%
+-
+statequipement.13=Dégâts de poison : %1
+-
+equipement.25001.nom=Arc d'entraînement
+-
+equipement.25002.nom=Arc noble
+-
+equipement.25003.nom=Arc ornementé
+-
+equipement.25004.nom=Arc Eliséen
+-
+equipement.25005.nom=Arc de givre
+-
+equipement.26001.nom=Bandages simples
+-
+equipement.24001.nom=Bouclier d'entraînement
+-
+equipement.24002.nom=Bouclier noble
+-
+equipement.24003.nom=Bouclier ornementé
+-
+equipement.24004.nom=Bouclier Eliséen
+-
+equipement.24005.nom=Bouclier de givre
+-
+equipement.23001.nom=Dague d'entraînement
+-
+equipement.23002.nom=Dague noble
+-
+equipement.23003.nom=Dague ornementée
+-
+equipement.23004.nom=Dague Eliséenne
+-
+equipement.23005.nom=Dard de givre
+-
+equipement.21001.nom=Épée d'entraînement
+-
+equipement.21002.nom=Épée noble
+-
+equipement.21003.nom=Épée ornementée
+-
+equipement.21004.nom=Épée Eliséenne
+-
+equipement.21005.nom=Patte d'araignée
+-
+equipement.21006.nom=Dard de guêpe
+-
+equipement.21007.nom=Oeil de grenouille
+-
+equipement.21008.nom=Lame de givre
+-
+equipement.22001.nom=Espadon d'entraînement
+-
+equipement.22002.nom=Grande épée noble
+-
+equipement.22003.nom=Espadon ornementé
+-
+equipement.22004.nom=Claymore Eliséenne
+-
+equipement.22005.nom=Claymore de givre
+-
+equipement.7001.nom=Bijou de la gratitude
+-
+equipement.7002.nom=Clochette
+-
+equipement.4001.nom=Voile de bonne aventure
+-
+equipement.4002.nom=Épi de blé
+-
+equipement.4003.nom=Vieille pipe en bois
+-
+equipement.4004.nom=Crayon à papier
+-
+equipement.5001.nom=Boucles florales
+-
+equipement.5002.nom=Boucles d'oreille des champs
+-
+equipement.5003.nom=Nœud rose
+-
+equipement.5004.nom=Boucles de bonne aventure
+-
+equipement.5005.nom=Boucles de laiton
+-
+equipement.5006.nom=Marguerite
+-
+equipement.5007.nom=Hibiscus
+-
+equipement.5008.nom=Boucle de la gratitude
+-
+equipement.5009.nom=Nageoire du Don
+-
+equipement.1.nom=Casque d'apprenti héros
+-
+equipement.2.nom=Toque de cuisinier
+-
+equipement.3.nom=Bandana de botaniste
+-
+equipement.4.nom=Chapeau de la voyante
+-
+equipement.5.nom=Casque de journaliste
+-
+equipement.6.nom=Fédora de Fripon
+-
+equipement.7.nom=Kouronne de la gratitude
+-
+equipement.8.nom=Chapeau de l'explorateur
+-
+equipement.9.nom=Haut-de-forme classique
+-
+equipement.10.nom=Chapeau de paille de fermier
+-
+equipement.11.nom=Couronne de fleur printannière
+-
+equipement.12.nom=Couronne de fleur automnale
+-
+equipement.13.nom=Bonnet bleu d'hiver
+-
+equipement.14.nom=Chapeau étoilé
+-
+equipement.15.nom=Coiffe à plume
+-
+equipement.16.nom=Nœud blanc
+-
+equipement.17.nom=Kabuto de Volcorne
+-
+equipement.18.nom=Duvet de Dardegivre
+-
+equipement.9001.nom=Sidecut bleue
+-
+equipement.9002.nom=Carré blond à frange
+-
+equipement.9003.nom=Chignon blond à frange
+-
+equipement.9004.nom=Tresse noire
+-
+equipement.9005.nom=Mèches brunes
+-
+equipement.9006.nom=Chignon pour homme
+-
+equipement.9007.nom=Coupe "Vagues féériques"
+-
+equipement.1001.nom=Foulard de cuisinier
+-
+equipement.1002.nom=Cape d'apprenti héros
+-
+equipement.1003.nom=Foulard vert
+-
+equipement.1004.nom=Ras de cou à fleur
+-
+equipement.1005.nom=Tour de cou en dentelle bleue
+-
+equipement.1006.nom=Grelot brillant
+-
+equipement.1007.nom=Noeud papillon rouge
+-
+equipement.1008.nom=Elytres de Volcorne
+-
+equipement.1009.nom=Ailes de givre
+-
+equipement.6002.nom=Fourrure grise
+-
+equipement.6003.nom=Fourrure blanche
+-
+equipement.6004.nom=Fourrure noire
+-
+equipement.6005.nom=Fourrure des champs
+-
+equipement.6006.nom=Fourrure des villes
+-
+equipement.6007.nom=Fourrure de la gratitude
+-
+equipement.6008.nom=Fourrure brune tachetée
+-
+equipement.6009.nom=Fourrure brune foncée
+-
+equipement.6010.nom=Fourrure duveteuse
+-
+equipement.6011.nom=Fourrure Calopsitte
+-
+equipement.6012.nom=Fourrure nuageuse
+-
+equipement.6013.nom=Fourrure chinchilla blanche
+-
+equipement.6014.nom=Fourrure tigrée
+-
+equipement.8001.nom=Gant de garde de la Capitale
+-
+equipement.8002.nom=Gants de cuir
+-
+equipement.3001.nom=Bandeau de combattant
+-
+equipement.3002.nom=Pince-nez classique
+-
+equipement.3003.nom=Perle bleue
+-
+equipement.3004.nom=Tiare ornementée
+-
+equipement.2001.nom=Tablier de cuisine
+-
+equipement.2002.nom=Tablier de jardinage
+-
+equipement.2003.nom=Tablier de chef
+-
+equipement.2004.nom=Tablier à cœur 
+-
+equipement.2005.nom=Chemise de journaliste
+-
+equipement.2006.nom=Tunique blanche du paysan
+-
+equipement.2007.nom=Tunique verte du paysan
+-
+equipement.2008.nom=Tunique luxueuse
+-
+equipement.2009.nom=Chemise tartan verte
+-
+equipement.2010.nom=Chemise du bûcheron
+-
+equipement.2011.nom=Gilet de serveur
+-
+equipement.2012.nom=Poncho en laine
+-
+equipement.2013.nom=Manteau de Fripon
+-
+equipement.2014.nom=Chemise de l'explorateur
+-
+equipement.2015.nom=Armure de garde de la Capitale
+-
+equipement.2016.nom=Tablier de cuir
+-
+equipement.2017.nom=Veste du Don
+-
+communaute.1.nom=Internationale
+-
+communaute.2.nom=Française
+-
+communaute.3.nom=Russe
+-
+communaute.4.nom=Brésilienne
+-
+communaute.5.nom=Espagnole
+-
+communaute.6.nom=Taïwanaise
+-
+communaute.7.nom=Turque
+-
+communaute.8.nom=Scandinave
+-
+communaute.9.nom=Polonaise
+-
+communaute.10.nom=Hongroise
+-
+communaute.11.nom=Néerlandaise
+-
+communaute.12.nom=Roumaine
+-
+communaute.13.nom=Indonésienne
+-
+communaute.14.nom=Allemande
+-
+communaute.15.nom=Anglaise
+-
+communaute.16.nom=Arabe
+-
+communaute.17.nom=Philippine
+-
+communaute.18.nom=Lituanienne
+-
+communaute.19.nom=Japonaise
+-
+communaute.20.nom=Chinoise
+-
+communaute.21.nom=Finlandaise
+-
+communaute.22.nom=Tchèque
+-
+communaute.23.nom=Croate
+-
+communaute.24.nom=Slovaque
+-
+communaute.25.nom=Bulgare
+-
+communaute.26.nom=Lettonne
+-
+communaute.27.nom=Israelienne
+-
+communaute.28.nom=Italienne
+-
+communaute.29.nom=Estonienne
+-
+communaute.30.nom=Azerbaïdjan
+-
+communaute.31.nom=Portugaise
+-
+droit_tribu.1.description=Chef
+-
+droit_tribu.1.nom=Chef
+-
+droit_tribu.2.description=Peut changer le message d'accueil
+-
+droit_tribu.2.nom=Message d'accueil
+-
+droit_tribu.3.description=Peut éditer les rangs
+-
+droit_tribu.3.nom=Editer les rangs
+-
+droit_tribu.4.description=Peut changer le rang des membres
+-
+droit_tribu.4.nom=Affecter rangs
+-
+droit_tribu.5.description=Peut inviter de nouveaux membres
+-
+droit_tribu.5.nom=Inviter
+-
+droit_tribu.6.description=Peut exclure des membres
+-
+droit_tribu.6.nom=Exclure membres
+-
+droit_tribu.7.description=Peut jouer une musique
+-
+droit_tribu.7.nom=Musique
+-
+droit_tribu.8.description=Peut changer la carte de la maison de tribu
+-
+droit_tribu.8.nom=Changement de carte de tribu Transformice
+-
+droit_tribu.9.description=Peut charger une carte (/np @code)
+-
+droit_tribu.9.nom=Chargement de carte Transformice
+-
+droit_tribu.10.description=Peut gérer le forum
+-
+droit_tribu.10.nom=Gérer le forum
+-
+TG_0=Bobonne
+-
+TG_1=Cantinière
+-
+TG_2=Soldat
+-
+TG_3=Trésorière
+-
+TG_4=Recruteuse
+-
+TG_5=Chasseresse
+-
+TG_6=Initiée
+-
+TG_7=Apprentie Chamane
+-
+TG_8=Chamane de la tribu
+-
+TG_9=Chef Spirituel
+-
+bouton.envoyerMessage=Envoyer message
+-
+erreur.tribulle2.joueurDejaMarie=Le joueur %1 est déjà marié.
+-
+erreur.tribulle2.joueurInconnu=Joueur inconnu
+-
+erreur.tribulle2.joueurNonConnecte=Le joueur %1 n'est pas connecté.
+-
+erreur.tribulle2.limiteAmisAtteinte=Vous ne pouvez pas avoir plus de joueurs dans vos amis.
+-
+erreur.tribulle2.limiteAtteinte=Limite atteinte.
+-
+erreur.tribulle2.limiteIgnoresAtteinte=Vous ne pouvez pas avoir plus de joueurs ignorés.
+-
+erreur.tribulle2.nomIndisponible=Le nom %1 n'est pas disponible.
+-
+erreur.tribulle2.nomInvalide=Le nom %1 est invalide.
+-
+erreur.tribulle.0=Succès
+-
+erreur.tribulle.1=Le joueur est déjà dans une tribu.
+-
+erreur.tribulle.2=Le joueur n'est pas connecté.
+-
+erreur.tribulle.3=Le nom est invalide.
+-
+erreur.tribulle.4=Le nom n'est pas disponible.
+-
+erreur.tribulle.5=Le joueur est déjà votre ami.
+-
+erreur.tribulle.6=Le joueur n'est pas votre ami.
+-
+erreur.tribulle.7=Auteur invalide.
+-
+erreur.tribulle.8=Le joueur est déjà dans votre liste noire.
+-
+erreur.tribulle.9=Le joueur n'est pas dans votre liste noire.
+-
+erreur.tribulle.10=ID invalide.
+-
+erreur.tribulle.11=Erreur interne.
+-
+erreur.tribulle.12=Destinataire invalide.
+-
+erreur.tribulle.13=Canal invalide.
+-
+erreur.tribulle.14=Canal interdit.
+-
+erreur.tribulle.15=Vous êtes déjà présent dans ce canal.
+-
+erreur.tribulle.16=Vous n'êtes pas dans une tribu.
+-
+erreur.tribulle.17=Vous ne disposez pas des droits suffisants.
+-
+erreur.tribulle.18=Nombre maximum de joueur atteint.
+-
+erreur.tribulle.19=Le rang n'a pas été modifié.
+-
+erreur.tribulle.20=Interdit.
+-
+erreur.tribulle.21=Tribu invalide.
+-
+erreur.tribulle.22=Pas assez de %1 !
+-
+erreur.tribulle.23=%1 refuse les chuchotements
+-
+erreur.tribulle.24=Aucun résultat.
+-
+erreur.tribulle.29=Vous êtes déjà marié.
+-
+erreur.tribulle.30=Vous devez attendre une heure avant de pouvoir vous remarier.
+-
+erreur.tribulle.31=Le joueur est déjà marié.
+-
+erreur.tribulle.32=Le joueur est en cours de divorce (durée : une heure).
+-
+erreur.tribulle.33=Demande expirée.
+-
+jeu.description.bouboum=Affronte tes amis sur Bouboum. Sois le plus rapide et le plus malin pour éviter les bombes et te débarrasser de tes adversaires. Bombes et bonus seront tes armes, choisis bien. À la fin, il n’en restera qu’un !
+-
+jeu.description.deadmaze=Dead Maze est un jeu massivement multijoueur en 2D isométrique prenant place au sein d'un monde contemporain détruit, envahi par les zombies.
+-
+jeu.description.fortoresse=À l'assaut ! La forteresse est assiégée. Arme-toi et pars la défendre avec tes alliés. Module l'environnement selon tes besoins, construis des murs défensifs en pixels et détruis ceux de tes ennemis.
+-
+jeu.description.nekodancer=Viens remuer tes moustaches sur Nekodancer ! Tous les chatons sont sur le catfloor. Bouge les pattes en rythme pour amasser les perrrfects avec tes amis sur tes chansons préférées.
+-
+jeu.description.runforcheese=Tu es la toute puissante souris chamane. Récolte un maximum de fromages pour nourrir les souris affamées dans ce jeu de course sans fin original.
+-
+jeu.description.transformice=Rejoins les autres souris pour récolter un maximum de fromages sur Transformice. Joue avec des joueurs du monde entier, tchatte en direct avec tes amis et personnalise ta souris. 
+-
+popup.dejaDemande=%1 fait déjà l'objet d'une invitation, mais n'a pas encore répondu.
+-
+text.rangTribu=Rang
+-
+texte.dateEntreeTribu=Date entrée tribu : %1
+-
+texte.dateEntreeTribuSimple=Date entrée tribu
+-
+texte.infoSanction.heures.avatar=Vous n'avez plus le droit de changer d'avatar pendant %1 heure(s).
+-
+texte.infoSanction.heures.muteforum=Vous n'avez plus le droit de poster pendant %1 heure(s).
+-
+texte.infoSanction.heures.mutemessage=Vous n'avez plus le droit d'envoyer de messages privés pendant %1 heure(s).
+-
+texte.infoSanction.heures.profile=Vous n'avez plus le droit d'éditer votre profil pendant %1 heure(s).
+-
+texte.infoSanction.heures.report=Vous n'avez plus le droit de signaler pendant %1 heure(s).
+-
+texte.infoSanction.permanente.avatar=Vous n'avez plus le droit de changer d'avatar.
+-
+texte.infoSanction.permanente.muteforum=Vous n'avez plus le droit de poster.
+-
+texte.infoSanction.permanente.mutemessage=Vous n'avez plus le droit d'envoyer de messages privés.
+-
+texte.infoSanction.permanente.profile=Vous n'avez plus le droit d'éditer votre profile.
+-
+texte.infoSanction.permanente.report=Vous n'avez plus le droit de signaler.
+-
+texte.infoSanction.terminee.avatar=Vous pouvez de nouveau changer d'avatar.
+-
+texte.infoSanction.terminee.muteforum=Vous pouvez de nouveau poster.
+-
+texte.infoSanction.terminee.mutemessage=Vous pouvez de nouveau envoyer des messages privés.
+-
+texte.infoSanction.terminee.profile=Vous pouvez de nouveau éditer votre profil.
+-
+texte.infoSanction.terminee.report=Vous pouvez de nouveau signaler.
+-
+texte.messagerie.nouveauMessage=Vous avez un nouveau message de %1.
+-
+texte.messagerie.nouveauxMessages=Vous avez %1 nouveaux messages.
+-
+texte.resultat.auteurInvalide=Utilisateur inconnu, veuillez vous reconnecter.
+-
+texte.resultat.authentificationInvalide=Identifiant ou mot de passe invalide.
+-
+texte.resultat.authentificationRefusee=Connexion refusée car vous êtes banni.
+-
+texte.resultat.deconnecteDuServeur=Déconnecté du serveur.
+-
+texte.resultat.delaiAttenteDepasse=Le délai d'attente de la requête est dépassé.
+-
+texte.resultat.delaiEntreMessagesInsuffisant=Vous devez attendre %1 secondes entre deux messages.
+-
+texte.resultat.delaiEntrePostsInsuffisant=Vous devez attendre %1 secondes entre deux posts.
+-
+texte.resultat.delaiEntreRecherchesInsuffisant=Vous devez attendre un peu avant de pouvoir faire une nouvelle recherche.
+-
+texte.resultat.delaiReauthentification=Vous devez attendre %1 secondes avant de pouvoir vous reconnecter.
+-
+texte.resultat.doublePost=Merci d'attendre quelques secondes avant d'envoyer une nouvelle requête.
+-
+texte.resultat.droitsInsuffisants=Vous n'avez pas les droits suffisants pour faire cette action.
+-
+texte.resultat.echecCodeCertification=Le code de certification que vous avez saisi est invalide.
+-
+texte.resultat.echecDefinirMailIdentiquePrecedent=Le mail que vous avez saisi est le même que celui que vous avez déjà enregistré.
+-
+texte.resultat.echecVerificationCaptcha=Le captcha que vous avez saisi est invalide.
+-
+texte.resultat.erreurInterne=Erreur interne.
+-
+texte.resultat.formatFichierInvalide=Format du fichier invalide
+-
+texte.resultat.imageTropGrosse=L'image ne doit pas dépasser %1 Ko.
+-
+texte.resultat.inactivite=La page est chargée depuis trop longtemps, veuillez recommencer.
+-
+texte.resultat.interdit=Interdit.
+-
+texte.resultat.mailInvalide=Mail invalide.
+-
+texte.resultat.maxFavorisAtteint=Le nombre maximum de favoris a été atteint : %1.
+-
+texte.resultat.maxMembresConversationAtteint=Le nombre maximum de participant à la discussion a été atteint : %1.
+-
+texte.resultat.maxProfondeurSectionAtteint=La profondeur maximum de section a été atteinte.
+-
+texte.resultat.maxSectionsAtteint=Le nombre maximum de sections du forum a été atteint : %1.
+-
+texte.resultat.messageTropCourt=Le message doit contenir au moins %1 caractère(s).
+-
+texte.resultat.messageTropLong=Le message ne doit pas contenir plus de %1 caractères.
+-
+texte.resultat.objetTropCourt=L'objet doit contenir au moins %1 caractères.
+-
+texte.resultat.objetTropLong=L'objet ne doit pas contenir plus de %1 caractères.
+-
+texte.resultat.pasDeDestinataireValide=Le ou les joueurs sont invalides, vous ignorent ou sont dans votre liste noire.
+-
+texte.resultat.rechercheDesactivee=La recherche est temporairement désactivée.
+-
+texte.resultat.rechercheTropCourte=La recherche doit contenir un minimum de %1 caractères.
+-
+texte.resultat.rechercheTropLongue=La recherche ne peut contenir plus de %1 caractères.
+-
+texte.resultat.serveurNeRepondsPas=Le serveur ne répond pas.
+-
+texte.resultat.succes=Succès !
+-
+texte.resultat.succesDemandeDefinirMail=Votre demande d'association de mail à votre compte a bien été prise en compte. Vous allez recevoir un mail de validation.
+-
+texte.resultat.tempsJeuInsuffisant=Temps de jeu insuffisant (deux heures minimum).
+-
+texte.resultat.timeoutRequete=La requête a expiré.
+-
+texte.resultat.titreTropCourt=Le titre doit contenir au moins %1 caractères.
+-
+texte.resultat.titreTropLong=Le sujet ne doit pas contenir plus de %1 caractères.
+-
+texte.resultat.tribuSanctionnee=Vous ne pouvez pas faire cela car votre tribu est sanctionnée.
+-
+texte.resultat.utilisateurInexistant=Joueur inexistant.
+-
+tribu.chef=Chef spirituel
+-
+tribu.memb=Membre
+-
+tribu.nouv=Nouveau membre
+-
+{trad#TG_0}=Bobonne
+-
+{trad#TG_1}=Cantinière
+-
+{trad#TG_2}=Soldat
+-
+{trad#TG_3}=Trésorière
+-
+{trad#TG_4}=Recruteuse
+-
+{trad#TG_5}=Chasseresse
+-
+{trad#TG_6}=Initiée
+-
+{trad#TG_7}=Apprentie Chamane
+-
+{trad#TG_8}=Chamane de la tribu
+-
+{trad#TG_9}=Chef Spirituel
+-
+{trad#tribu.chef}=Chef spirituel
+-
+{trad#tribu.memb}=Membre
+-
+{trad#tribu.nouv}=Nouveau membre
+-
+titre.1.nom=Admin
+-
+titre.2.nom=Mapcrew
+-
+titre.3.nom=Modsent
+-
+titre.4.nom=Arbitre
+-
+titre.5.nom=Sentinelle
+-
+titre.6.nom=Modérateur
+-
+type_service.1.nom=Aucun
+-
+type_service.2.nom=Tribulle
+-
+type_service.3.nom=Standalone
+-
+type_service.4.nom=Transformice
+-
+type_service.5.nom=Celousco
+-
+type_service.6.nom=Fortoresse
+-
+type_service.7.nom=Bouboum
+-
+type_service.8.nom=Aaaah
+-
+type_service.9.nom=Forum
+-
+type_service.10.nom=Outil
+-
+type_service.11.nom=Ancien forum
+-
+type_service.12.nom=Extinction
+-
+type_service.13.nom=General
+-
+type_service.14.nom=Orwell
+-
+type_service.15.nom=Nekodancer
+-
+type_service.16.nom=Run for Cheese
+-
+type_service.17.nom=Dead Maze
+-
+type_service.18.nom=Modules
+-
+type_service.19.nom=Jeux
+-
+type_service.20.nom=Surble
+-
+type_service.21.nom=Antarès
+-
+type_service.22.nom=Transformice Adventures
+-
+chat.amis.signaleAjoutAmi=%1 a été ajouté à votre liste d'amis.
+-
+chat.amis.signaleAjoutListeNoire=%1 a été ajouté à la liste des joueurs ignorés.
+-
+chat.amis.signaleAuteurDivorce=Vous avez divorcé de %1.
+-
+chat.amis.signaleConnexionAmi=%1 vient de se connecter.
+-
+chat.amis.signaleConnexionAmis=<BL>%1 amis viennent de se connecter.
+-
+chat.amis.signaleDeconnexionAmi=%1 vient de se déconnecter.
+-
+chat.amis.signaleDeconnexionAmis=<BL>%1 amis se sont déconnectés.
+-
+chat.amis.signaleDivorce=%1 a mis fin à votre mariage.
+-
+chat.amis.signaleMarieAvec=Vous êtes désormais marié(e) avec %1 !
+-
+chat.amis.signaleRetireAmi=%1 a été retiré de vos amis.
+-
+chat.amis.signaleRetraitListeNoire=%1 a été retiré de la liste des joueurs ignorés.
+-
+chat.message.antiFlood=Vous avez envoyé trop de messages. Attendez quelques secondes avant d'en envoyer un nouveau.
+-
+chat.message.canalDejaPresent=Vous êtes déjà présent dans ce canal de discussion.
+-
+chat.message.canalInterdit=Canal interdit
+-
+chat.message.canalInvalide=Canal invalide
+-
+chat.message.canalQuitte=Vous avez quitté le canal.
+-
+chat.message.canalRejoins=Canal rejoint
+-
+chat.message.chatPlein=Ce chat est plein. Il faudra essayer à nouveau dans un moment.
+-
+chat.message.compteTropRecentPourChat=Vous ne pouvez pas parler dans ce chat pour le moment car vous avez joué moins de %1 heures.
+-
+chat.message.compteTropRecentPourChuchotement=Votre compte ayant moins de %1 heures de jeu, vous n'avez pas encore le droit de chuchoter aux joueurs qui ne vous ont pas dans leur liste d'amis.
+-
+chat.message.erreurListeNoire=Ce joueur est dans votre liste noire.
+-
+chat.message.erreurMute=Vous n'avez pas le droit de parler.
+-
+chat.message.joueurInexistant=Joueur non trouvé
+-
+chat.message.joueurNonConnecte=Joueur non trouvé
+-
+chat.message.mute=Vous n'avez pas le droit de parler pour le moment.
+-
+chat.message.nomInvalide=Le nom du chat contient des caractères non autorisés.
+-
+chat.message.rejoindreCanal=Vous venez de rejoindre le canal [%1], tapez la commande /qui pour afficher les joueurs présents.
+-
+chat.message.rejoindreCanalTribu=Bienvenue dans votre Tribu ! Utilisez la commande /t pour parler dans ce canal. Vous pouvez aussi taper /t* ou /tc pour ouvrir le canal tribu dans un onglet séparé.
+-
+chat.tribu.signaleChangementCodeMaisonTFM=%1 a changé le code de maison Transformice en : @%2.
+-
+chat.tribu.signaleChangementMessageJour=%1 a changé le message d'accueil :
+-
+chat.tribu.signaleChangementRang=%1 a reçu le rang %2.
+-
+chat.tribu.signaleConnexionMembre=%1 vient de se connecter.
+-
+chat.tribu.signaleConnexionMembres=%1 membres viennent de se connecter.
+-
+chat.tribu.signaleDeconnexionMembre=%1 vient de se déconnecter.
+-
+chat.tribu.signaleDeconnexionMembres=%1 membres se sont déconnectés.
+-
+chat.tribu.signaleDepartMembre=%1 a quitté la tribu.
+-
+chat.tribu.signaleDissolutionTribu=La tribu a été dissoute.
+-
+chat.tribu.signaleExclusion=%1 a exclu %2 de la tribu.
+-
+chat.tribu.signaleNouveauMembre=%1 a rejoint la tribu.
+-
+historique.tribu.changementCodeMaisonTFM=%1 a changé le code de la maison de tribu : %2
+-
+historique.tribu.creation=%1 a créé la tribu %2 !
+-
+historique.tribu.dissolutionTribu=%1 a dissout la tribu.
+-
+historique.tribu.membreChangeDeRang=%1 a changé le rang de %2 vers %3.
+-
+historique.tribu.membreExclu=%1 a exclu %2 de la tribu.
+-
+historique.tribu.membreInvite=%1 a rejoint la tribu grâce à %2.
+-
+historique.tribu.membreParti=%1 a quitté la tribu.
+-
+historique.tribu.messageDuJourChange=%1 a changé le message d'accueil : %2
+-
+historique.tribu.messageDuJourChange2=%1 a changé le message d'accueil.
+-
+historique.tribu.nouveauMembre=%1 a rejoint la tribu.
+-
+interface.amis.amiDeconnecte=<G>%1 (déconnecté)
+-
+interface.amis.bouton.ajouterAmi=Ajouter ami
+-
+interface.amis.bouton.ajouterIgnore=Ignorer un joueur
+-
+interface.amis.bouton.amis=Amis
+-
+interface.amis.bouton.demanderEnMariage=Mariage
+-
+interface.amis.bouton.listeNoire=Ignorés
+-
+interface.amis.messageDemandeMariage=Qui souhaitez-vous demander en mariage ?
+-
+interface.amis.texte.aucunAmi=Aucun ami pour le moment :'(
+-
+interface.amis.texte.aucunIgnore=Aucun joueur ignoré
+-
+interface.amis.titre=Liste d'amis
+-
+interface.tribu.bouton.accueil=Accueil
+-
+interface.tribu.bouton.ajouterRang=Nouveau rang
+-
+interface.tribu.bouton.changerCodeMaisonTFM=Changer le code
+-
+interface.tribu.bouton.changerMessageJour=Changer le message
+-
+interface.tribu.bouton.changerRang=Changer le rang
+-
+interface.tribu.bouton.descendre=Descendre
+-
+interface.tribu.bouton.designerChef=Désigner Chef
+-
+interface.tribu.bouton.dissoudreTribu=Dissoudre la tribu
+-
+interface.tribu.bouton.entrerMaisonTFM=Entrer dans la maison de tribu
+-
+interface.tribu.bouton.exclure=Exclure
+-
+interface.tribu.bouton.historique=Historique
+-
+interface.tribu.bouton.inviter=Recruter
+-
+interface.tribu.bouton.membresConnectes=Membres déconnectés
+-
+interface.tribu.bouton.messagePrive=Chuchoter
+-
+interface.tribu.bouton.monter=Monter
+-
+interface.tribu.bouton.quitterTribu=Quitter tribu
+-
+interface.tribu.bouton.rangs=Rangs
+-
+interface.tribu.bouton.rejoindre=Rejoindre
+-
+interface.tribu.bouton.renommer=Renommer
+-
+interface.tribu.bouton.supprimer=Supprimer
+-
+interface.tribu.bouton.trierParNom=Trier par nom
+-
+interface.tribu.bouton.trierParRang=Trier par rang
+-
+interface.tribu.derniere.connexion=Dernière connexion
+-
+interface.tribu.etiquette.codeMaisonTFM=Code maison de tribu
+-
+interface.tribu.etiquette.membres=Membres
+-
+interface.tribu.etiquette.messageJour=Message d'accueil
+-
+interface.tribu.titre.membres=Membres
+-
+listeNoire.ajoutImpossible=Vous ne pouvez pas ajouter ce joueur dans votre liste noire.
+-
+menu.contextuel.annulerDemandeMariage=Annuler la demande en mariage
+-
+menu.contextuel.joueur.ajouterAmi=Ajouter ami
+-
+menu.contextuel.joueur.chuchoter=Chuchoter
+-
+menu.contextuel.joueur.chuchoterOnglet=Chuchoter (onglet)
+-
+menu.contextuel.joueur.ignorer=Ignorer
+-
+menu.contextuel.joueur.inviterTribu=Inviter
+-
+menu.contextuel.joueur.moderation=Modération
+-
+menu.contextuel.joueur.profil=Profil
+-
+menu.contextuel.joueur.retireIgnore=Retirer de votre liste noire
+-
+menu.contextuel.joueur.retirerAmi=Retirer de votre liste d'ami
+-
+menu.contextuel.joueur.signaler=Signaler
+-
+menu.contextuel.joueur.tribu=Tribu
+-
+popup.amis.ajoutImpossible=Vous ne pouvez pas ajouter ce joueur en ami.
+-
+popup.amis.demandeMariageEnvoye=Votre demande en mariage a été envoyée à %1.
+-
+popup.amis.divorcer.contenu=Êtes-vous sûr de vouloir divorcer de  %1 ?
+-
+popup.amis.divorcer.titre=Divorcer
+-
+popup.amis.erreurListeAmis=Erreur liste d'amis
+-
+popup.amis.ignorerJoueur.contenu=Êtes-vous sûr de vouloir ignorer %1 ?
+-
+popup.amis.ignorerJoueur.titre=Ignorer joueur
+-
+popup.amis.resultatAjoutAmi=Résultat ajouter ami
+-
+popup.amis.resultatDemandeDivorce.titre=Demande divorce
+-
+popup.amis.resultatDemandeEnMariage.titre=Demande en mariage
+-
+popup.amis.resultatRepondDemandeEnMariage.titre=Résultat réponse demande en mariage
+-
+popup.amis.resultatRetireAmi=Résultat retirer ami
+-
+popup.amis.signaleDemandeEnMariage.contenu=Vous avez reçu une demande en mariage de la part de %1 !
+-
+popup.amis.signaleDemandeEnMariage.titre=Demande en mariage
+-
+popup.amis.supprimerAmi.contenu=Êtes-vous sûr de vouloir retirer %1 de vos amis ?
+-
+popup.amis.supprimerAmi.titre=Supprimer ami
+-
+popup.ignores.resultatAjoutListeNoire.titre=Résultat ajout aux ignorés
+-
+popup.ignores.resultatRetireListeNoire.titre=Résultat retrait des ignorés
+-
+popup.mariage.demandeEnCours=Une demande en mariage est déjà en cours.
+-
+popup.mariage.demandeImpossible=Vous ne pouvez pas demander ce joueur en mariage.
+-
+popup.tribu.affecterRang.titre=Affecter rang
+-
+popup.tribu.ajouterRang.titre=Nouveau rang
+-
+popup.tribu.changerCodeMaison.contenu=Nouveau code
+-
+popup.tribu.changerCodeMaison.titre=Code maison de tribu
+-
+popup.tribu.changerMessageJour.titre=Changer le message
+-
+popup.tribu.choisirNouveauRang=Veuillez choisir le nouveau rang de %1.
+-
+popup.tribu.creation.information=Attention : la création de tribu coûte %1 %2 !
+-
+popup.tribu.creation.titre=Création de tribu
+-
+popup.tribu.designerChefSpirituel.etiquette=Désigner %1 comme Chef Spirituel ?
+-
+popup.tribu.designerChefSpirituel.titre=Désigner le Chef Spirituel
+-
+popup.tribu.dissolution.titre=Dissolution de tribu
+-
+popup.tribu.dissoudre.etiquette=Êtes-vous sûr de vouloir dissoudre la tribu ?
+-
+popup.tribu.dissoudre.titre=Dissoudre la tribu
+-
+popup.tribu.erreurInformationsTribu.titre=Erreur informations tribu
+-
+popup.tribu.erreurIntiverMembre.titre=Erreur invitation joueur
+-
+popup.tribu.erreurListeHistorique.titre=Erreur historique
+-
+popup.tribu.erreurListeNoire.titre=Erreur liste d'ignorés
+-
+popup.tribu.erreurMembresTribu.titre=Erreur membres tribu
+-
+popup.tribu.erreurRepondInvitationTribu.titre=Erreur réponse invitation
+-
+popup.tribu.exclureMembre.etiquette=Exclure %1 ?
+-
+popup.tribu.exclureMembre.titre=Exclure le membre
+-
+popup.tribu.exclusion.contenu=Vous avez été exclu de la tribu.
+-
+popup.tribu.inviter.titre=Inviter joueur
+-
+popup.tribu.messageTropLong=Le message est trop long.
+-
+popup.tribu.monnaieInsuffisante=Vous n'avez pas assez de %1.
+-
+popup.tribu.pleine=La tribu est pleine.
+-
+popup.tribu.plusieursChefs=Une tribu avec plusieurs chefs ne peut être dissoute.
+-
+popup.tribu.quitter.etiquette=Êtes-vous sûr de vouloir quitter la tribu ?
+-
+popup.tribu.quitter.message.chef=Vous devez d'abord désigner un autre chef avant de pouvoir quitter la tribu.
+-
+popup.tribu.quitter.titre=Quitter tribu
+-
+popup.tribu.renommerRang.titre=Renommer le rang %1
+-
+popup.tribu.resultatAffecterRang.titre=Résultat affectation rang
+-
+popup.tribu.resultatAjouterDroitRang.titre=Résultat ajout d'un droit
+-
+popup.tribu.resultatAjouterRang.titre=Résultat ajout d'un rang
+-
+popup.tribu.resultatChangerCodeMaisonTFM.titre=Résultat changement du code de maison
+-
+popup.tribu.resultatChangerMessageJour.titre=Résultat changement du message
+-
+popup.tribu.resultatCreerTribu.titre=Résultat création tribu
+-
+popup.tribu.resultatDesignerChefSpirituel.titre=Résultat désignation du Chef Spirituel
+-
+popup.tribu.resultatDissoudreTribu.titre=Résultat dissolution tribu
+-
+popup.tribu.resultatExclureMembre.titre=Résultat exclusion
+-
+popup.tribu.resultatInverserOrdreRangs.titre=Résultat inversion des rangs
+-
+popup.tribu.resultatInviterMembre.titre=Résultat invitation de %1
+-
+popup.tribu.resultatRenommerRang.titre=Résultat renommage d'un rang
+-
+popup.tribu.resultatSupprimerDroitRang.titre=Résultat retrait d'un droit
+-
+popup.tribu.resultatSupprimerRang.titre=Résultat retrait d'un rang
+-
+popup.tribu.signaleInvitationTribu.contenu=%1 vous invite à rejoindre la tribu "%2".
+-
+popup.tribu.signaleInvitationTribu.titre=Invitation tribu
+-
+popup.tribu.supprimerRang.etiquette=Supprimer le rang %1 ? Les membres qui ont ce rang seront rétrogradés.
+-
+popup.tribu.supprimerRang.titre=Supprimer rang
+-
+texte.demandeEnMariage.0=%1 a accepté votre demande en mariage !
+-
+texte.demandeEnMariage.1=%1 a refusé votre demande en mariage.
+-
+texte.demandeEnMariage.2=%1 a refusé votre demande en mariage.
+-
+texte.invitation.tribu.0=%1 a accepté de rejoindre la tribu.
+-
+texte.invitation.tribu.1=%1 a refusé de rejoindre la tribu.
+-
+texte.invitation.tribu.2=%1 a refusé de rejoindre la tribu.
+-
+date_ans=an(|s)
+-
+date_mois=mois
+-
+date_jours=jour(|s)
+-
+date_heures=heure(|s)
+-
+date_minutes=minute(|s)
+-
+date_secondes=seconde(|s)
+-
+ValiderTexte=Valider le texte
+-
+Garder=Garder
+-
+AfficherManquantUniquement=Afficher uniquement les textes manquants ou périmé
+-
+Historique=Historique
+-
+ClefAcces=Clef d'accès
+-
+Divers=Divers
+-
+Selectionner=Sélectionner
+-
+Objets=Objets
+-
+GetSteam=Attention !
+
+Vous jouez à %1 depuis votre navigateur, mais bientôt, ce ne sera plus possible. Téléchargez et installez le jeu sur Steam afin de pouvoir continuer à jouer !
+-
+MDP_Definition=Créer un mot de passe
+-
+GetSteam2=Vous devez créer un mot de passe pour continuer à jouer à %1. Vous pourrez ensuite utiliser votre pseudo %2 et votre mot de passe pour vous connecter.
+-
+GetSteam3=Vous pouvez maintenant relancer le jeu et vous connecter avec votre pseudo %1 et votre nouveau mot de passe.
+-
+GetSteam4=Requis pour ouvrir vos cadeaux.
+-
+Exécuter=Exécuter
+-
+CréerPartie=Créer une partie
+-
+succes.tooltip.4=Gagner 3 graines multicolores en une seule map
+-
+QuoiDeNeuf=Quoi de neuf ?
+-
+MasquerLangueVide=Masquer les entrées vides
+-
+café.afficherTousMessage=Afficher tous les messages de %1
+-
+AccepterRegles=J'accepte les règles
+-
+BtnRèglesConduite=Règles de conduite
+-
+BtnCGU=Conditions d'utilisation
+-
+BtnPolitiqueConfidentialité=Politique de confidentialité
+-
+AcceptationRequise=Vous devez accepter les règles
+-
+ALaUne=À la une
+-
+Mon_Compte=Mon compte
+-
+café.règles=<D>Beware, the messages reported here might contain problematic content, such as violence, gore or pornography. Viewer discretion is advised. By accessing this section, you agree to help enforcing the rules of the Café :
+
+<O>CAFÉ RULES</O>
+  - Any form of violence against another person is strictly prohibited. This includes, but is not limited to: insults, harrassement, racism, xenophobia, transphobia, and any form of attack towards another person or a group of people.
+  - Any inappropriate content, including but not limited to: sexual talk, pornography or gore is stritcly prohibited and will lead to severe sanctions.
+  - Any religious or political content is forbidden.
+-
+validationAvatar=Votre avatar a été modifié.
+-
+MDP_ChangementEnCours=Changement en cours...
+-
+Outils_Compo=Outils
+-
+texte.jusqua=Jusqu'à %1
+-
